@@ -427,5 +427,51 @@
    "post_id": "1330737563467275_122117020077533740"
   },
   "shop_photos": []
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "evening",
+  "file": "videos/2026-11-28-green-flags-glitch.mp4",
+  "spec": "studio/specs/2026-11-28-green-flags-glitch.json",
+  "style": "gold",
+  "format": "list",
+  "hook": "glitch: 'WAIT.' / 'IS THAT' / 'TOM FORD?' -> rate 'GREEN FLAG FRAMES' 11/10, list 'GREEN FLAGS IN GLASSES', guess 'NOW GUESS THE GUCCI'",
+  "scenes": [
+   "glitch",
+   "rate",
+   "list",
+   "guess",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "tom-ford-ft6130-b",
+    "price": "330.49",
+    "shown": "231.34"
+   },
+   {
+    "handle": "gucci-gg0184o",
+    "price": "320.00",
+    "shown": "224.00"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, ends 2026-12-01T23:59:59Z)",
+  "caption_hashtags": [
+   "#blackfriday",
+   "#tomford",
+   "#designerglasses",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17958369999082461"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2987969448243004",
+   "post_id": "1330737563467275_122117109261533740"
+  },
+  "shop_photos": []
  }
 ]
