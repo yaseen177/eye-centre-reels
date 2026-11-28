@@ -1,0 +1,6 @@
+{"style":"gold","scenes":[
+ {"type":"glitch","lines":["WAIT.","IS THAT","TOM FORD?"],"dur":1.5},
+ {"type":"rate","title":"GREEN FLAG FRAMES","score":"11/10","image":"assets/cutouts/tom-ford-ft6130-b.png","brand":"TOM FORD","name":"FT6130-B","price":"£231.34","was":"£330.49","dur":2.5},
+ {"type":"list","title":"GREEN FLAGS IN GLASSES","items":["30% off designer frames","Try up to 2 frames at home for 10 days","Prescription lenses by Essilor","Pay later with Klarna or Clearpay"],"dur":3},
+ {"type":"guess","question":"NOW GUESS THE GUCCI","image":"assets/cutouts/gucci-gg0184o.png","brand":"GUCCI","name":"GG0184O","price":"£224","was":"£320","dur":2.5},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Black Friday at The Eye Centre","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":2.5}]}
