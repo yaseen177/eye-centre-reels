@@ -473,5 +473,53 @@
    "post_id": "1330737563467275_122117109261533740"
   },
   "shop_photos": []
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "lunchtime",
+  "file": "videos/2026-11-29-wrong-answers-guess.mp4",
+  "spec": "studio/specs/2026-11-29-wrong-answers-guess.json",
+  "style": "punch",
+  "format": "price-point",
+  "hook": "guess (opener): 'WRONG ANSWERS ONLY' over Oakley OX8172 with £? pill -> reveal £138.24 (caption: 'Guess the price… wrong answers only 👇'); product headline 'POLO UNDER £100?!'; shop 'YES, WE'RE REAL'; feature 'VARIFOCALS? EASY'; end sub 'Now comment your wrong answers'",
+  "scenes": [
+   "guess",
+   "product",
+   "shop",
+   "feature",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "oakley-0ox8172",
+    "price": "197.49",
+    "shown": "138.24"
+   },
+   {
+    "handle": "polo-ralph-lauren-0ph2251u",
+    "price": "134.00",
+    "shown": "93.80"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, ends 2026-12-01T23:59:59Z)",
+  "caption_hashtags": [
+   "#blackfriday",
+   "#oakley",
+   "#designerglasses",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17923101810461249"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1456636389975900",
+   "post_id": "1330737563467275_122117343765533740"
+  },
+  "shop_photos": [
+   "shop-floor.jpg"
+  ]
  }
 ]
