@@ -1,0 +1,5 @@
+{"style":"cream","scenes":[
+ {"type":"search","query":"glasses that make me look organised","result":"The Eye Centre","url":"theeyecentre.com","lines":["Tom Ford, Saint Laurent, Gucci & more","30% off designer frames for Black Friday","Independent opticians since 1974"],"dur":2},
+ {"type":"versus","question":"WHICH ONE SAYS 'ORGANISED'?","a":{"image":"assets/cutouts/tom-ford-ft5812-b.png","brand":"TOM FORD","name":"FT5812-B","price":"£244.64","was":"£349.49"},"b":{"image":"assets/cutouts/saint-laurent-sl-287-slim.png","brand":"SAINT LAURENT","name":"SL 287 SLIM","price":"£224","was":"£320"},"dur":3},
+ {"type":"list","title":"THE ORGANISED STARTER PACK","items":["Designer frames","Lenses by Essilor","Pay later with Klarna","30% off. Obviously."],"dur":2.5},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Black Friday at The Eye Centre","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":3}]}
