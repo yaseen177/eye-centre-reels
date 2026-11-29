@@ -521,5 +521,51 @@
   "shop_photos": [
    "shop-floor.jpg"
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "evening",
+  "file": "videos/2026-11-29-organised-search.mp4",
+  "spec": "studio/specs/2026-11-29-organised-search.json",
+  "style": "cream",
+  "format": "versus",
+  "hook": "search: 'glasses that make me look organised' -> The Eye Centre result card (30% off line); versus 'WHICH ONE SAYS ORGANISED?'; list 'THE ORGANISED STARTER PACK' (Designer frames / Lenses by Essilor / Pay later with Klarna / 30% off. Obviously.)",
+  "scenes": [
+   "search",
+   "versus",
+   "list",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "tom-ford-ft5812-b",
+    "price": "349.49",
+    "shown": "244.64"
+   },
+   {
+    "handle": "saint-laurent-sl-287-slim",
+    "price": "320.00",
+    "shown": "224.00"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, ends 2026-12-01T23:59:59Z)",
+  "caption_hashtags": [
+   "#blackfriday",
+   "#tomford",
+   "#designerglasses",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17995179648078655"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1625146505458120",
+   "post_id": "1330737563467275_122117415735533740"
+  },
+  "shop_photos": [],
+  "notes": "ray-ban-0rx8908 cut-out added but not used (floor reflection visible on dark backgrounds; ok on cream only). Rejected ray-ban-0rx7216 (lens band artefact) and burberry-0be1348 / 0be1282 (cropped photos)."
  }
 ]
