@@ -1,0 +1,6 @@
+{"style":"punch","scenes":[
+ {"type":"guess","question":"WRONG ANSWERS ONLY","image":"assets/cutouts/oakley-0ox8172.png","brand":"Oakley","name":"OX8172 Sharp Line","price":"£138.24","was":"£197.49","dur":2},
+ {"type":"product","headline":"POLO UNDER £100?!","image":"assets/cutouts/polo-ralph-lauren-0ph2251u.png","brand":"Polo Ralph Lauren","name":"PH2251U","price":"£93.80","was":"£134","badge":"30% OFF","dur":2.5},
+ {"type":"shop","mode":"pan","image":"assets/store/shop-floor.jpg","from":[0.05,0.55],"to":[0.95,0.55],"zoom":[1.0,1.06],"tag":"56 High Street, Leicester","text":"YES, WE'RE REAL","sub":"Independent opticians since 1974","dur":2.5},
+ {"type":"feature","icon":"varifocal","title":"VARIFOCALS? EASY","sub":"Order varifocals online with two photos","dur":2},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Now comment your wrong answers","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":2.5}]}
