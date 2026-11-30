@@ -1,0 +1,6 @@
+{"style":"gold","scenes":[
+ {"type":"pov","text":"POV: your glasses are older than your phone contract","image":"assets/cutouts/ray-ban-0rx8908-dark.png","dur":2},
+ {"type":"product","headline":"UPGRADE TIME","image":"assets/cutouts/ray-ban-0rx8908.png","brand":"RAY-BAN","name":"RX8908","price":"From £166.24","badge":"30% OFF","dur":2},
+ {"type":"product","headline":"OR GO GUCCI","image":"assets/cutouts/gucci-gg2244o.png","brand":"GUCCI","name":"GG2244O","price":"£189","was":"£270","badge":"30% OFF","dur":2},
+ {"type":"shop","mode":"print","image":"assets/store/storefront.jpg","zoom":[1.0,1.08],"caption":"56 High Street, Leicester","tag":"Independent since 1974","text":"NO CONTRACT NEEDED","dur":2},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Black Friday ends soon","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":2.5}]}
