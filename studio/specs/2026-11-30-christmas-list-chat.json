@@ -1,0 +1,9 @@
+{"style":"punch","scenes":[
+ {"type":"chat","name":"Dad","dur":2,"messages":[
+   {"from":"them","text":"What do you want for Christmas?"},
+   {"from":"me","text":"Polo Ralph Lauren frames. They're 30% off"},
+   {"from":"them","text":"Why is my card already saved on there??"}]},
+ {"type":"product","headline":"MY CHRISTMAS LIST","image":"assets/cutouts/polo-ralph-lauren-0ph2245u.png","brand":"POLO RALPH LAUREN","name":"0PH2245U","price":"£98.69","was":"£140.99","badge":"30% OFF","dur":2},
+ {"type":"product","headline":"...PAGE TWO","image":"assets/cutouts/armani-exchange-0ax1034.png","brand":"ARMANI EXCHANGE","name":"0AX1034","price":"From £79.09","badge":"30% OFF","dur":2},
+ {"type":"feature","icon":"home","title":"Can't decide?","sub":"Try up to 2 frames at home for 10 days","dur":2},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Black Friday ends soon","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":2.5}]}
