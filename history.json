@@ -567,5 +567,53 @@
   },
   "shop_photos": [],
   "notes": "ray-ban-0rx8908 cut-out added but not used (floor reflection visible on dark backgrounds; ok on cream only). Rejected ray-ban-0rx7216 (lens band artefact) and burberry-0be1348 / 0be1282 (cropped photos)."
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "lunchtime",
+  "file": "videos/2026-11-30-phone-contract-pov.mp4",
+  "spec": "studio/specs/2026-11-30-phone-contract-pov.json",
+  "style": "gold",
+  "format": "offer",
+  "hook": "pov: 'POV: your glasses are older than your phone contract' over Ray-Ban RX8908; product headlines 'UPGRADE TIME' / 'OR GO GUCCI'; storefront print 'NO CONTRACT NEEDED'; end sub 'Black Friday ends soon'",
+  "scenes": [
+   "pov",
+   "product",
+   "product",
+   "shop",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "ray-ban-0rx8908",
+    "price": "237.49 (from)",
+    "shown": "From 166.24"
+   },
+   {
+    "handle": "gucci-gg2244o",
+    "price": "270.00",
+    "shown": "189.00"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, ends 2026-12-01T23:59:59Z)",
+  "caption_hashtags": [
+   "#blackfriday",
+   "#rayban",
+   "#designerglasses",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18088690094713500"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2128004514522035",
+   "post_id": "1330737563467275_122117660721533740"
+  },
+  "shop_photos": [
+   "storefront.jpg"
+  ]
  }
 ]
