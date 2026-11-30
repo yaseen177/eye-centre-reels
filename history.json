@@ -615,5 +615,51 @@
   "shop_photos": [
    "storefront.jpg"
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "slot": "evening",
+  "file": "videos/2026-11-30-christmas-list-chat.mp4",
+  "spec": "studio/specs/2026-11-30-christmas-list-chat.json",
+  "style": "punch",
+  "format": "feature",
+  "hook": "chat with Dad: 'What do you want for Christmas?' / 'Polo Ralph Lauren frames. They're 30% off' / 'Why is my card already saved on there??'; product headlines 'MY CHRISTMAS LIST' / '...PAGE TWO'; feature 'Can't decide?' (home trial)",
+  "scenes": [
+   "chat",
+   "product",
+   "product",
+   "feature",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "polo-ralph-lauren-0ph2245u",
+    "price": "140.99",
+    "shown": "98.69"
+   },
+   {
+    "handle": "armani-exchange-0ax1034",
+    "price": "112.99 (from)",
+    "shown": "From 79.09"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, ends 2026-12-01T23:59:59Z)",
+  "caption_hashtags": [
+   "#blackfriday",
+   "#poloralphlauren",
+   "#designerglasses",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18121367012613340"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1710146227433474",
+   "post_id": "1330737563467275_122117785779533740"
+  },
+  "shop_photos": []
  }
 ]
