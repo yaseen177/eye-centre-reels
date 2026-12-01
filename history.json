@@ -661,5 +661,53 @@
    "post_id": "1330737563467275_122117785779533740"
   },
   "shop_photos": []
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "lunchtime",
+  "file": "videos/2026-12-01-act-natural-leicester.mp4",
+  "spec": "studio/specs/2026-12-01-act-natural-leicester.json",
+  "style": "cream",
+  "format": "list",
+  "hook": "hook (opener): 'LEICESTER,' / '30% OFF FRAMES' / 'ACT NATURAL.'; list 'TELL ME YOU'RE FROM LEICESTER' (call everyone 'me duck' / know where 56 High Street is / Tom Fords were 30% off / tried 2 frames at home first); shop pan 'AY UP, ME DUCK'; versus 'WHICH ONE, LEICESTER?'; end sub 'Shop online before it ends'",
+  "scenes": [
+   "hook",
+   "list",
+   "shop",
+   "versus",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "tom-ford-ft5295",
+    "price": "327.99",
+    "shown": "229.59"
+   },
+   {
+    "handle": "saint-laurent-sl-776",
+    "price": "255.00",
+    "shown": "178.50"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, Shopify endsAt 2026-12-01T23:59:59Z; site banner says until 5 Dec - no deadline shown on screen)",
+  "caption_hashtags": [
+   "#leicester",
+   "#designerglasses",
+   "#eyewear",
+   "#opticians",
+   "#blackfriday"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18080039732762132"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "3536222629891084",
+   "post_id": "1330737563467275_122118040341533740"
+  },
+  "shop_photos": [
+   "brand-wall.jpg"
+  ]
  }
 ]
