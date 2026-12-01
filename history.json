@@ -709,5 +709,62 @@
   "shop_photos": [
    "brand-wall.jpg"
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "evening",
+  "file": "videos/2026-12-01-christmas-compliments-rate.mp4",
+  "spec": "studio/specs/2026-12-01-christmas-compliments-rate.json",
+  "style": "gold",
+  "format": "price-point",
+  "scenes": [
+   "rate",
+   "guess",
+   "versus",
+   "feature",
+   "end"
+  ],
+  "hook": "rate (opener): 'CHRISTMAS DINNER COMPLIMENT LEVEL' 12/10 stamp on Gucci GG0093O (caption: 'Christmas dinner compliment level: 12/10'); guess 'AUNTIE WILL ASK HOW MUCH' Oakley OX8177 -> £94.90; versus 'WHICH ONE FOR THE FAMILY PHOTO?'; feature 'CAN'T DECIDE?' (virtual try-on)",
+  "products": [
+   {
+    "handle": "gucci-gg0093o",
+    "price": "235.00",
+    "shown": "164.50"
+   },
+   {
+    "handle": "oakley-0ox8177",
+    "price": "135.57",
+    "shown": "94.90"
+   },
+   {
+    "handle": "gucci-gg0634o",
+    "price": "195.00",
+    "shown": "136.50"
+   },
+   {
+    "handle": "ray-ban-0rx7140",
+    "price": "183.49 (from)",
+    "shown": "From 128.44"
+   }
+  ],
+  "offer": "Black Friday 30% off frames (automatic, ends 2026-12-01T23:59:59Z)",
+  "shop_photos": [],
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#blackfriday"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18126907774980905"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2125185292204957",
+   "post_id": "1330737563467275_122118136653533740"
+  },
+  "notes": "No 'last day'/'ends soon' wording: Shopify discount ends 2026-12-01 23:59 UTC but the website banner says 'ends Saturday 5th December' - flagged to Abbas. Rejected burberry-0be1268 and polo-ralph-lauren-0ph2117 (close-up featured photos). New cut-outs: gucci-gg0093o, oakley-0ox8177, gucci-gg0634o, ray-ban-0rx7140."
  }
 ]
