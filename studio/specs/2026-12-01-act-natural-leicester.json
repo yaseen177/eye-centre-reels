@@ -1,0 +1,6 @@
+{"style":"cream","scenes":[
+ {"type":"hook","lines":["LEICESTER,","30% OFF FRAMES","ACT NATURAL."],"dur":2},
+ {"type":"list","title":"TELL ME YOU'RE FROM LEICESTER","items":["You call everyone 'me duck'","You know where 56 High Street is","Your Tom Fords were 30% off","You tried 2 frames at home first"],"dur":3},
+ {"type":"shop","mode":"pan","image":"assets/store/brand-wall.jpg","from":[0.3,0.45],"to":[0.62,0.5],"zoom":[1.02,1.15],"tag":"56 High Street, Leicester","text":"AY UP, ME DUCK","sub":"Independent opticians since 1974","dur":2},
+ {"type":"versus","question":"WHICH ONE, LEICESTER?","a":{"image":"assets/cutouts/tom-ford-ft5295.png","brand":"TOM FORD","name":"FT5295","price":"£229.59","was":"£327.99"},"b":{"image":"assets/cutouts/saint-laurent-sl-776.png","brand":"SAINT LAURENT","name":"SL 776","price":"£178.50","was":"£255"},"dur":2.5},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Shop online before it ends","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":2}]}
