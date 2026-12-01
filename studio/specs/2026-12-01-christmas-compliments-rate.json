@@ -1,0 +1,6 @@
+{"style":"gold","scenes":[
+ {"type":"rate","title":"CHRISTMAS DINNER COMPLIMENT LEVEL","score":"12/10","image":"assets/cutouts/gucci-gg0093o.png","brand":"Gucci","name":"GG0093O","price":"£164.50","was":"£235","dur":2},
+ {"type":"guess","question":"AUNTIE WILL ASK HOW MUCH","image":"assets/cutouts/oakley-0ox8177.png","brand":"Oakley","name":"OX8177 Ojector","price":"£94.90","was":"£135.57","dur":3},
+ {"type":"versus","question":"WHICH ONE FOR THE FAMILY PHOTO?","a":{"image":"assets/cutouts/gucci-gg0634o.png","brand":"GUCCI","name":"GG0634O","price":"£136.50","was":"£195"},"b":{"image":"assets/cutouts/ray-ban-0rx7140.png","brand":"RAY-BAN","name":"RX7140","price":"From £128.44"},"dur":2.5},
+ {"type":"feature","icon":"tryon","title":"CAN'T DECIDE?","sub":"Try frames on virtually before you order","dur":1.5},
+ {"type":"end","headline":"30% OFF DESIGNER FRAMES","sub":"Independent opticians since 1974","cta":"theeyecentre.com","small":["Frames only. Excludes Ray-Ban Meta."],"dur":2.5}]}
