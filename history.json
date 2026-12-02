@@ -766,5 +766,59 @@
    "post_id": "1330737563467275_122118136653533740"
   },
   "notes": "No 'last day'/'ends soon' wording: Shopify discount ends 2026-12-01 23:59 UTC but the website banner says 'ends Saturday 5th December' - flagged to Abbas. Rejected burberry-0be1268 and polo-ralph-lauren-0ph2117 (close-up featured photos). New cut-outs: gucci-gg0093o, oakley-0ox8177, gucci-gg0634o, ray-ban-0rx7140."
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "evening",
+  "file": "videos/2026-12-02-plus-one-chat.mp4",
+  "spec": "studio/specs/2026-12-02-plus-one-chat.json",
+  "style": "punch",
+  "format": "versus",
+  "scenes": [
+   "chat",
+   "product",
+   "versus",
+   "shop",
+   "end"
+  ],
+  "hook": "chat with The Group Chat: 'Christmas party Friday. Bring a plus one!' / 'Bringing my new Tom Fords' / 'We meant a PERSON'; product headline 'MY PLUS ONE'; versus 'WHO'S YOUR PLUS ONE?'; storefront print 'PLUS ONES WELCOME'; end 'FIND YOUR PLUS ONE' (virtual try-on) (caption: 'When the Christmas party invite says \"bring a plus one\"')",
+  "products": [
+   {
+    "handle": "tom-ford-ft6042-b",
+    "price": "334.99",
+    "shown": "334.99"
+   },
+   {
+    "handle": "saint-laurent-sl-166",
+    "price": "320.00",
+    "shown": "320"
+   },
+   {
+    "handle": "ray-ban-0rx0840v",
+    "price": "195.49 (from)",
+    "shown": "From 195.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "storefront.jpg"
+  ],
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#christmasparty"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17911986006330297"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1193755273330665",
+   "post_id": "1330737563467275_122118488715533740"
+  },
+  "notes": "No offer live in Shopify (Black Friday 30% EXPIRED 2026-12-01T23:59:59Z, EYE20 expired) - full prices, no offer wording. Website banner and product pages still say 'Black Friday 30% off ... ends Saturday 5th December' - flagged to Abbas. Rejected burberry-0be2449d (cut-out cropped at edge) and burberry-0be4289d (sunglasses). New cut-outs: tom-ford-ft6042-b, saint-laurent-sl-166, ray-ban-0rx0840v."
  }
 ]
