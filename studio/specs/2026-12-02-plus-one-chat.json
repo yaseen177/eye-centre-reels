@@ -1,0 +1,9 @@
+{"style":"punch","scenes":[
+ {"type":"chat","name":"The Group Chat","dur":2,"messages":[
+   {"from":"them","text":"Christmas party Friday. Bring a plus one!"},
+   {"from":"me","text":"Bringing my new Tom Fords"},
+   {"from":"them","text":"We meant a PERSON"}]},
+ {"type":"product","headline":"MY PLUS ONE","image":"assets/cutouts/tom-ford-ft6042-b.png","brand":"TOM FORD","name":"FT6042-B","price":"£334.99","dur":2},
+ {"type":"versus","question":"WHO'S YOUR PLUS ONE?","a":{"image":"assets/cutouts/saint-laurent-sl-166.png","brand":"SAINT LAURENT","name":"SL 166","price":"£320"},"b":{"image":"assets/cutouts/ray-ban-0rx0840v.png","brand":"RAY-BAN","name":"RX0840V Mega Wayfarer","price":"From £195.49"},"dur":2.5},
+ {"type":"shop","mode":"print","image":"assets/store/storefront.jpg","zoom":[1.0,1.08],"caption":"56 High Street, Leicester","tag":"Opticians since 1974","text":"PLUS ONES WELCOME","dur":2},
+ {"type":"end","headline":"FIND YOUR PLUS ONE","sub":"Try frames on virtually before you order","cta":"theeyecentre.com","small":["Prescription lenses by Essilor"],"dur":2.5}]}
