@@ -820,5 +820,52 @@
    "post_id": "1330737563467275_122118488715533740"
   },
   "notes": "No offer live in Shopify (Black Friday 30% EXPIRED 2026-12-01T23:59:59Z, EYE20 expired) - full prices, no offer wording. Website banner and product pages still say 'Black Friday 30% off ... ends Saturday 5th December' - flagged to Abbas. Rejected burberry-0be2449d (cut-out cropped at edge) and burberry-0be4289d (sunglasses). New cut-outs: tom-ford-ft6042-b, saint-laurent-sl-166, ray-ban-0rx0840v."
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "evening",
+  "file": "videos/2026-12-03-same-coat-glitch.mp4",
+  "spec": "studio/specs/2026-12-03-same-coat-glitch.json",
+  "style": "cream",
+  "format": "feature",
+  "scenes": [
+   "glitch",
+   "product",
+   "product",
+   "feature",
+   "end"
+  ],
+  "hook": "glitch: 'WAIT.' / 'SAME COAT' / 'ALL WINTER?'; product headlines 'SWAP THE FRAMES INSTEAD' / 'SAME COAT. NEW LOOK.'; feature 'TRY BEFORE YOU COMMIT' (home trial); end 'SAME COAT. NEW FRAMES.' (caption: 'Wait… same coat all winter? 🧥')",
+  "products": [
+   {
+    "handle": "gucci-gg2236o",
+    "price": "195.00",
+    "shown": "£195"
+   },
+   {
+    "handle": "polo-ralph-lauren-0ph1222",
+    "price": "130.49 (from)",
+    "shown": "From £130.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#winterstyle"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17896632936506009"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "4590179467867344",
+   "post_id": "1330737563467275_122118810321533740"
+  },
+  "notes": "No public offer live in Shopify (Black Friday 30% automatic discount EXPIRED 2026-12-01T23:59:59Z) - full prices, no offer wording. Website banner and product pages STILL say 'Black Friday 30% off all frames - ends Saturday 5th December' with a 'Black Friday price ... taken off at checkout' line - flagged to Abbas again. Rejected burberry-0be1268 and burberry-0be2108 (first product photo is a cropped close-up). New cut-outs: gucci-gg2236o, polo-ralph-lauren-0ph1222."
  }
 ]
