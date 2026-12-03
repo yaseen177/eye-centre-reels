@@ -1,0 +1,6 @@
+{"style":"cream","scenes":[
+ {"type":"glitch","lines":["WAIT.","SAME COAT","ALL WINTER?"],"dur":1.5},
+ {"type":"product","headline":"SWAP THE FRAMES INSTEAD","image":"assets/cutouts/gucci-gg2236o.png","brand":"GUCCI","name":"GG2236O","price":"£195","dur":2},
+ {"type":"product","headline":"SAME COAT. NEW LOOK.","image":"assets/cutouts/polo-ralph-lauren-0ph1222.png","brand":"POLO RALPH LAUREN","name":"0PH1222","price":"From £130.49","dur":2},
+ {"type":"feature","icon":"home","title":"TRY BEFORE YOU COMMIT","sub":"Try up to 2 frames at home for 10 days","dur":2},
+ {"type":"end","headline":"SAME COAT. NEW FRAMES.","sub":"Gucci, Tom Ford, Saint Laurent & more","cta":"theeyecentre.com","small":["Prescription lenses by Essilor"],"dur":2.5}]}
