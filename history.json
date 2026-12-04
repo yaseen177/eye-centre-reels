@@ -910,5 +910,60 @@
    "post_id": "1330737563467275_122118864105533740"
   },
   "notes": "First education reel, made on request. Fixed: white logo on black glitch scene, source line spacing in mythfact, clinic end-card zoom."
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-04-secret-santa-pov.mp4",
+  "spec": "studio/specs/2026-12-04-secret-santa-pov.json",
+  "style": "gold",
+  "format": "versus",
+  "scenes": [
+   "pov",
+   "versus",
+   "shop",
+   "feature",
+   "end"
+  ],
+  "hook": "pov: 'POV: you're your own Secret Santa' over Gucci GG0692O (white photo card); versus 'WHICH ONE HAVE I EARNED?'; shop pan 'COME SAY HI'; feature 'TREAT YOURSELF' (Klarna/Clearpay); end 'TO: ME. FROM: ME.' (caption: 'POV: you're your own Secret Santa 🎁')",
+  "products": [
+   {
+    "handle": "gucci-gg0692o",
+    "price": "290.00",
+    "shown": "£290"
+   },
+   {
+    "handle": "tom-ford-ft5737-b",
+    "price": "340.49",
+    "shown": "£340.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "brand-wall.jpg"
+  ],
+  "music": {
+   "preset": "jingle",
+   "seed": 1204,
+   "key": 7
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#secretsanta"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17970541533227547"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2508094123013597",
+   "post_id": "1330737563467275_122119122417533740"
+  },
+  "notes": "No public offer live in Shopify (only private/individual codes) - full prices, no offer wording. Website banner and product pages still show 'Black Friday 30% off ... ends Saturday 5th December' - flagged to Abbas again. Rejected saint-laurent-sl-m97 (photo cropped at edge) and saint-laurent-sl-907 (clear frame, poor cut-out). Black Gucci frame shown on a white photo card (gucci-gg0692o-card.png) for contrast on the dark gold style. New cut-outs: gucci-gg0692o, tom-ford-ft5737-b."
  }
 ]
