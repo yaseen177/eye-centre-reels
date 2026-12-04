@@ -965,5 +965,60 @@
    "post_id": "1330737563467275_122119122417533740"
   },
   "notes": "No public offer live in Shopify (only private/individual codes) - full prices, no offer wording. Website banner and product pages still show 'Black Friday 30% off ... ends Saturday 5th December' - flagged to Abbas again. Rejected saint-laurent-sl-m97 (photo cropped at edge) and saint-laurent-sl-907 (clear frame, poor cut-out). Black Gucci frame shown on a white photo card (gucci-gg0692o-card.png) for contrast on the dark gold style. New cut-outs: gucci-gg0692o, tom-ford-ft5737-b."
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "manual (evening, Abbas asked for one now)",
+  "kind": "education",
+  "topic": "photochromic",
+  "file": "videos/2026-12-04-edu-photochromic.mp4",
+  "spec": "studio/specs/2026-12-04-edu-photochromic.json",
+  "style": "clinic",
+  "format": "animated explainer",
+  "opener": "lens hook",
+  "scenes": [
+   "lens:hook",
+   "lens:molecules",
+   "lens:indoors",
+   "lens:car",
+   "end"
+  ],
+  "hook": "lens hook (animated): 'DID YOU KNOW?' / 'How do these go dark in the sun?' (sun slides in, UV rays, lenses darken, 'sped up' tag); molecules 'HERE'S HOW'; indoors 'BACK INDOORS?'; car 'IN THE CAR?'; end 'TAG A FRIEND WHO HAS THESE' / 'Light-reactive lenses available online' (caption: 'Did you know? This is how light-reactive lenses go dark in the sun')",
+  "source": "ABDO",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 1255,
+   "key": 3
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "How do these go dark in the sun?",
+    "UV light hits tiny molecules in the lens. They change shape, and soak up light.",
+    "Back inside, they flip back. Clear again.",
+    "In the car, the windscreen blocks most UV.",
+    "Tag a friend who has these!"
+   ]
+  },
+  "caption_hashtags": [
+   "#didyouknow",
+   "#glasses",
+   "#eyewear",
+   "#opticians",
+   "#leicester"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17942114784406998"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2453196785499169",
+   "post_id": "1330737563467275_122119131873533740"
+  },
+  "notes": "Extra reel made on request (3rd today). First voiceover and first animated how-it-works reel (studio/explain.py). Abbas approved the photochromic topic and the 'Light-reactive lenses available' line."
  }
 ]

@@ -186,6 +186,16 @@ truly relevant and its page confirms the fact), no frames needed.
    don't use it until he approves.
 1b. **Voiceover** (section 3c) here too: next voice in the rotation, `"speed": 1.0`, calm and clear; say the fact in plain words and the
    source ("according to the NHS"); never more than the facts written in edu_topics.md.
+1c. **Animated "how it works" explainers (Abbas, 2026-12-04: "I really like animated videos like processes, e.g. did you
+   know how photochromic lenses work? That stuff goes viral").** Make roughly every second education reel an animated
+   explainer: open with "DID YOU KNOW?" and something moving from frame 1, then show the process step by step,
+   drawn in code (no photos), with the voice explaining. Existing animation: `lens` scenes in studio/explain.py
+   (photochromic: hook / molecules / indoors / car; example studio/specs/2026-12-04-edu-photochromic.json). For a new
+   process (e.g. how varifocals work, anti-reflection coating, polarised lenses vs glare, how an eye test works, how
+   lenses are made thinner), add new modes/scenes to explain.py, check the facts first (section 7.1; a lens or product
+   topic may also use ABDO or the lens maker), add the topic to edu_topics.md as "needs Abbas OK" and message him the draft
+   — don't post a new topic until he approves. Animations faster than real life get a "sped up" tag. Never claim a lens
+   protects, treats or prevents anything.
 2. **Style** `"clinic"` (white/mint + brand teal, so viewers recognise the series). 10–15 s, 3–5 scenes, ending with `end`.
 3. **Hook** (first 1.5 s must stop the scroll, same rules as section 3): open with an education scene that is itself a
    hook — `mythfact` ("MYTH OR FACT?" claim card, verdict stamp ~1.2 s), `quiz` (question + answer options) — or a viral
