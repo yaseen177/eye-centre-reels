@@ -166,7 +166,7 @@ class ViralScenes:
         c, bgcol = self.bg(i, lt)
         if self.st['bg'] == 'punch': c = Image.new('RGBA', (W, H), BLACK + (255,)); bgcol = BLACK
         self.top_logo(c, bgcol)
-        t = self.txt(('rt', i), lambda: _fit(sc.get('title', 'RATING FRAMES'), self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 150, size=150))
+        t = self.txt(('rt', i), lambda: _fit(sc.get('title', 'RATING FRAMES'), self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 150, size=150))
         place(c, self.head_fill(t, bgcol, accent=True), W / 2, 400, alpha=self.enter(lt, 0, .3))
         cd = self.card(sc); pin = ease_out(prog(lt, .1, .3))
         t_hit = min(1.1, dur * .45); ps = prog(lt, t_hit, .14)
@@ -182,7 +182,7 @@ class ViralScenes:
         c, bgcol = self.bg(i, lt)
         if self.st['bg'] == 'punch': c = Image.new('RGBA', (W, H), BLACK + (255,)); bgcol = BLACK
         self.top_logo(c, bgcol)
-        q = self.txt(('gq', i), lambda: _fit(sc.get('question', 'GUESS THE PRICE'), self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 160, size=150))
+        q = self.txt(('gq', i), lambda: _fit(sc.get('question', 'GUESS THE PRICE'), self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 160, size=150))
         place(c, self.head_fill(q, bgcol, accent=True), W / 2, 400, alpha=self.enter(lt, 0, .3))
         cd = self.card(sc, show_price=False); pin = ease_out(prog(lt, .1, .35))
         place(c, cd, W / 2, 960 + (1 - pin) * 200, alpha=pin)

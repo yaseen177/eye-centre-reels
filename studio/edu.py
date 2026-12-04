@@ -1,0 +1,237 @@
+"""Patient-education scenes for the engine (mixed into engine.Video). Use with the "clinic" style (or any style).
+
+  mythfact {"label": "MYTH OR FACT?", "claim": "Reading in dim light damages your eyes",
+            "verdict": "MYTH" | "FACT" | "HALF TRUE", "fact": "It can make your eyes tired, but it does no lasting harm.",
+            "source": "College of Optometrists"}
+           claim card -> verdict stamp slams on -> the explanation slides in. Give it 3-3.5 s.
+  quiz     {"question": "To drive, you must read a number plate from...", "options": ["10 metres", "20 metres", "50 metres"],
+            "answer": 1, "note": "That's the legal minimum - GOV.UK", "source": "GOV.UK"}
+           options pop in, a timer bar runs, then the right answer turns green. Give it 3-3.5 s.
+  steps    {"title": "THE 20-20-20 RULE", "steps": [{"big": "20", "text": "Every 20 minutes of screen time"}, ...],
+            "source": "College of Optometrists"}
+           up to 3 rows; numeric "big" values count up. ~1 s per row.
+  decode   {"title": "YOUR PRESCRIPTION, DECODED", "label": "Example", "boxes": [{"code": "SPH", "value": "-1.25",
+            "meaning": "The main lens power for short or long sight"}, ...], "source": ""}
+           a card of boxes (prescription / frame size); each box lights up in turn with its meaning. ~0.9 s per box.
+Every scene takes an optional "source" (small line at the bottom: where the fact comes from).
+Wording rules for education videos are in STUDIO.md (section 7) and studio/edu_topics.md.
+"""
+import math
+from PIL import Image, ImageDraw
+from lib import *
+
+RED2 = (214, 32, 44)
+GREEN = (22, 150, 88)
+AMBER = (214, 140, 20)
+TEAL_D = (16, 122, 98)
+
+
+def _wrap(txt, fnt, maxw):
+    words, lines, cur = txt.split(), [], ''
+    for w in words:
+        t = (cur + ' ' + w).strip()
+        if fnt.getlength(t) <= maxw or not cur: cur = t
+        else: lines.append(cur); cur = w
+    if cur: lines.append(cur)
+    return lines
+
+
+def text_block(txt, size, col, maxw, weight='Medium', lh=1.25, align='center', max_lines=5):
+    """multi-line text image (shrinks the font until it fits max_lines)"""
+    while True:
+        f = font('dm', size, weight); lines = _wrap(txt, f, maxw)
+        if len(lines) <= max_lines or size <= 30: break
+        size -= 4
+    ms = [text_mask(l, f) for l in lines]; step = int(size * lh)
+    wmax = max(m.width for m in ms); im = Image.new('RGBA', (wmax, step * len(ms) + 10), (0, 0, 0, 0))
+    for j, m in enumerate(ms):
+        x = (wmax - m.width) // 2 if align == 'center' else 0
+        im.alpha_composite(fill(m, col), (x, j * step + (step - m.height) // 2))
+    return im
+
+
+def verdict_col(v):
+    v = v.upper()
+    return RED2 if 'MYTH' in v or 'FALSE' in v or 'FICTION' in v else (GREEN if v in ('FACT', 'TRUE') else AMBER)
+
+
+class EduScenes:
+    # helpers
+    def _edu_head(self, c, i, key, txt, bgcol, y=400, maxh=150, lt=0.0):
+        if len(txt) > 24:                                  # long titles wrap onto 2-3 lines instead of shrinking
+            def blk():
+                f = self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton'
+                fn = font('dm', 86, 'Bold') if f == 'dm' else font(f, 96)
+                lines = _wrap(txt, fn, 940); ms = [text_mask(l, fn, track=2) for l in lines]; gap = 12
+                hh = sum(m.height for m in ms) + gap * (len(ms) - 1); out = Image.new('L', (max(m.width for m in ms), hh), 0); yy = 0
+                for m in ms: out.paste(m, ((out.width - m.width) // 2, yy)); yy += m.height + gap
+                return out
+            m = self.txt((key, i, 'blk'), blk)
+            place(c, self.head_fill(m, bgcol, accent=True), W / 2, y + m.height / 2 - 60, alpha=self.enter(lt, 0, .3))
+            return
+        m = self.txt((key, i), lambda: self._fit_head(txt, 940, maxh))
+        place(c, self.head_fill(m, bgcol, accent=True), W / 2, y, alpha=self.enter(lt, 0, .3))
+
+    def _fit_head(self, txt, maxw, maxh):
+        from engine import fit
+        f = self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton'
+        return fit(txt, f, maxw, maxh, size=150)
+
+    def _txtcol(self, bgcol):
+        return self.st['fg'] if bgcol is None else self.fg_on(bgcol)
+
+    def _source(self, c, i, sc, bgcol, lt, t0=.8):
+        if not sc.get('source'): return
+        m = self.txt(('src', i), lambda: text_block('Source: ' + sc['source'], 34, self.st['muted'] if bgcol is None else self.fg_on(bgcol), 900, 'Regular', max_lines=1))
+        place(c, m, W / 2, 1560, alpha=.85 * self.enter(lt, t0, .4))
+
+    def _plain_bg(self, i, lt):
+        c, bgcol = self.bg(i, lt)
+        if self.st['bg'] == 'punch': c = Image.new('RGBA', (W, H), (255, 255, 255, 255)); bgcol = (255, 255, 255)
+        return c, bgcol
+
+    def _vstamp(self, text, col):
+        key = ('vstamp', text)
+        if key in self.cache: return self.cache[key]
+        from engine import fit
+        m = fit(text, 'Anton', 560, 200, size=220); w, h = m.width + 100, m.height + 70
+        im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((4, 4, w - 5, h - 5), 28, fill=(255, 255, 255, 235), outline=col + (255,), width=14)
+        im.alpha_composite(fill(m, col), ((w - m.width) // 2, (h - m.height) // 2))
+        self.cache[key] = im; return im
+
+    # ---------------------------------------------------------------- myth / fact
+    def s_mythfact(self, i, sc, lt, dur):
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        self._edu_head(c, i, 'mfl', sc.get('label', 'MYTH OR FACT?'), bgcol, 390, 130, lt)
+        col = verdict_col(sc.get('verdict', 'MYTH'))
+        def card():
+            tb = text_block('“' + sc['claim'] + '”', 66, INK, 780, 'Bold', 1.2, max_lines=4)
+            cd = round_rect((940, max(400, tb.height + 160)), 36, (255, 255, 255), shadow=26); p = (cd.width - 920) // 2
+            cd.alpha_composite(tb, (p + (940 - tb.width) // 2, p + (cd.height - 2 * p - tb.height) // 2)); return cd
+        cd = self.txt(('mfc', i), card)
+        t_hit = min(1.2, dur * .38); pin = ease_out(prog(lt, .05, .3))
+        shake = 16 * math.exp(-(lt - t_hit) * 14) if lt > t_hit else 0
+        cy = 800
+        place(c, cd, W / 2 + math.sin(lt * 80) * shake, cy + (1 - pin) * 160, alpha=pin)
+        if lt > t_hit and 'MYTH' in sc.get('verdict', 'MYTH').upper():          # strike-through
+            ps = ease_out(prog(lt, t_hit, .18)); d = ImageDraw.Draw(c)
+            x0 = W / 2 - 360; x1 = x0 + 720 * ps; yy = cy
+            d.line([(x0, yy + 30), (x1, yy - 30 * (2 * ps - 1))], fill=col + (170,), width=10)
+        ps = prog(lt, t_hit, .14)
+        if ps > 0:
+            place(c, self._vstamp(sc.get('verdict', 'MYTH').upper(), col), W / 2 + 220, cy + cd.height / 2 - 30, scale=lerp(2.3, 1, ease_in(ps)), rot=-9, alpha=clamp(ps * 3))
+        if sc.get('fact'):
+            pf = self.enter(lt, t_hit + .45, .4)
+            if pf > 0:
+                fb = self.txt(('mff', i), lambda: text_block(sc['fact'], 58, self._txtcol(bgcol), 900, 'Medium', 1.28, max_lines=5))
+                place(c, fb, W / 2, cy + cd.height / 2 + 150 + fb.height / 2 + 30 * (1 - pf), alpha=pf)
+        self._source(c, i, sc, bgcol, lt, t_hit + .6)
+        return c
+
+    # ---------------------------------------------------------------- quiz
+    def s_quiz(self, i, sc, lt, dur):
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        q = self.txt(('qq', i), lambda: text_block(sc['question'], 70, self._txtcol(bgcol), 920, 'Bold', 1.18, max_lines=3))
+        place(c, q, W / 2, 330 + q.height / 2, alpha=self.enter(lt, 0, .3))
+        opts = sc['options'][:4]; ans = int(sc.get('answer', 0)); t_rev = max(1.4, dur * .55)
+        y0 = 330 + q.height + 150
+        for j, o in enumerate(opts):
+            p = ease_back(prog(lt, .25 + j * .15, .25))
+            if p <= 0: continue
+            right = j == ans; revealed = lt >= t_rev
+            bgc = (GREEN if right else (235, 235, 235)) if revealed else (255, 255, 255)
+            key = ('qo', i, j, revealed)
+            def pill(o=o, j=j, right=right, revealed=revealed, bgc=bgc):
+                im = round_rect((860, 140), 70, bgc, shadow=14); pd = (im.width - 860) // 2; d = ImageDraw.Draw(im)
+                lc = (255, 255, 255) if (revealed and right) else TEAL_D
+                d.ellipse((pd + 22, pd + 22, pd + 118, pd + 118), fill=lc + (255,))
+                lm = text_mask('ABCD'[j], font('dm', 52, 'Bold')); im.alpha_composite(fill(lm, GREEN if (revealed and right) else (255, 255, 255)), (pd + 70 - lm.width // 2, pd + 70 - lm.height // 2))
+                tc = (255, 255, 255) if (revealed and right) else (INK if not revealed else (120, 120, 120))
+                tb = text_block(o, 54, tc, 640, 'Bold', 1.1, 'left', 2); im.alpha_composite(tb, (pd + 150, pd + 70 - tb.height // 2))
+                if revealed and right:
+                    d.line([(pd + 770, pd + 72), (pd + 795, pd + 97), (pd + 835, pd + 45)], fill=(255, 255, 255, 255), width=12)
+                return im
+            im = self.txt(key, pill)
+            pop = 1 + .07 * math.exp(-(lt - t_rev) * 9) if (revealed and right) else 1
+            place(c, im, W / 2, y0 + j * 175, scale=p * pop, alpha=(.55 if (revealed and not right) else 1))
+        if lt < t_rev:                                    # timer bar
+            pb = prog(lt, .6, t_rev - .6); d = ImageDraw.Draw(c); yb = y0 + len(opts) * 175 - 20
+            d.rounded_rectangle((W / 2 - 400, yb, W / 2 + 400, yb + 16), 8, fill=(210, 220, 216, 255))
+            if pb > 0: d.rounded_rectangle((W / 2 - 400, yb, W / 2 - 400 + 800 * (1 - pb) + 1, yb + 16), 8, fill=TEAL_D + (255,))
+        elif sc.get('note'):
+            pn = self.enter(lt, t_rev + .3, .35)
+            nb = self.txt(('qn', i), lambda: text_block(sc['note'], 50, self._txtcol(bgcol), 900, 'Medium', 1.25, max_lines=3))
+            place(c, nb, W / 2, y0 + len(opts) * 175 + 10 + nb.height / 2 + 20 * (1 - pn), alpha=pn)
+        self._source(c, i, sc, bgcol, lt, t_rev + .5)
+        return c
+
+    # ---------------------------------------------------------------- steps
+    def s_steps(self, i, sc, lt, dur):
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        self._edu_head(c, i, 'stt', sc.get('title', ''), bgcol, 400, 150, lt)
+        rows = sc['steps'][:3]; per = max(.6, (dur - .6) / len(rows))
+        ac = TEAL_D if self.st['bg'] == 'clinic' else (GOLD if self.st['bg'] == 'dark' else (RED2 if self.st['bg'] == 'punch' else (138, 118, 80)))
+        for j, r in enumerate(rows):
+            p = self.enter(lt, .3 + j * per, .3)
+            if p <= 0: continue
+            big = str(r.get('big', j + 1))
+            if big.isdigit():                              # count up
+                big = str(int(round(int(big) * ease_out(prog(lt, .3 + j * per, .45)))))
+            from engine import fit
+            bm = fit(big, 'Anton', 250, 190, size=200)
+            y = 690 + j * 290
+            place(c, fill(bm, ac), 230, y + (1 - p) * 40, alpha=p)
+            tb = self.txt(('stx', i, j), lambda r=r: text_block(r['text'], 56, self._txtcol(bgcol), 580, 'Medium', 1.22, 'left', 3))
+            c.alpha_composite(with_alpha(tb, p), (390 + int((1 - p) * 40), int(y - tb.height / 2)))
+        self._source(c, i, sc, bgcol, lt, .3 + len(rows) * per - .2)
+        return c
+
+    # ---------------------------------------------------------------- decode
+    def s_decode(self, i, sc, lt, dur):
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        self._edu_head(c, i, 'dct', sc.get('title', ''), bgcol, 390, 140, lt)
+        boxes = sc['boxes'][:4]; n = len(boxes); per = max(.6, (dur - .5) / n); k = min(n - 1, int(max(0, lt - .4) / per)) if lt >= .4 else -1
+        cw = 960; bw = (cw - 60 - 24 * (n - 1)) // n
+        card = self.txt(('dcc', i), lambda: round_rect((cw, 330), 34, (255, 255, 255), shadow=24)).copy()
+        pd = (card.width - cw) // 2; d = ImageDraw.Draw(card)
+        if sc.get('label'):
+            lm = text_mask(sc['label'].upper(), font('dm', 28, 'Bold'), track=6); card.alpha_composite(fill(lm, (130, 136, 132)), (pd + 30, pd + 20))
+        for j, b in enumerate(boxes):
+            x = pd + 30 + j * (bw + 24); on = j == k
+            d.rounded_rectangle((x, pd + 70, x + bw, pd + 300), 22, fill=(TEAL_D if on else (243, 246, 245)) + (255,))
+            cm = text_mask(b['code'], font('dm', 40, 'Bold'), track=4); card.alpha_composite(fill(cm, (255, 255, 255) if on else (110, 120, 116)), (x + (bw - cm.width) // 2, pd + 100))
+            if b.get('value'):
+                from engine import fit
+                vm = fit(b['value'], 'Anton', bw - 30, 110, size=110); card.alpha_composite(fill(vm, (255, 255, 255) if on else INK), (x + (bw - vm.width) // 2, pd + 160))
+        pin = ease_out(prog(lt, .05, .35)); cy = 880
+        place(c, card, W / 2, cy + (1 - pin) * 150, alpha=pin)
+        if k >= 0:
+            u = lt - .4 - k * per; pm = self.enter(u, 0, .25)
+            x = W / 2 - cw / 2 + 30 + k * (bw + 24) + bw / 2
+            d2 = ImageDraw.Draw(c); ya = cy + 175
+            d2.polygon([(x - 26, ya + 30), (x + 26, ya + 30), (x, ya)], fill=TEAL_D + (int(255 * pm),))
+            mb = self.txt(('dcm', i, k), lambda: text_block(boxes[k]['meaning'], 60, self._txtcol(bgcol), 920, 'Bold', 1.22, max_lines=4))
+            place(c, mb, W / 2, ya + 70 + mb.height / 2 + 25 * (1 - pm), alpha=pm)
+        self._source(c, i, sc, bgcol, lt, .6)
+        return c
+
+    # ---------------------------------------------------------------- sounds
+    def edu_audio(self, tr, sfx, tone):
+        for i, (a, e, sc) in enumerate(self.scenes):
+            t = sc['type']; dur = e - a
+            if t == 'mythfact':
+                th = a + min(1.2, dur * .38); tr.add(sfx.whoosh(.2, .25), a)
+                tr.add(sfx.impact(.8, .3), th); tr.add(sfx.bell(tone(1 if 'MYTH' in sc.get('verdict', 'MYTH').upper() else 4), .16, .8), th + .05)
+            elif t == 'quiz':
+                tr_ = max(1.4, dur * .55)
+                for j in range(len(sc['options'][:4])): tr.add(sfx.blip(900 + 120 * j, .16), a + .25 + j * .15)
+                k = .7
+                while k < tr_ - .05: tr.add(sfx.click(.25), a + k); k += .25
+                tr.add(sfx.bell(tone(4), .22, 1.0), a + tr_); tr.add(sfx.bell(tone(6), .16, 1.0), a + tr_ + .09)
+            elif t == 'steps':
+                rows = sc['steps'][:3]; per = max(.6, (dur - .6) / len(rows))
+                for j in range(len(rows)): tr.add(sfx.bell(tone(j + 2), .16, .6), a + .3 + j * per); tr.add(sfx.whoosh(.18, .15), a + .25 + j * per)
+            elif t == 'decode':
+                n = len(sc['boxes'][:4]); per = max(.6, (dur - .5) / n)
+                for j in range(n): tr.add(sfx.bell(tone(j + 1), .15, .5), a + .4 + j * per)

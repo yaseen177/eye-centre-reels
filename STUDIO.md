@@ -7,6 +7,11 @@ ones). Until **2026-12-01 inclusive** (end of the Black Friday sale) a second sc
 **~12:47 UK**; from 2026-12-02 it is one reel a day again (evening). Each run makes exactly one reel. When there are two
 runs in a day, the second must differ from the first in hook type, products and style (check today's history entries).
 
+**Education reel (Abbas, 2026-12-04):** in addition, a second scheduled run posts **one patient-education reel a day at
+~12:47 UK** (optometry / eye-care tips, myths, quizzes). It follows section 7 below and never replaces the evening reel.
+In history.json every entry has `"kind": "product"` (the evening reel) or `"kind": "education"` (older entries without
+`kind` are product reels).
+
 **Every video is brand new.** Never re-post or re-upload an existing video (the Black Friday reels "Stop Scrolling",
 "Designer frames never go on sale" and the original Black Friday reel are running as paid Meta ads; the slot machine
 video is retired). Abbas wants funny intros, viral/trending formats, animation and hooks that stop the scroll.
@@ -99,6 +104,17 @@ video is retired). Abbas wants funny intros, viral/trending formats, animation a
    overlaps, runs off screen or is too small. Then render:
    `python3 -I studio/engine.py <spec> videos/<date>-<slug>.mp4`
 
+## 3b. Music — change it every reel (Abbas, 2026-12-04: "it always sounds the same")
+The engine writes its own original music (studio/music.py; no samples, no copyrighted songs). Every spec must set
+`"music": {"preset": "<name>", "seed": <MMDD of today, +50 for the education reel>}` — the seed changes the key, chords
+and melody. Presets: house, disco, garage, funk, synthwave, trap, pop, lofi, piano, jingle (descriptions at the top of
+studio/music.py). Rules:
+- Never use the same preset as any of the last 3 reels in history.json (both kinds). Cycle through all of them.
+- Match the mood: energetic product reels → house / disco / garage / funk / synthwave / trap / pop;
+  education reels → lofi / piano / pop / garage (calm, easy to listen to while reading).
+- `jingle` (sleigh bells) only from 1 to 26 December. `classic` / `soft` are the old soundtrack: don't use them.
+- The render prints `music=… seed=… key=…`: log it in history as `"music": {"preset": …, "seed": …, "key": …}`.
+
 ## 4. Website features you may use (approved wording)
 | Feature | Say | Never say |
 |---|---|---|
@@ -130,12 +146,47 @@ jackpots, spinning reels), anything about patients.
    - Facebook: connector `facebook_organic`, account `1330737563467275`, action `create_reel`,
      params `{video_url, description: caption}`
    If Meta can't fetch the video yet, wait 2 minutes and retry once.
-4. Append to `history.json`: date, file, style, format, hook, product handles, offer, `shop_photos` (list of
-   store photo files used, or []), IG/FB result. Commit + push.
+4. Append to `history.json`: date, `kind`, file, style, format, hook, product handles, offer, `shop_photos` (list of
+   store photo files used, or []), `music` (preset, seed, key), IG/FB result (education: also `topic`). Commit + push.
 5. Message Abbas: what was posted, the hook, the products, and the links (or the exact error).
+
+## 7. Daily education reel (lunchtime run, ~12:47 UK)
+Goal: one short, genuinely useful eye-care reel a day that builds trust ("your local optometrist explains"), then
+"Book an eye test in Leicester — book.theeyecentre.com". Not a product ad: no prices, no offers (unless a product is
+truly relevant and its page confirms the fact), no frames needed.
+1. **Topic.** Pick a topic marked **ready** in `studio/edu_topics.md` that has not been used in the last 21 days
+   (history `topic`). Use only the facts written there (you may shorten them, never change their meaning or add facts).
+   If every ready topic was used in the last 21 days, reuse the oldest with a different format and new wording.
+   Never use a topic marked "needs Abbas OK". If you think of a good new topic, check it on nhs.uk / gov.uk /
+   lookafteryoureyes.org / moorfields.nhs.uk, add it to edu_topics.md as "needs Abbas OK" and mention it to Abbas —
+   don't use it until he approves.
+2. **Style** `"clinic"` (white/mint + brand teal, so viewers recognise the series). 10–15 s, 3–5 scenes, ending with `end`.
+3. **Hook** (first 1.5 s must stop the scroll, same rules as section 3): open with an education scene that is itself a
+   hook — `mythfact` ("MYTH OR FACT?" claim card, verdict stamp ~1.2 s), `quiz` (question + answer options) — or a viral
+   opener with education wording (`chat`: Mum "Is it true reading in the dark ruins your eyes?"; `pov`: "POV: your
+   optometrist hears you've been sleeping in your contact lenses"; `search`: "do screens damage your eyes?"; `glitch`:
+   "WAIT." / "DON'T RINSE" / "YOUR LENSES IN TAP WATER"). Rotate openers; never the same opener as the previous
+   education reel. Humour must punch at habits and myths, never at people, their eyes, eyesight or any condition.
+   No humour at all on urgent-symptom topics.
+4. **Scenes** (studio/edu.py; example `studio/examples/edu-myth.json` and `studio/examples/edu-quiz.json`):
+   `mythfact`, `quiz`, `steps` (up to 3 numbered rows), `decode` (prescription / frame-size boxes), plus `feature` /
+   `list` / `hook`. Put `"source": "NHS"` / `"College of Optometrists"` / `"GOV.UK"` / `"Moorfields Eye Hospital"`
+   on every scene that states a fact. Feature icons: eye, sun, screen, car, drop, calendar, check, lens, home, tryon.
+5. **End card:** headline (e.g. "SAVE THIS FOR LATER", "SEND THIS TO YOUR MUM"), sub "Book an eye test in Leicester",
+   cta "book.theeyecentre.com", small ["General advice. Ask your optometrist about your own eyes."].
+6. **Caption:** hook line; the fact in 1–2 plain sentences; "Source: <name>"; "Book an eye test in Leicester:
+   book.theeyecentre.com"; at most 5 hashtags (e.g. #eyehealth #optometrist #eyetest #leicester #opticians).
+7. **Never:** diagnose or tell anyone what their symptoms mean; promise results; claim a product or lens protects,
+   treats or prevents anything; blue-light claims; mention OCT or any scan/machine; patients, case stories or
+   testimonials; prices of eye tests; anything not in edu_topics.md. Say "NHS eye tests if you're eligible" (or the
+   NHS eligibility facts as written) — not "free eye tests" in general.
+8. Contact sheet → check every word is readable, nothing overlaps the stamp/logo, the source line is visible →
+   render `videos/<date>-edu-<topic>.mp4` → publish exactly as section 5 → history entry with `"kind": "education"`,
+   `"topic"`, `"music"`, opener and wording → message Abbas: topic, hook, links (or the exact error).
 
 ## Hard rules
 - Organic posts only. Never create or change ads, budgets, discounts, products or the theme.
 - If anything in sections 1–4 can't be verified, leave it out rather than guess.
+- Health facts only in education reels, only from studio/edu_topics.md (section 7). Product reels make no health claims.
 - If the run can't produce a good video, post nothing and tell Abbas why.
 - Delete videos older than 60 days from `videos/` (they are already posted) to keep the repo small.

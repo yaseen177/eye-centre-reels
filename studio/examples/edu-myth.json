@@ -1,0 +1,5 @@
+{"style":"clinic","music":{"preset":"lofi","seed":1204},"scenes":[
+ {"type":"mythfact","label":"MYTH OR FACT?","claim":"Looking at screens all day damages your eyes","verdict":"MYTH","fact":"There's no evidence that looking at screens harms your eyes.","source":"College of Optometrists","dur":3.5},
+ {"type":"steps","title":"TIRED EYES? TRY 20-20-20","steps":[{"big":"20","text":"Every 20 minutes of screen time..."},{"big":"20","text":"...look at something about 20 feet away..."},{"big":"20","text":"...for about 20 seconds."}],"source":"College of Optometrists","dur":4},
+ {"type":"feature","icon":"calendar","title":"DUE AN EYE TEST?","sub":"The NHS recommends one every 2 years","dur":2},
+ {"type":"end","headline":"SAVE THIS FOR LATER","sub":"Book an eye test in Leicester","cta":"book.theeyecentre.com","small":["General advice. Ask your optometrist about your own eyes."],"dur":2.5}]}

@@ -5,7 +5,9 @@
 
 Spec:
 {
-  "style": "gold" | "cream" | "punch",          # gold = black & gold, cream = luxury, punch = red/black/white
+  "style": "gold" | "cream" | "punch" | "clinic",  # gold = black & gold, cream = luxury, punch = red/black/white,
+                                                   # clinic = white/mint + brand teal (education reels)
+  "music": {"preset": "house", "seed": 1204},      # original soundtrack, see studio/music.py (change it every reel)
   "scenes": [ {"type": ..., "dur": seconds, ...}, ... ]      # dur is rounded to the beat (0.5 s)
 }
 Scene types (every scene shows the logo at the top; "end" shows it large):
@@ -19,21 +21,25 @@ Scene types (every scene shows the logo at the top; "end" shows it large):
   + viral formats (chat, pov, glitch, rate, guess, search): see studio/viral.py
   + real shop photos (shop, pan or print): see studio/store.py
   + game-mission theme (mission, loot, complete): see studio/game.py
+  + patient education (mythfact, quiz, steps, decode): see studio/edu.py
   end      {"headline": "...", "sub": "...", "cta": "theeyecentre.com", "small": ["line", "line"]}
 """
-import sys, os, json, subprocess, tempfile
+import sys, os, json, subprocess, tempfile, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 import sfx
+import music
 from viral import ViralScenes
 from store import StoreScenes
 from game import GameScenes
+from edu import EduScenes
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RED2 = (214, 32, 44)
 STYLES = {
     'gold':  dict(bg='dark', fg=CREAM, accent='gold', muted=(200, 192, 180), card=(255, 255, 255), card_fg=INK, badge_bg=BLACK, badge_fg=GOLD, logo_txt=(255, 255, 255), pill=GOLD, pill_fg=BLACK, head='Anton', music='beat'),
     'punch': dict(bg='punch', fg=(255, 255, 255), accent='red', muted=(200, 200, 200), card=(255, 255, 255), card_fg=BLACK, badge_bg=RED2, badge_fg=(255, 255, 255), logo_txt=(255, 255, 255), pill=(255, 255, 255), pill_fg=BLACK, head='Anton', music='beat'),
+    'clinic': dict(bg='clinic', fg=INK, accent='teal', muted=(92, 108, 102), card=(255, 255, 255), card_fg=INK, badge_bg=(16, 122, 98), badge_fg=(255, 255, 255), logo_txt=INK, pill=(16, 122, 98), pill_fg=(255, 255, 255), head='dm', music='soft'),
     'cream': dict(bg='cream', fg=(27, 46, 27), accent='goldtext', muted=(110, 112, 100), card=(255, 255, 255), card_fg=(27, 46, 27), badge_bg=(27, 46, 27), badge_fg=(245, 241, 232), logo_txt=INK, pill=(27, 46, 27), pill_fg=(245, 241, 232), head='CG500', music='soft'),
 }
 CREAM_BG = (245, 241, 232)
@@ -42,6 +48,7 @@ CREAM_BG = (245, 241, 232)
 # ------------------------------------------------------------------ helpers
 def accent_fill(mask, st):
     if st['accent'] == 'gold': return gold_fill(mask)
+    if st['accent'] == 'teal': return fill(mask, (16, 122, 98))
     if st['accent'] == 'goldtext': return gold_fill(mask, top=(200, 170, 110), mid=(138, 118, 80), bot=(96, 80, 50))
     return fill(mask, RED2)
 
@@ -52,11 +59,12 @@ def fit(txt, fname, maxw, maxh, size=400, track=4):
 
 def make_bg(kind):
     if kind == 'dark': return bg_black()
-    if kind == 'cream':
+    if kind in ('cream', 'clinic'):
+        base = CREAM_BG if kind == 'cream' else (241, 249, 246)
         yy, xx = np.mgrid[0:H, 0:W]
         d = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * .45) / H) ** 2); k = np.clip(1 - d * .35, .82, 1)
         arr = np.zeros((H, W, 3))
-        for i in range(3): arr[:, :, i] = CREAM_BG[i] * k + (1 - k) * 200
+        for i in range(3): arr[:, :, i] = base[i] * k + (1 - k) * (200 if kind == 'cream' else 214)
         arr += np.random.default_rng(5).normal(0, 1.6, arr.shape)
         return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), 'RGB').convert('RGBA')
     return Image.new('RGBA', (W, H), BLACK + (255,))
@@ -96,13 +104,29 @@ def icon(name, col, D=280):
         d.rectangle([P(.08, .3), P(.6, .68)], outline=c, width=w)
         d.line([P(.6, .42), P(.78, .42), P(.92, .55), P(.92, .68), P(.6, .68)], fill=c, width=w, joint='curve')
         for x in (.25, .75): d.ellipse([P(x - .07, .64), P(x + .07, .78)], outline=c, width=w)
+    elif name == 'eye':
+        d.arc([P(.08, .28), P(.92, 1.02)], 200, 340, fill=c, width=w); d.arc([P(.08, -.02), P(.92, .72)], 20, 160, fill=c, width=w)
+        d.ellipse([P(.36, .36), P(.64, .64)], outline=c, width=w); d.ellipse([P(.46, .46), P(.54, .54)], fill=c)
+    elif name == 'sun':
+        d.ellipse([P(.32, .32), P(.68, .68)], outline=c, width=w)
+        for k in range(8):
+            a = k * math.pi / 4; d.line([P(.5 + .27 * math.cos(a), .5 + .27 * math.sin(a)), P(.5 + .42 * math.cos(a), .5 + .42 * math.sin(a))], fill=c, width=w)
+    elif name == 'screen':
+        d.rounded_rectangle([P(.1, .18), P(.9, .7)], radius=6 * S, outline=c, width=w)
+        d.line([P(.5, .7), P(.5, .84)], fill=c, width=w); d.line([P(.32, .86), P(.68, .86)], fill=c, width=w)
+    elif name == 'car':
+        d.line([P(.1, .62), P(.1, .5), P(.25, .48), P(.36, .3), P(.66, .3), P(.78, .48), P(.9, .52), P(.9, .62), P(.1, .62)], fill=c, width=w, joint='curve')
+        for x in (.28, .72): d.ellipse([P(x - .08, .56), P(x + .08, .72)], outline=c, width=w)
+    elif name == 'drop':
+        d.polygon([P(.5, .1), P(.72, .5), P(.28, .5)], outline=None, fill=None); d.line([P(.5, .1), P(.28, .52)], fill=c, width=w); d.line([P(.5, .1), P(.72, .52)], fill=c, width=w)
+        d.arc([P(.26, .36), P(.74, .86)], 0, 180, fill=c, width=w); d.arc([P(.26, .36), P(.74, .86)], 155, 25, fill=c, width=w)
     else:
         star(d, D * S / 2, D * S / 2, D * S * .4, c)
     ICONS[k] = im.resize((D, D), Image.LANCZOS); return ICONS[k]
 
 
 # ------------------------------------------------------------------ the renderer
-class Video(ViralScenes, StoreScenes, GameScenes):
+class Video(ViralScenes, StoreScenes, GameScenes, EduScenes):
     def __init__(self, spec, base_dir):
         self.spec = spec; self.base = base_dir
         self.st = STYLES[spec.get('style', 'gold')]
@@ -161,7 +185,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
         return accent_fill(mask, self.st) if accent else fill(mask, self.st['fg'])
 
     def top_logo(self, c, bgcol):
-        lg = self.logo_dark if (bgcol == (255, 255, 255) or self.st['bg'] == 'cream') else self.logo
+        lg = self.logo_dark if (bgcol == (255, 255, 255) or self.st['bg'] in ('cream', 'clinic')) else self.logo
         place(c, lg, W / 2, 190)
 
     def enter(self, lt, t0=0.0, d=.25):
@@ -187,7 +211,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
             if j > k: continue
             im = self.head_fill(m, bgcol, accent=(j == len(lines) - 1))
             pj = prog(lt, j * per, .22)
-            if self.st['bg'] == 'cream':
+            if self.st['bg'] in ('cream', 'clinic'):
                 place(c, im, W / 2, cy + 30 * (1 - ease_out(pj)), alpha=ease_out(pj))
             else:
                 place(c, im, W / 2, cy, scale=lerp(1.6, 1, ease_in(pj)) if pj < 1 else 1, alpha=clamp(pj * 3))
@@ -196,17 +220,17 @@ class Video(ViralScenes, StoreScenes, GameScenes):
 
     def s_big(self, i, sc, lt, dur):
         c, bgcol = self.bg(i, lt); self.top_logo(c, bgcol)
-        m = self.txt(('big', i), lambda: fit(sc['text'], self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 960, 560, size=480))
+        m = self.txt(('big', i), lambda: fit(sc['text'], self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 960, 560, size=480))
         im = self.head_fill(m, bgcol, accent=True)
         p = prog(lt, 0, .2)
-        if self.st['bg'] == 'cream':
+        if self.st['bg'] in ('cream', 'clinic'):
             place(c, im, W / 2, 800, alpha=ease_out(prog(lt, 0, .6)), scale=1 + .02 * ease_out(prog(lt, 0, 2)))
         else:
             place(c, im, W / 2, 800, scale=lerp(2.2, 1, ease_in(p)) if p < 1 else 1 + .04 * math.exp(-(lt - .2) * 8) * math.cos((lt - .2) * 30), alpha=clamp(p * 3))
             if 0 < prog(lt, 1.0, .55) < 1 and self.st['bg'] == 'dark':
                 sh = shine(m, prog(lt, 1.0, .55)); c.alpha_composite(sh, (int(W / 2 - sh.width / 2), int(800 - sh.height / 2)))
         if sc.get('sub'):
-            ms = self.txt(('bigsub', i), lambda: fit(sc['sub'], 'dm' if self.st['bg'] == 'cream' else 'Anton', 940, 170 if self.st['bg'] != 'cream' else 60, size=170 if self.st['bg'] != 'cream' else 52, track=10 if self.st['bg'] == 'cream' else 6))
+            ms = self.txt(('bigsub', i), lambda: fit(sc['sub'], 'dm' if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 170 if self.st['bg'] != 'cream' else 60, size=170 if self.st['bg'] != 'cream' else 52, track=10 if self.st['bg'] in ('cream', 'clinic') else 6))
             pe = self.enter(lt, .5, .3); place(c, self.head_fill(ms, bgcol), W / 2, 1160 + 30 * (1 - pe), alpha=pe)
         if sc.get('small'):
             mm = self.txt(('bigsmall', i), lambda: text_mask(sc['small'], font('CG500i', 64)))
@@ -257,7 +281,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
         self.top_logo(c, bgcol)
         cd = self.card(sc)
         pin = ease_out(prog(lt, 0, .25)); pout = ease_in(prog(lt, dur - .16, .16)) if not sc.get('last') else 0
-        if self.st['bg'] == 'cream':
+        if self.st['bg'] in ('cream', 'clinic'):
             place(c, cd, W / 2, 1000 - 14 * math.sin(lt / dur * math.pi), alpha=pin * (1 - pout))
             x = W / 2
         else:
@@ -267,7 +291,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
             ps = prog(lt, .25, .2)
             if ps > 0: place(c, self.badge(sc['badge']), x + 380, 1000 - 360, scale=ease_back(ps) * .95, rot=12, alpha=1 - pout)
         if sc.get('headline'):
-            m = self.txt(('ph', i), lambda: fit(sc['headline'], self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 130, size=150))
+            m = self.txt(('ph', i), lambda: fit(sc['headline'], self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 130, size=150))
             place(c, self.head_fill(m, bgcol, accent=True), W / 2, 420, alpha=self.enter(lt, 0, .3))
         return c
 
@@ -275,7 +299,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
         c, bgcol = self.bg(i, lt)
         if self.st['bg'] == 'punch': c = Image.new('RGBA', (W, H), BLACK + (255,)); bgcol = BLACK
         self.top_logo(c, bgcol)
-        q = self.txt(('vq', i), lambda: fit(sc.get('question', 'Which would you pick?'), self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 220, size=150))
+        q = self.txt(('vq', i), lambda: fit(sc.get('question', 'Which would you pick?'), self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 220, size=150))
         place(c, self.head_fill(q, bgcol, accent=True), W / 2, 420, alpha=self.enter(lt, 0, .3))
         for j, key in enumerate(('a', 'b')):
             cd = self.card(sc[key], w=480, h=640)
@@ -293,11 +317,11 @@ class Video(ViralScenes, StoreScenes, GameScenes):
 
     def s_feature(self, i, sc, lt, dur):
         c, bgcol = self.bg(i, lt); self.top_logo(c, bgcol)
-        col = self.fg_on(bgcol) if bgcol else (GOLD if self.st['bg'] == 'dark' else (138, 118, 80))
+        col = self.fg_on(bgcol) if bgcol else (GOLD if self.st['bg'] == 'dark' else ((16, 122, 98) if self.st['bg'] == 'clinic' else (138, 118, 80)))
         if self.st['bg'] == 'punch' and bgcol == (255, 255, 255): col = RED2
         ic = icon(sc.get('icon', 'spark'), col)
         pi = ease_back(prog(lt, 0, .35)); place(c, ic, W / 2, 680, scale=pi)
-        t = self.txt(('ft', i), lambda: fit(sc['title'], self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 300, size=140))
+        t = self.txt(('ft', i), lambda: fit(sc['title'], self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 300, size=140))
         pe = self.enter(lt, .25, .35); place(c, self.head_fill(t, bgcol, accent=False), W / 2, 980 + 30 * (1 - pe), alpha=pe)
         if sc.get('sub'):
             s = self.txt(('fs', i), lambda: fit(sc['sub'], 'CG500i', 900, 200, size=72, track=0))
@@ -307,7 +331,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
 
     def s_list(self, i, sc, lt, dur):
         c, bgcol = self.bg(i, lt); self.top_logo(c, bgcol)
-        t = self.txt(('lt', i), lambda: fit(sc['title'], self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 220, size=130))
+        t = self.txt(('lt', i), lambda: fit(sc['title'], self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 220, size=130))
         place(c, self.head_fill(t, bgcol, accent=True), W / 2, 480, alpha=self.enter(lt, 0, .3))
         items = sc['items'][:5]; per = max(.35, (dur - .8) / max(1, len(items)))
         for j, it in enumerate(items):
@@ -316,7 +340,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
             m = self.txt(('li', i, j), lambda: fit(it, 'dm', 880, 64, size=56, track=0))
             col = self.st['fg'] if bgcol is None else self.fg_on(bgcol)
             row = Image.new('RGBA', (min(W - 120, m.width + 90), 80), (0, 0, 0, 0)); d = ImageDraw.Draw(row)
-            ac = GOLD if self.st['bg'] == 'dark' else (RED2 if self.st['bg'] == 'punch' else (138, 118, 80))
+            ac = GOLD if self.st['bg'] == 'dark' else (RED2 if self.st['bg'] == 'punch' else ((16, 122, 98) if self.st['bg'] == 'clinic' else (138, 118, 80)))
             d.ellipse((6, 22, 42, 58), fill=ac + (255,)); d.line([(15, 40), (22, 48), (34, 31)], fill=(255, 255, 255, 255), width=5)
             row.alpha_composite(fill(m, col), (70, (80 - m.height) // 2))
             place(c, row, W / 2 + (1 - p) * 60, 700 + j * 130, alpha=p)
@@ -328,7 +352,7 @@ class Video(ViralScenes, StoreScenes, GameScenes):
         lg = self.logo_big if self.st['bg'] != 'cream' else logo_lockup(140, INK)
         pl = self.enter(lt, 0, .45); place(c, lg, W / 2, 470 + 30 * (1 - pl), alpha=pl)
         if sc.get('headline'):
-            m = self.txt(('eh', i), lambda: fit(sc['headline'], self.st['head'] if self.st['bg'] == 'cream' else 'Anton', 940, 150, size=130))
+            m = self.txt(('eh', i), lambda: fit(sc['headline'], self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 150, size=130))
             p = prog(lt, .4, .2)
             place(c, self.head_fill(m, bgcol, accent=True), W / 2, 760, scale=lerp(1.5, 1, ease_in(p)) if (p < 1 and self.st['bg'] != 'cream') else 1, alpha=clamp(p * 3))
         if sc.get('sub'):
@@ -359,6 +383,37 @@ class Video(ViralScenes, StoreScenes, GameScenes):
     def audio(self, path):
         tr = sfx.Track(self.total)
         soft = self.st['music'] == 'soft'
+        bed, info = music.compose(self.total, self.spec.get('music'), self.scenes, fallback='soft' if soft else 'classic')
+        self.music_info = info
+        preset = info['preset']
+        if bed is None:
+            soft = preset == 'soft'; self.legacy_bed(tr, soft)
+        else:
+            tr.add_stereo(bed, 0, 1.7); soft = preset in music.CALM
+        pent = info.get('pent') or [659.25, 783.99, 880, 987.77, 1046.5, 1174.66]
+        tone = (lambda k: music.hz(pent[k % len(pent)] + 12)) if info.get('pent') else (lambda k: pent[k % len(pent)])
+        for i, (a, e, sc) in enumerate(self.scenes):
+            typ = sc['type']
+            if preset == 'soft': tr.add(sfx.bell(tone(i), .18, 1.2), a)
+            elif soft:
+                if i: tr.add(sfx.whoosh(.3, .16), a - .12)
+                if typ == 'end': tr.add(sfx.bell(tone(5), .14, 1.4), a + .4)
+            else:
+                if typ in ('hook', 'big', 'end'): tr.add(sfx.impact(.9 if typ != 'hook' else .6, .35), a + (0.2 if typ == 'big' else 0))
+                if typ == 'hook':
+                    n = len(sc['lines']); per = (e - a) / n
+                    for j in range(1, n): tr.add(sfx.impact(.5, .2), a + j * per)
+                if typ == 'product': tr.add(sfx.whoosh(.22, .3), a - .06); tr.add(sfx.blip(), a + .25)
+            if typ == 'list':
+                for j in range(len(sc['items'][:5])): tr.add(sfx.bell(tone(j + 2), .12, .5), a + .4 + j * max(.35, (e - a - .8) / max(1, len(sc['items'][:5]))))
+        self.viral_audio(tr, sfx)
+        self.store_audio(tr, sfx)
+        self.game_audio(tr, sfx)
+        if hasattr(self, 'edu_audio'): self.edu_audio(tr, sfx, tone)
+        tr.save(path, fade=.8 if soft else .6, drive=.7 if soft else .9)
+
+    def legacy_bed(self, tr, soft):
+        """the original soundtrack (music: "classic" / "soft")"""
         roots = [55.0, 43.65, 65.41, 49.0]
         if soft:
             chords = [[110, 130.81, 164.81], [87.31, 110, 130.81], [130.81, 164.81, 196], [98, 123.47, 146.83]]
@@ -375,21 +430,6 @@ class Video(ViralScenes, StoreScenes, GameScenes):
                 if b % 2: tr.add(sfx.snare(.45), t)
                 tr.add(sfx.bass(roots[(b // 4) % 4], .45, .35), t)
             b += 1
-        notes = [659.25, 783.99, 880, 987.77, 1046.5, 1174.66]
-        for i, (a, e, sc) in enumerate(self.scenes):
-            if soft: tr.add(sfx.bell(notes[i % len(notes)], .18, 1.2), a)
-            else:
-                if sc['type'] in ('hook', 'big', 'end'): tr.add(sfx.impact(.9 if sc['type'] != 'hook' else .6, .35), a + (0.2 if sc['type'] == 'big' else 0))
-                if sc['type'] == 'hook':
-                    n = len(sc['lines']); per = (e - a) / n
-                    for j in range(1, n): tr.add(sfx.impact(.5, .2), a + j * per)
-                if sc['type'] == 'product': tr.add(sfx.whoosh(.22, .3), a - .06); tr.add(sfx.blip(), a + .25)
-                if sc['type'] == 'list':
-                    for j in range(len(sc['items'][:5])): tr.add(sfx.blip(990 + 110 * j, .16), a + .4 + j * max(.35, (e - a - .8) / max(1, len(sc['items'][:5]))))
-        self.viral_audio(tr, sfx)
-        self.store_audio(tr, sfx)
-        self.game_audio(tr, sfx)
-        tr.save(path, fade=.8 if soft else .6, drive=.7 if soft else .9)
 
 
 def render(spec, out, base_dir):
@@ -407,7 +447,8 @@ def render(spec, out, base_dir):
     subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                            '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp_out])
     os.replace(tmp_out, out)
-    print(f'rendered {out}  {v.total:.1f}s')
+    mi = getattr(v, 'music_info', {})
+    print(f'rendered {out}  {v.total:.1f}s  music={mi.get("preset")} seed={mi.get("seed")} key={mi.get("key")}')
 
 
 def contact(spec, out, base_dir):

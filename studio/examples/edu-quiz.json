@@ -1,0 +1,4 @@
+{"style":"clinic","music":{"preset":"piano","seed":77},"scenes":[
+ {"type":"quiz","question":"To drive, you must be able to read a number plate from...","options":["10 metres away","20 metres away","50 metres away"],"answer":1,"note":"And wear your glasses or contacts if you need them to.","source":"GOV.UK","dur":3.5},
+ {"type":"decode","title":"WHAT DO THE NUMBERS ON YOUR FRAMES MEAN?","label":"Inside the arm","boxes":[{"code":"LENS","value":"53","meaning":"Lens width in millimetres"},{"code":"BRIDGE","value":"18","meaning":"The gap between the lenses, over your nose"},{"code":"ARM","value":"145","meaning":"Arm (temple) length in millimetres"}],"dur":3.5},
+ {"type":"end","headline":"SAVE THIS","sub":"Book an eye test in Leicester","cta":"book.theeyecentre.com","dur":2.5}]}

@@ -3,16 +3,21 @@ SR = 44100
 rng = np.random.default_rng(11)
 
 class Track:
-    def __init__(self, dur): self.N = int(SR * dur); self.out = np.zeros(self.N)
-    def add(self, sig, t):
+    """stereo mix bus. add() takes a mono signal (pan -1..1); add_stereo() a (2, n) array."""
+    def __init__(self, dur): self.N = int(SR * dur); self.out = np.zeros((2, self.N))
+    def add(self, sig, t, pan=0.0):
         i = int(t * SR)
         if i >= self.N or i < 0: return
-        j = min(self.N, i + len(sig)); self.out[i:j] += sig[:j - i]
+        j = min(self.N, i + len(sig)); s = sig[:j - i]
+        self.out[0, i:j] += s * np.sqrt((1 - pan) / 2) * 1.414; self.out[1, i:j] += s * np.sqrt((1 + pan) / 2) * 1.414
+    def add_stereo(self, arr, t=0.0, g=1.0):
+        i = int(t * SR); j = min(self.N, i + arr.shape[1]); self.out[:, i:j] += arr[:, :j - i] * g
     def save(self, path, fade=0.6, drive=0.9):
         o = np.tanh(self.out * drive); fl = int(fade * SR)
-        o[-fl:] *= np.linspace(1, 0, fl); o = o / (np.max(np.abs(o)) + 1e-9) * .89
+        o[:, -fl:] *= np.linspace(1, 0, fl); o = o / (np.max(np.abs(o)) + 1e-9) * .89
+        inter = (o.T * 32767).astype(np.int16)
         with wave.open(path, 'wb') as w:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((o * 32767).astype(np.int16).tobytes())
+            w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(inter.tobytes())
 
 def env(n, a=.002, d=.2):
     t = np.arange(n) / SR; return np.minimum(1, t / a) * np.exp(-t / d)
