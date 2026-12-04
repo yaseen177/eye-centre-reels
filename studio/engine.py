@@ -134,6 +134,7 @@ class Video(ViralScenes, StoreScenes, GameScenes, EduScenes):
         self.logo = logo_lockup(76, self.st['logo_txt'])
         self.logo_big = logo_lockup(140, self.st['logo_txt'])
         self.logo_dark = logo_lockup(76, INK)
+        self.logo_white = logo_lockup(76, (255, 255, 255))
         self.scenes = []; t = 0.0
         for sc in spec['scenes']:
             d = max(1.0, round(float(sc.get('dur', 2.0)) * 2) / 2)
@@ -230,7 +231,7 @@ class Video(ViralScenes, StoreScenes, GameScenes, EduScenes):
             if 0 < prog(lt, 1.0, .55) < 1 and self.st['bg'] == 'dark':
                 sh = shine(m, prog(lt, 1.0, .55)); c.alpha_composite(sh, (int(W / 2 - sh.width / 2), int(800 - sh.height / 2)))
         if sc.get('sub'):
-            ms = self.txt(('bigsub', i), lambda: fit(sc['sub'], 'dm' if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 170 if self.st['bg'] != 'cream' else 60, size=170 if self.st['bg'] != 'cream' else 52, track=10 if self.st['bg'] in ('cream', 'clinic') else 6))
+            ms = self.txt(('bigsub', i), lambda: fit(sc['sub'], 'dm' if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 170 if self.st['bg'] not in ('cream', 'clinic') else 60, size=170 if self.st['bg'] not in ('cream', 'clinic') else 52, track=10 if self.st['bg'] in ('cream', 'clinic') else 6))
             pe = self.enter(lt, .5, .3); place(c, self.head_fill(ms, bgcol), W / 2, 1160 + 30 * (1 - pe), alpha=pe)
         if sc.get('small'):
             mm = self.txt(('bigsmall', i), lambda: text_mask(sc['small'], font('CG500i', 64)))
@@ -349,12 +350,12 @@ class Video(ViralScenes, StoreScenes, GameScenes, EduScenes):
     def s_end(self, i, sc, lt, dur):
         c, bgcol = self.bg(i, lt)
         if self.st['bg'] == 'punch': c = Image.new('RGBA', (W, H), BLACK + (255,)); bgcol = BLACK
-        lg = self.logo_big if self.st['bg'] != 'cream' else logo_lockup(140, INK)
+        lg = self.logo_big if self.st['bg'] not in ('cream', 'clinic') else logo_lockup(140, INK)
         pl = self.enter(lt, 0, .45); place(c, lg, W / 2, 470 + 30 * (1 - pl), alpha=pl)
         if sc.get('headline'):
             m = self.txt(('eh', i), lambda: fit(sc['headline'], self.st['head'] if self.st['bg'] in ('cream', 'clinic') else 'Anton', 940, 150, size=130))
             p = prog(lt, .4, .2)
-            place(c, self.head_fill(m, bgcol, accent=True), W / 2, 760, scale=lerp(1.5, 1, ease_in(p)) if (p < 1 and self.st['bg'] != 'cream') else 1, alpha=clamp(p * 3))
+            place(c, self.head_fill(m, bgcol, accent=True), W / 2, 760, scale=lerp(1.5, 1, ease_in(p)) if (p < 1 and self.st['bg'] not in ('cream', 'clinic')) else 1, alpha=clamp(p * 3))
         if sc.get('sub'):
             s = self.txt(('es', i), lambda: fit(sc['sub'], 'CG500i', 940, 80, size=58, track=0))
             pe = self.enter(lt, .7, .4); place(c, fill(s, self.st['fg'] if bgcol is None else self.fg_on(bgcol)), W / 2, 900 + 20 * (1 - pe), alpha=pe)

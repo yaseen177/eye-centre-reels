@@ -80,10 +80,10 @@ class EduScenes:
     def _txtcol(self, bgcol):
         return self.st['fg'] if bgcol is None else self.fg_on(bgcol)
 
-    def _source(self, c, i, sc, bgcol, lt, t0=.8):
+    def _source(self, c, i, sc, bgcol, lt, t0=.8, y=1560):
         if not sc.get('source'): return
         m = self.txt(('src', i), lambda: text_block('Source: ' + sc['source'], 34, self.st['muted'] if bgcol is None else self.fg_on(bgcol), 900, 'Regular', max_lines=1))
-        place(c, m, W / 2, 1560, alpha=.85 * self.enter(lt, t0, .4))
+        place(c, m, W / 2, y, alpha=.85 * self.enter(lt, t0, .4))
 
     def _plain_bg(self, i, lt):
         c, bgcol = self.bg(i, lt)
@@ -124,9 +124,10 @@ class EduScenes:
         if sc.get('fact'):
             pf = self.enter(lt, t_hit + .45, .4)
             if pf > 0:
-                fb = self.txt(('mff', i), lambda: text_block(sc['fact'], 58, self._txtcol(bgcol), 900, 'Medium', 1.28, max_lines=5))
+                fb = self.txt(('mff', i), lambda: text_block(sc['fact'], 54, self._txtcol(bgcol), 900, 'Medium', 1.28, max_lines=5))
                 place(c, fb, W / 2, cy + cd.height / 2 + 150 + fb.height / 2 + 30 * (1 - pf), alpha=pf)
-        self._source(c, i, sc, bgcol, lt, t_hit + .6)
+        fbh = self.txt(('mff', i), lambda: text_block(sc['fact'], 54, self._txtcol(bgcol), 900, 'Medium', 1.28, max_lines=5)).height if sc.get('fact') else 0
+        self._source(c, i, sc, bgcol, lt, t_hit + .6, y=max(1560, min(1700, cy + cd.height / 2 + 150 + fbh + 60)))
         return c
 
     # ---------------------------------------------------------------- quiz

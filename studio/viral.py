@@ -131,7 +131,7 @@ class ViralScenes:
 
     # ---------------------------------------------------------------- glitch
     def s_glitch(self, i, sc, lt, dur):
-        c = Image.new('RGBA', (W, H), BLACK + (255,)); place(c, self.logo, W / 2, 190)
+        c = Image.new('RGBA', (W, H), BLACK + (255,)); place(c, self.logo_white, W / 2, 190)
         lines = sc['lines']; per = max(.5, dur / len(lines)); k = min(len(lines) - 1, int(lt / per))
         ms = [self.txt(('gl', i, j), lambda line=line: _fit(line, 'Anton', 960, 320 if len(lines) > 1 else 520, size=320)) for j, line in enumerate(lines)]
         gap = 36; total = sum(m.height for m in ms) + gap * (len(ms) - 1); y = 930 - total / 2
@@ -198,7 +198,7 @@ class ViralScenes:
             u = lt - t_rev
             pm = self.txt(('gp', i), lambda: _fit(sc['price'], 'Anton', 800, 230, size=230))
             p = prog(u, 0, .16)
-            place(c, fill(pm, RED2 if self.st['bg'] != 'cream' else (27, 46, 27)) if self.st['bg'] != 'dark' else gold_fill(pm), W / 2, 1560, scale=lerp(2, 1, ease_in(p)), alpha=clamp(p * 3))
+            place(c, fill(pm, RED2 if self.st['bg'] not in ('cream', 'clinic') else (27, 46, 27)) if self.st['bg'] != 'dark' else gold_fill(pm), W / 2, 1560, scale=lerp(2, 1, ease_in(p)), alpha=clamp(p * 3))
             if sc.get('was'):
                 wm = self.txt(('gw', i), lambda: text_mask('was ' + sc['was'], font('dm', 52, 'Medium')))
                 wi = fill(wm, self.st['muted']); d = ImageDraw.Draw(wi)
