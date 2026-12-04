@@ -23,6 +23,7 @@ Scene types (every scene shows the logo at the top; "end" shows it large):
   + real shop photos (shop, pan or print): see studio/store.py
   + game-mission theme (mission, loot, complete): see studio/game.py
   + patient education (mythfact, quiz, steps, decode): see studio/edu.py
+  + animated how-it-works (lens: photochromic hook / molecules / indoors / car): see studio/explain.py
   end      {"headline": "...", "sub": "...", "cta": "theeyecentre.com", "small": ["line", "line"]}
 """
 import sys, os, json, subprocess, tempfile, math
@@ -34,6 +35,7 @@ from viral import ViralScenes
 from store import StoreScenes
 from game import GameScenes
 from edu import EduScenes
+from explain import ExplainScenes
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RED2 = (214, 32, 44)
@@ -127,7 +129,7 @@ def icon(name, col, D=280):
 
 
 # ------------------------------------------------------------------ the renderer
-class Video(ViralScenes, StoreScenes, GameScenes, EduScenes):
+class Video(ViralScenes, StoreScenes, GameScenes, EduScenes, ExplainScenes):
     def __init__(self, spec, base_dir):
         self.spec = spec; self.base = base_dir
         self.st = STYLES[spec.get('style', 'gold')]
@@ -412,6 +414,7 @@ class Video(ViralScenes, StoreScenes, GameScenes, EduScenes):
         self.store_audio(tr, sfx)
         self.game_audio(tr, sfx)
         if hasattr(self, 'edu_audio'): self.edu_audio(tr, sfx, tone)
+        self.explain_audio(tr, sfx, tone)
         tr.save(path, fade=.8 if soft else .6, drive=.7 if soft else .9)
 
     def legacy_bed(self, tr, soft):
