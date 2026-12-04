@@ -119,9 +119,11 @@ studio/music.py). Rules:
 
 ## 3c. Voiceover — every reel from 2026-12-05 (Abbas, 2026-12-04: "add voiceovers", "something that sounds natural")
 The engine adds a natural British voiceover (studio/voice.py: Kokoro, Apache-2.0 model, runs offline, no account).
-- Spec: `"voice": {"name": "bf_emma", "speed": 1.1}` and a `"say"` line on most scenes (the hook, the products, the end).
-  Default voice `bf_emma` (British female) unless Abbas picks another; other British voices: bf_isabella, bf_alice,
-  bf_lily, bm_george, bm_lewis, bm_daniel, bm_fable. Use the same voice every day so the account has one recognisable voice.
+- Spec: `"voice": {"name": "<voice>", "speed": 1.1}` and a `"say"` line on most scenes (the hook, the products, the end).
+- **Rotate the voices (Abbas, 2026-12-04: "use all of them on different videos, I like all voices"):** the four approved
+  voices are `bf_emma`, `bf_isabella` (British female), `bm_george`, `bm_lewis` (British male). Each reel uses the
+  approved voice that was used longest ago in history.json (both kinds; one never used comes first), so it is never the
+  same voice as the previous reel. Don't use the other Kokoro voices unless Abbas asks.
 - Write lines as they are spoken, short and natural (about 2.5 words per second of scene): "the eye centre dot com",
   "fifty-six High Street", "Klarna or Clearpay". The voice says the hook out loud in the first 1.5 s.
   It must not read every on-screen word: it adds the punchline or the reaction. Prices: say them only if they are
@@ -182,7 +184,7 @@ truly relevant and its page confirms the fact), no frames needed.
    Never use a topic marked "needs Abbas OK". If you think of a good new topic, check it on nhs.uk / gov.uk /
    lookafteryoureyes.org / moorfields.nhs.uk, add it to edu_topics.md as "needs Abbas OK" and mention it to Abbas —
    don't use it until he approves.
-1b. **Voiceover** (section 3c) here too: same voice, `"speed": 1.0`, calm and clear; say the fact in plain words and the
+1b. **Voiceover** (section 3c) here too: next voice in the rotation, `"speed": 1.0`, calm and clear; say the fact in plain words and the
    source ("according to the NHS"); never more than the facts written in edu_topics.md.
 2. **Style** `"clinic"` (white/mint + brand teal, so viewers recognise the series). 10–15 s, 3–5 scenes, ending with `end`.
 3. **Hook** (first 1.5 s must stop the scroll, same rules as section 3): open with an education scene that is itself a
