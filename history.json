@@ -867,5 +867,48 @@
    "post_id": "1330737563467275_122118810321533740"
   },
   "notes": "No public offer live in Shopify (Black Friday 30% automatic discount EXPIRED 2026-12-01T23:59:59Z) - full prices, no offer wording. Website banner and product pages STILL say 'Black Friday 30% off all frames - ends Saturday 5th December' with a 'Black Friday price ... taken off at checkout' line - flagged to Abbas again. Rejected burberry-0be1268 and burberry-0be2108 (first product photo is a cropped close-up). New cut-outs: gucci-gg2236o, polo-ralph-lauren-0ph1222."
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "manual (00:20, Abbas asked for one now)",
+  "kind": "education",
+  "topic": "contact-care",
+  "file": "videos/2026-12-04-edu-contact-care.mp4",
+  "spec": "studio/specs/2026-12-04-edu-contact-care.json",
+  "style": "clinic",
+  "format": "education",
+  "scenes": [
+   "glitch",
+   "mythfact",
+   "quiz",
+   "end"
+  ],
+  "hook": "glitch: 'WAIT.' / 'TAP WATER' / 'ON YOUR LENSES?'; mythfact 'A quick rinse with tap water is fine for my contact lenses' -> MYTH; quiz 'Contact lens wearers: which one is a good habit?' (Sleeping in them / Swimming in them / Washing & drying your hands first -> C); end 'SEND THIS TO A LENS WEARER' (caption: 'Wait… tap water on your contact lenses?')",
+  "source": "Moorfields Eye Hospital",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "pop",
+   "seed": 1254,
+   "key": 8
+  },
+  "caption_hashtags": [
+   "#contactlenses",
+   "#eyehealth",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18104006006421533"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1802153717715347",
+   "post_id": "1330737563467275_122118864105533740"
+  },
+  "notes": "First education reel, made on request. Fixed: white logo on black glitch scene, source line spacing in mythfact, clinic end-card zoom."
  }
 ]

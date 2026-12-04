@@ -154,6 +154,8 @@ jackpots, spinning reels), anything about patients.
 Goal: one short, genuinely useful eye-care reel a day that builds trust ("your local optometrist explains"), then
 "Book an eye test in Leicester — book.theeyecentre.com". Not a product ad: no prices, no offers (unless a product is
 truly relevant and its page confirms the fact), no frames needed.
+0. **One a day.** If history.json already has a `"kind": "education"` entry dated today (UK date), don't make
+   another: stop without posting and without messaging Abbas.
 1. **Topic.** Pick a topic marked **ready** in `studio/edu_topics.md` that has not been used in the last 21 days
    (history `topic`). Use only the facts written there (you may shorten them, never change their meaning or add facts).
    If every ready topic was used in the last 21 days, reuse the oldest with a different format and new wording.
