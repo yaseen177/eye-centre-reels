@@ -19,6 +19,8 @@ video is retired). Abbas wants funny intros, viral/trending formats, animation a
 ## 0. Setup (fresh session)
 1. Attach this repo with push access (`add_repo yaseen177/eye-centre-reels`, access "push"), clone it with depth 1.
 2. Check tools: `python3 -c "import PIL, numpy, cairosvg"` (if cairosvg is missing: `pip install --break-system-packages cairosvg`) and `ffmpeg -version`.
+   Voice: `python3 -I studio/voice.py --setup` (installs kokoro-onnx and downloads the ~350 MB voice model from GitHub
+   into studio/assets/voice/, which is git-ignored). See section 3c.
 3. Read `history.json` — never reuse a product handle or the same hook wording used in the last 14 days; rotate the style
    (gold → punch → cream → gold …) and the format (offer / versus / feature / list / brand spotlight / new in / price-point).
 
@@ -115,6 +117,24 @@ studio/music.py). Rules:
 - `jingle` (sleigh bells) only from 1 to 26 December. `classic` / `soft` are the old soundtrack: don't use them.
 - The render prints `music=… seed=… key=…`: log it in history as `"music": {"preset": …, "seed": …, "key": …}`.
 
+## 3c. Voiceover — every reel from 2026-12-05 (Abbas, 2026-12-04: "add voiceovers", "something that sounds natural")
+The engine adds a natural British voiceover (studio/voice.py: Kokoro, Apache-2.0 model, runs offline, no account).
+- Spec: `"voice": {"name": "bf_emma", "speed": 1.1}` and a `"say"` line on most scenes (the hook, the products, the end).
+  Default voice `bf_emma` (British female) unless Abbas picks another; other British voices: bf_isabella, bf_alice,
+  bf_lily, bm_george, bm_lewis, bm_daniel, bm_fable. Use the same voice every day so the account has one recognisable voice.
+- Write lines as they are spoken, short and natural (about 2.5 words per second of scene): "the eye centre dot com",
+  "fifty-six High Street", "Klarna or Clearpay". The voice says the hook out loud in the first 1.5 s.
+  It must not read every on-screen word: it adds the punchline or the reaction. Prices: say them only if they are
+  also on screen ("two hundred and ninety pounds").
+- Same rules as the on-screen words: approved wording only (section 4), nothing unverified, no health claims, never
+  "free" home trial, no offers that are not live. Chat-scene voice: read the funny line, not the contact name.
+- Check timing before rendering: `python3 -I studio/voice.py <spec>` prints each line's start-end. The engine speeds a
+  long line up to 1.3x and prints `WARNING: line too long` if it still overruns: shorten that line and render again.
+- Music is ducked automatically under the voice (about 8 dB below it).
+- Log it in history as `"voice": {"name": …, "lines": [ … ]}`. Caption stays as before.
+- If the voice setup fails (download or install error), render without "say" lines, post as normal and tell Abbas the
+  voiceover failed and why.
+
 ## 4. Website features you may use (approved wording)
 | Feature | Say | Never say |
 |---|---|---|
@@ -147,7 +167,7 @@ jackpots, spinning reels), anything about patients.
      params `{video_url, description: caption}`
    If Meta can't fetch the video yet, wait 2 minutes and retry once.
 4. Append to `history.json`: date, `kind`, file, style, format, hook, product handles, offer, `shop_photos` (list of
-   store photo files used, or []), `music` (preset, seed, key), IG/FB result (education: also `topic`). Commit + push.
+   store photo files used, or []), `music` (preset, seed, key), `voice` (name, lines), IG/FB result (education: also `topic`). Commit + push.
 5. Message Abbas: what was posted, the hook, the products, and the links (or the exact error).
 
 ## 7. Daily education reel (lunchtime run, ~12:47 UK)
@@ -162,6 +182,8 @@ truly relevant and its page confirms the fact), no frames needed.
    Never use a topic marked "needs Abbas OK". If you think of a good new topic, check it on nhs.uk / gov.uk /
    lookafteryoureyes.org / moorfields.nhs.uk, add it to edu_topics.md as "needs Abbas OK" and mention it to Abbas —
    don't use it until he approves.
+1b. **Voiceover** (section 3c) here too: same voice, `"speed": 1.0`, calm and clear; say the fact in plain words and the
+   source ("according to the NHS"); never more than the facts written in edu_topics.md.
 2. **Style** `"clinic"` (white/mint + brand teal, so viewers recognise the series). 10–15 s, 3–5 scenes, ending with `end`.
 3. **Hook** (first 1.5 s must stop the scroll, same rules as section 3): open with an education scene that is itself a
    hook — `mythfact` ("MYTH OR FACT?" claim card, verdict stamp ~1.2 s), `quiz` (question + answer options) — or a viral

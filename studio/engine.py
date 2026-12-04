@@ -8,6 +8,7 @@ Spec:
   "style": "gold" | "cream" | "punch" | "clinic",  # gold = black & gold, cream = luxury, punch = red/black/white,
                                                    # clinic = white/mint + brand teal (education reels)
   "music": {"preset": "house", "seed": 1204},      # original soundtrack, see studio/music.py (change it every reel)
+  "voice": {"name": "bf_emma", "speed": 1.1},       # optional voiceover: add "say" to scenes, see studio/voice.py
   "scenes": [ {"type": ..., "dur": seconds, ...}, ... ]      # dur is rounded to the beat (0.5 s)
 }
 Scene types (every scene shows the logo at the top; "end" shows it large):
@@ -445,11 +446,19 @@ def render(spec, out, base_dir):
     if p.wait() != 0: raise SystemExit('ffmpeg failed')
     v.audio(wav)
     tmp_out = out + '.tmp.mp4'
-    subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-                           '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp_out])
+    said = any(sc.get('say') for a, b, sc in v.scenes)
+    if said:
+        import voice
+        vwav = os.path.join(tmpd, 'voice.wav')
+        rep = voice.build(spec, v.scenes, v.total, vwav)
+        voice.mix(silent, wav, vwav, tmp_out)
+    else:
+        subprocess.check_call(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+                               '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', tmp_out])
     os.replace(tmp_out, out)
     mi = getattr(v, 'music_info', {})
     print(f'rendered {out}  {v.total:.1f}s  music={mi.get("preset")} seed={mi.get("seed")} key={mi.get("key")}')
+    if said: voice.print_report(rep, dict(voice.DEFAULT, **(spec.get('voice') or {})))
 
 
 def contact(spec, out, base_dir):
