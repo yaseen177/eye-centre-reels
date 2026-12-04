@@ -29,7 +29,7 @@ Always: end with "Book an eye test in Leicester" → book.theeyecentre.com, and 
 | frame-numbers | ready | What the numbers on your frames mean |
 | prescription | ready | Your prescription, decoded |
 | flashes-floaters | needs Abbas OK | When flashes or floaters need urgent help |
-| photochromic | needs Abbas OK | How light-reactive (photochromic) lenses work — animated (`lens` scenes) |
+| photochromic | ready | How light-reactive (photochromic) lenses work — animated (`lens` scenes) |
 
 ---
 
@@ -138,7 +138,7 @@ Source: NHS, https://www.nhs.uk/symptoms/floaters-and-flashes-in-the-eyes/
   or they start after eye surgery or an eye injury.
 - Must use this NHS wording; no humour in this one.
 
-### photochromic — how light-reactive lenses work (needs Abbas OK before use; checked 2026-12-04)
+### photochromic — how light-reactive lenses work (ready: Abbas approved 2026-12-04; checked 2026-12-04)
 Sources: ABDO (Association of British Dispensing Opticians), "Photochromic and polarising tints", Dispensing Optics CET,
 https://abdo.org.uk/?id=111930&name=resource-download ; University of Waterloo Chem 13 News,
 https://uwaterloo.ca/centre-advanced-science-education/news/photochromic-dyes-plastic-lenses-part-2 ;
@@ -151,4 +151,4 @@ All About Vision (medically reviewed, updated 2026-10), https://www.allaboutvisi
 - Darkening takes around half a minute and clearing a few minutes: animations are sped up, so label them "sped up".
 - Not a health topic: never say they protect, treat or prevent anything. Source line: "ABDO".
 - The website sells them as lens options (Shopify "Lens Options": Transitions 8th Gen, XtrActive Transitions);
-  mention that only if Abbas approves the wording.
+  Abbas approved (2026-12-04): "Light-reactive lenses available online" / "available at theeyecentre.com" (no prices).

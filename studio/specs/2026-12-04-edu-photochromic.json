@@ -1,11 +1,69 @@
-{"style":"clinic","music":{"preset":"lofi","seed":1255},"voice":{"name":"bf_emma","speed":1.05},"scenes":[
- {"type":"lens","mode":"hook","title":"DID YOU KNOW?","lines":["How do these go dark in the sun?"],"label":"sped up","dur":2,
-  "say":"How do these go dark in the sun?"},
- {"type":"lens","mode":"molecules","title":"HERE'S HOW","lines":["UV light hits tiny molecules in the lens","They change shape and soak up light"],"source":"ABDO","dur":4.5,
-  "say":"UV light hits tiny molecules in the lens. They change shape, and soak up light."},
- {"type":"lens","mode":"indoors","title":"BACK INDOORS?","lines":["No UV, so they flip back and the lens clears"],"source":"ABDO","dur":2.5,
-  "say":"Back inside, they flip back. Clear again."},
- {"type":"lens","mode":"car","title":"IN THE CAR?","lines":["The windscreen blocks most UV, so they may not go fully dark"],"source":"ABDO","dur":3,
-  "say":"In the car, the windscreen blocks most UV."},
- {"type":"end","headline":"TAG A FRIEND WHO HAS THESE","sub":"Book an eye test in Leicester","cta":"book.theeyecentre.com","small":["General advice. Ask your optometrist about your own eyes."],"dur":2.5,
-  "say":"Tag a friend who has these!"}]}
+{
+ "style": "clinic",
+ "music": {
+  "preset": "lofi",
+  "seed": 1255
+ },
+ "voice": {
+  "name": "bf_emma",
+  "speed": 1.05
+ },
+ "scenes": [
+  {
+   "type": "lens",
+   "mode": "hook",
+   "title": "DID YOU KNOW?",
+   "lines": [
+    "How do these go dark in the sun?"
+   ],
+   "label": "sped up",
+   "dur": 2,
+   "say": "How do these go dark in the sun?"
+  },
+  {
+   "type": "lens",
+   "mode": "molecules",
+   "title": "HERE'S HOW",
+   "lines": [
+    "UV light hits tiny molecules in the lens",
+    "They change shape and soak up light"
+   ],
+   "source": "ABDO",
+   "dur": 4.5,
+   "say": "UV light hits tiny molecules in the lens. They change shape, and soak up light."
+  },
+  {
+   "type": "lens",
+   "mode": "indoors",
+   "title": "BACK INDOORS?",
+   "lines": [
+    "No UV, so they flip back and the lens clears"
+   ],
+   "source": "ABDO",
+   "dur": 2.5,
+   "say": "Back inside, they flip back. Clear again."
+  },
+  {
+   "type": "lens",
+   "mode": "car",
+   "title": "IN THE CAR?",
+   "lines": [
+    "The windscreen blocks most UV, so they may not go fully dark"
+   ],
+   "source": "ABDO",
+   "dur": 3,
+   "say": "In the car, the windscreen blocks most UV."
+  },
+  {
+   "type": "end",
+   "headline": "TAG A FRIEND WHO HAS THESE",
+   "sub": "Light-reactive lenses available online",
+   "cta": "theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 2.5,
+   "say": "Tag a friend who has these!"
+  }
+ ]
+}
