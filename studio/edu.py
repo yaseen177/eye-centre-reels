@@ -185,7 +185,7 @@ class EduScenes:
             place(c, fill(bm, ac), 230, y + (1 - p) * 40, alpha=p)
             tb = self.txt(('stx', i, j), lambda r=r: text_block(r['text'], 56, self._txtcol(bgcol), 580, 'Medium', 1.22, 'left', 3))
             c.alpha_composite(with_alpha(tb, p), (390 + int((1 - p) * 40), int(y - tb.height / 2)))
-        self._source(c, i, sc, bgcol, lt, .3 + len(rows) * per - .2)
+        self._source(c, i, sc, bgcol, lt, min(.8, .3 + len(rows) * per - .2))   # early, so the source is readable
         return c
 
     # ---------------------------------------------------------------- decode
