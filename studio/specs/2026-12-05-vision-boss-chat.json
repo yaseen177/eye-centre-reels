@@ -1,0 +1,14 @@
+{"style": "punch", "music": {"preset": "funk", "seed": 1205}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "chat", "name": "Boss", "dur": 2, "messages": [
+   {"from": "them", "text": "Can we talk about your vision for next year?"},
+   {"from": "me", "text": "Sorted. New Burberry frames."},
+   {"from": "them", "text": "...not what I meant. But nice."}],
+  "say": "My vision for next year? Burberry.", "say_at": 0.05},
+ {"type": "product", "headline": "PLAN A", "image": "assets/cutouts/burberry-0be2390.png", "brand": "BURBERRY", "name": "0BE2390", "price": "From £203.49", "dur": 2,
+  "say": "Plan A. Black, with the check."},
+ {"type": "rate", "title": "RATING PLAN B", "score": "11/10", "image": "assets/cutouts/burberry-0be2420.png", "brand": "BURBERRY", "name": "0BE2420", "price": "From £304.99", "dur": 2.5,
+  "say": "Plan B. Eleven out of ten."},
+ {"type": "feature", "icon": "home", "title": "WHY NOT BOTH?", "sub": "Try up to 2 frames at home for 10 days", "dur": 2.5,
+  "say": "Can't choose? Try both at home."},
+ {"type": "end", "headline": "VISION: SORTED.", "sub": "Burberry, Gucci, Tom Ford & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Vision sorted. The eye centre dot com."}]}
