@@ -1073,5 +1073,69 @@
    "post_id": "1330737563467275_122119327185533740"
   },
   "notes": "Fixed edu.py steps scene: source line now fades in early (it previously appeared only in the last 0.1 s)."
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-05-vision-boss-chat.mp4",
+  "spec": "studio/specs/2026-12-05-vision-boss-chat.json",
+  "style": "punch",
+  "format": "brand spotlight",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "product",
+   "rate",
+   "feature",
+   "end"
+  ],
+  "hook": "chat with Boss: 'Can we talk about your vision for next year?' / 'Sorted. New Burberry frames.' / '...not what I meant. But nice.'; product headline 'PLAN A'; rate 'RATING PLAN B' 11/10; feature 'WHY NOT BOTH?' (home trial); end 'VISION: SORTED.' (caption: 'My vision for next year? Burberry.')",
+  "products": [
+   {
+    "handle": "burberry-0be2390",
+    "price": "203.49 (from)",
+    "shown": "From £203.49"
+   },
+   {
+    "handle": "burberry-0be2420",
+    "price": "304.99 (from)",
+    "shown": "From £304.99"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "funk",
+   "seed": 1205,
+   "key": 5
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "My vision for next year? Burberry.",
+    "Plan A. Black, with the check.",
+    "Plan B. Eleven out of ten.",
+    "Can't choose? Try both at home.",
+    "Vision sorted. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#burberry",
+   "#eyewear",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18127431559929861"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "4596985270629000",
+   "post_id": "1330737563467275_122119411479533740"
+  },
+  "notes": "No public offer live (Black Friday automatic discount EXPIRED 2026-12-01; only private/individual codes active) - full prices, no offer wording. Website banner and product pages still show 'Black Friday 30% off ... ends Saturday 5th December' and a 'Black Friday price' - flagged to Abbas again. Rejected burberry-0be2339 (reflection/shadow in cut-out). Removed a 1px line artifact from the top of the burberry-0be2390 cut-out. First reel with bm_george."
  }
 ]
