@@ -1020,5 +1020,58 @@
    "post_id": "1330737563467275_122119131873533740"
   },
   "notes": "Extra reel made on request (3rd today). First voiceover and first animated how-it-works reel (studio/explain.py). Abbas approved the photochromic topic and the 'Light-reactive lenses available' line."
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "screens",
+  "file": "videos/2026-12-05-edu-screens.mp4",
+  "spec": "studio/specs/2026-12-05-edu-screens.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "mythfact",
+   "steps",
+   "end"
+  ],
+  "hook": "search (opener): 'is scrolling ruining my eyes?' -> result card 'Your local opticians answer this one'; mythfact 'Scrolling for hours damages your eyes' -> MYTH; steps 'TRY THE 20-20-20 RULE'; end 'SAVE THIS FOR YOUR NEXT SCROLL' (caption: 'Is scrolling ruining your eyes?')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1255,
+   "key": 9
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Is scrolling ruining your eyes?",
+    "Myth! The College of Optometrists says there's no evidence screens harm your eyes.",
+    "Their tip: every twenty minutes, look about twenty feet away, for twenty seconds.",
+    "Book an eye test: book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18101679731410682"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1696253525494421",
+   "post_id": "1330737563467275_122119327185533740"
+  },
+  "notes": "Fixed edu.py steps scene: source line now fades in early (it previously appeared only in the last 0.1 s)."
  }
 ]
