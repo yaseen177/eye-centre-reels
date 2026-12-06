@@ -1188,5 +1188,71 @@
    "post_id": "1330737563467275_122119604583533740"
   },
   "notes": "Fixed edu.py mythfact scene: the claim card now keeps room at the bottom so the verdict stamp no longer covers the last line of the claim."
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-06-christmas-budget-search.mp4",
+  "spec": "studio/specs/2026-12-06-christmas-budget-search.json",
+  "style": "cream",
+  "format": "price-point",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "product",
+   "guess",
+   "shop",
+   "end"
+  ],
+  "hook": "search: 'designer glasses on a christmas budget' -> The Eye Centre result card (Ray-Ban frames from £141.49 / Oakley frames from £98.99 / 56 High Street); product headline 'STILL ON BUDGET'; guess 'GUESS THE PRICE' Oakley OX8060 -> From £98.99; shop pan 'RAY-BAN CORNER'; end 'BUDGET: SURVIVED' (caption: 'Designer glasses… on a Christmas budget?')",
+  "products": [
+   {
+    "handle": "ray-ban-0rx3681v",
+    "price": "141.49 (from)",
+    "shown": "From £141.49"
+   },
+   {
+    "handle": "oakley-0ox8060",
+    "price": "98.99 (from)",
+    "shown": "From £98.99"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "rayban-wall.jpg"
+  ],
+  "music": {
+   "preset": "disco",
+   "seed": 1206,
+   "key": 9
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Designer glasses... on a Christmas budget?",
+    "Ray-Ban. And the budget survives.",
+    "Oakley. Go on, guess the price.",
+    "Or try them on, fifty-six High Street.",
+    "Christmas budget, survived. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#raybanglasses"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18502313425111700"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1120122394182422",
+   "post_id": "1330737563467275_122119703313533740"
+  },
+  "notes": "No public offer live (EYE20 EXPIRED 2026-11-27; no automatic discounts; only private/individual codes active) - full prices, no offer wording. Website header banner and product pages still show '20% OFF all frames online - Use code EYE20' and a 'BLACK FRIDAY' nav item although EYE20 is expired in Shopify - flagged to Abbas. Rejected armani-exchange-0ax1061 (frame cropped in site gallery). oakley-0ox8060 photo background matches page bg, so cut.py's box finder failed; cut with a fixed box (44,170,918,602). Cleared a sliver of the gallery camera icon from the ray-ban-0rx3681v cut-out. rayban-wall used with no_offer_safe framing (Ray-Ban towers). Could not pre-check GitHub Pages from the sandbox (proxy); Meta fetched the video fine."
  }
 ]
