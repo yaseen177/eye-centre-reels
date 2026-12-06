@@ -105,10 +105,12 @@ class EduScenes:
         c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
         self._edu_head(c, i, 'mfl', sc.get('label', 'MYTH OR FACT?'), bgcol, 390, 130, lt)
         col = verdict_col(sc.get('verdict', 'MYTH'))
+        ROOM = 170
         def card():
             tb = text_block('“' + sc['claim'] + '”', 66, INK, 780, 'Bold', 1.2, max_lines=4)
-            cd = round_rect((940, max(400, tb.height + 160)), 36, (255, 255, 255), shadow=26); p = (cd.width - 920) // 2
-            cd.alpha_composite(tb, (p + (940 - tb.width) // 2, p + (cd.height - 2 * p - tb.height) // 2)); return cd
+            # ROOM px at the bottom of the card are kept free for the verdict stamp so it never covers the claim
+            cd = round_rect((940, max(400, tb.height + 160) + ROOM), 36, (255, 255, 255), shadow=26); p = (cd.width - 920) // 2
+            cd.alpha_composite(tb, (p + (940 - tb.width) // 2, p + (cd.height - ROOM - 2 * p - tb.height) // 2)); return cd
         cd = self.txt(('mfc', i), card)
         t_hit = min(1.2, dur * .38); pin = ease_out(prog(lt, .05, .3))
         shake = 16 * math.exp(-(lt - t_hit) * 14) if lt > t_hit else 0
@@ -116,7 +118,7 @@ class EduScenes:
         place(c, cd, W / 2 + math.sin(lt * 80) * shake, cy + (1 - pin) * 160, alpha=pin)
         if lt > t_hit and 'MYTH' in sc.get('verdict', 'MYTH').upper():          # strike-through
             ps = ease_out(prog(lt, t_hit, .18)); d = ImageDraw.Draw(c)
-            x0 = W / 2 - 360; x1 = x0 + 720 * ps; yy = cy
+            x0 = W / 2 - 360; x1 = x0 + 720 * ps; yy = cy - ROOM / 2
             d.line([(x0, yy + 30), (x1, yy - 30 * (2 * ps - 1))], fill=col + (170,), width=10)
         ps = prog(lt, t_hit, .14)
         if ps > 0:
