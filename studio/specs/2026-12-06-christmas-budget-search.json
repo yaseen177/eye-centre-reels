@@ -1,0 +1,12 @@
+{"style": "cream", "music": {"preset": "disco", "seed": 1206}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "search", "query": "designer glasses on a christmas budget", "result": "The Eye Centre", "url": "theeyecentre.com", "dur": 2,
+  "lines": ["Ray-Ban frames from £141.49", "Oakley frames from £98.99", "56 High Street, Leicester"],
+  "say": "Designer glasses... on a Christmas budget?", "say_at": 0.05},
+ {"type": "product", "headline": "STILL ON BUDGET", "image": "assets/cutouts/ray-ban-0rx3681v.png", "brand": "RAY-BAN", "name": "RX3681V", "price": "From £141.49", "dur": 2,
+  "say": "Ray-Ban. And the budget survives."},
+ {"type": "guess", "question": "GUESS THE PRICE", "image": "assets/cutouts/oakley-0ox8060.png", "brand": "OAKLEY", "name": "OX8060 Overhead", "price": "From £98.99", "dur": 2.5,
+  "say": "Oakley. Go on, guess the price."},
+ {"type": "shop", "mode": "pan", "image": "assets/store/rayban-wall.jpg", "from": [0.18, 0.35], "to": [0.18, 0.65], "zoom": [1.2, 1.3], "tag": "56 High Street, Leicester", "text": "RAY-BAN CORNER", "dur": 2,
+  "say": "Or try them on, fifty-six High Street."},
+ {"type": "end", "headline": "BUDGET: SURVIVED", "sub": "Ray-Ban, Oakley, Gucci & more", "cta": "theeyecentre.com", "small": ["Pay later with Klarna or Clearpay"], "dur": 3,
+  "say": "Christmas budget, survived. The eye centre dot com."}]}
