@@ -1,0 +1,18 @@
+{"style": "clinic", "music": {"preset": "pop", "seed": 1257}, "voice": {"name": "bf_isabella", "speed": 1.0}, "scenes": [
+ {"type": "chat", "name": "Mum", "dur": 2.8, "messages": [
+   {"from": "them", "text": "Put the big light on! Reading in the dark will ruin your eyes"},
+   {"from": "me", "text": "Is that actually true?"},
+   {"from": "them", "text": "Don't make me look it up"}],
+  "say": "Does reading in the dark ruin your eyes?", "say_at": 0.05},
+ {"type": "mythfact", "label": "MYTH OR FACT?", "claim": "Reading in dim light damages your eyes", "verdict": "MYTH",
+  "fact": "It's harder to see in dim light, but it does no lasting harm.", "source": "College of Optometrists", "dur": 4.4,
+  "say": "Myth! The College of Optometrists says it does no lasting harm."},
+ {"type": "steps", "title": "SO WHY DOES IT FEEL HARD?", "steps": [
+   {"big": "1", "text": "It's harder to see in dim light"},
+   {"big": "2", "text": "It may give you a headache"},
+   {"big": "3", "text": "But it does no lasting harm"}],
+  "source": "College of Optometrists", "dur": 3.6,
+  "say": "It's just harder to see, and it might give you a headache."},
+ {"type": "end", "headline": "SEND THIS TO YOUR MUM", "sub": "Book an eye test in Leicester", "cta": "book.theeyecentre.com",
+  "small": ["General advice. Ask your optometrist about your own eyes."], "dur": 3.4,
+  "say": "Book an eye test: book dot the eye centre dot com."}]}
