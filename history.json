@@ -1306,5 +1306,69 @@
    "video_id": "1170764525527906",
    "post_id": "1330737563467275_122119898235533740"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-07-camera-on-rate.mp4",
+  "spec": "studio/specs/2026-12-07-camera-on-rate.json",
+  "style": "gold",
+  "format": "list",
+  "opener": "rate",
+  "scenes": [
+   "rate",
+   "product",
+   "list",
+   "feature",
+   "end"
+  ],
+  "hook": "rate (opener): 'CAMERA-ON ENERGY' 11/10 stamp on Tom Ford FT5752-B; product headline 'YOU'RE ON MUTE. STILL ICONIC.' (Armani Exchange 0AX3109); list 'CAMERA-ON CHECKLIST' (Hair: it'll do / Background: laundry hidden / Tea: in the nice mug / Frames: doing the heavy lifting); feature 'TEST YOUR ANGLES FIRST' (virtual try-on); end 'CAMERA: ON.' (caption: 'Rating frames by camera-on energy 📸 11/10')",
+  "products": [
+   {
+    "handle": "tom-ford-ft5752-b",
+    "price": "339.49",
+    "shown": "£339.49"
+   },
+   {
+    "handle": "armani-exchange-0ax3109",
+    "price": "86.00 (from)",
+    "shown": "From £86"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "trap",
+   "seed": 1207,
+   "key": 3
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Camera-on energy... rated.",
+    "You're on mute. Still iconic.",
+    "The checklist. Frames? Doing the heavy lifting.",
+    "Try them on virtually first.",
+    "Camera on. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#tomford"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18449595409179856"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2250457129224995",
+   "post_id": "1330737563467275_122119973919533740"
+  },
+  "notes": "No public offer live (EYE20 EXPIRED 2026-11-27; no automatic discounts; only private/individual codes active) - full prices, no offer wording. Website banner still shows '20% OFF all frames online - Use code EYE20' and the BLACK FRIDAY nav item. Skipped gucci-gg2223o (selected size shows 'Temporarily out of stock'). No shop photos this time (used 12-04 and 12-06). Could not pre-check GitHub Pages build from the sandbox (proxy); site root up and Meta fetched the video fine."
  }
 ]
