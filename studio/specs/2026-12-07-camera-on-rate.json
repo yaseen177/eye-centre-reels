@@ -1,0 +1,66 @@
+{
+ "style": "gold",
+ "music": {
+  "preset": "trap",
+  "seed": 1207
+ },
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "rate",
+   "title": "CAMERA-ON ENERGY",
+   "score": "11/10",
+   "image": "assets/cutouts/tom-ford-ft5752-b.png",
+   "brand": "TOM FORD",
+   "name": "FT5752-B",
+   "price": "£339.49",
+   "dur": 2,
+   "say": "Camera-on energy... rated.",
+   "say_at": 0.05
+  },
+  {
+   "type": "product",
+   "headline": "YOU'RE ON MUTE. STILL ICONIC.",
+   "image": "assets/cutouts/armani-exchange-0ax3109.png",
+   "brand": "ARMANI EXCHANGE",
+   "name": "0AX3109",
+   "price": "From £86",
+   "dur": 2,
+   "say": "You're on mute. Still iconic."
+  },
+  {
+   "type": "list",
+   "title": "CAMERA-ON CHECKLIST",
+   "items": [
+    "Hair: it'll do",
+    "Background: laundry hidden",
+    "Tea: in the nice mug",
+    "Frames: doing the heavy lifting"
+   ],
+   "dur": 3,
+   "say": "The checklist. Frames? Doing the heavy lifting."
+  },
+  {
+   "type": "feature",
+   "icon": "tryon",
+   "title": "TEST YOUR ANGLES FIRST",
+   "sub": "Try frames on virtually before you order",
+   "dur": 2.5,
+   "say": "Try them on virtually first."
+  },
+  {
+   "type": "end",
+   "headline": "CAMERA: ON.",
+   "sub": "Tom Ford, Armani Exchange & more",
+   "cta": "theeyecentre.com",
+   "small": [
+    "Prescription lenses by Essilor"
+   ],
+   "dur": 2.5,
+   "say": "Camera on. The eye centre dot com."
+  }
+ ]
+}
