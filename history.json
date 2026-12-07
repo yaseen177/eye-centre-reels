@@ -1254,5 +1254,57 @@
    "post_id": "1330737563467275_122119703313533740"
   },
   "notes": "No public offer live (EYE20 EXPIRED 2026-11-27; no automatic discounts; only private/individual codes active) - full prices, no offer wording. Website header banner and product pages still show '20% OFF all frames online - Use code EYE20' and a 'BLACK FRIDAY' nav item although EYE20 is expired in Shopify - flagged to Abbas. Rejected armani-exchange-0ax1061 (frame cropped in site gallery). oakley-0ox8060 photo background matches page bg, so cut.py's box finder failed; cut with a fixed box (44,170,918,602). Cleared a sliver of the gallery camera icon from the ray-ban-0rx3681v cut-out. rayban-wall used with no_offer_safe framing (Ray-Ban towers). Could not pre-check GitHub Pages from the sandbox (proxy); Meta fetched the video fine."
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "dim-light",
+  "file": "videos/2026-12-07-edu-dim-light.mp4",
+  "spec": "studio/specs/2026-12-07-edu-dim-light.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "mythfact",
+   "steps",
+   "end"
+  ],
+  "hook": "chat with Mum (opener): 'Put the big light on! Reading in the dark will ruin your eyes' / 'Is that actually true?' / 'Don't make me look it up'; mythfact 'Reading in dim light damages your eyes' -> MYTH; steps 'SO WHY DOES IT FEEL HARD?'; end 'SEND THIS TO YOUR MUM' (caption: 'Does reading in the dark ruin your eyes? Mum might want to see this')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "pop",
+   "seed": 1257,
+   "key": 0
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Does reading in the dark ruin your eyes?",
+    "Myth! The College of Optometrists says it does no lasting harm.",
+    "It's just harder to see, and it might give you a headache.",
+    "Book an eye test: book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18127444366939538"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1170764525527906",
+   "post_id": "1330737563467275_122119898235533740"
+  }
  }
 ]
