@@ -1370,5 +1370,57 @@
    "post_id": "1330737563467275_122119973919533740"
   },
   "notes": "No public offer live (EYE20 EXPIRED 2026-11-27; no automatic discounts; only private/individual codes active) - full prices, no offer wording. Website banner still shows '20% OFF all frames online - Use code EYE20' and the BLACK FRIDAY nav item. Skipped gucci-gg2223o (selected size shows 'Temporarily out of stock'). No shop photos this time (used 12-04 and 12-06). Could not pre-check GitHub Pages build from the sandbox (proxy); site root up and Meta fetched the video fine."
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "prescription",
+  "file": "videos/2026-12-08-edu-prescription.mp4",
+  "spec": "studio/specs/2026-12-08-edu-prescription.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "pov",
+  "scenes": [
+   "pov",
+   "decode",
+   "quiz",
+   "end"
+  ],
+  "hook": "pov (opener): 'POV: your glasses prescription looks like a secret code' over a code-drawn example prescription slip (studio/assets/edu/rx-slip-example.png); decode 'YOUR PRESCRIPTION, DECODED' (SPH/CYL/AXIS/ADD, Example values); quiz 'On your prescription, which sign means short-sighted?' Minus / Plus; end 'SCREENSHOT THIS ONE'",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 1258,
+   "key": 7
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Can't crack your prescription?",
+    "Sphere: short or long sight. Cylinder: astigmatism. Axis: direction. Add: reading power.",
+    "Quick quiz. Which one means short-sighted?",
+    "Book an eye test: book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17922154161498587"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1386167573462824",
+   "post_id": "1330737563467275_122120174721533740"
+  }
  }
 ]
