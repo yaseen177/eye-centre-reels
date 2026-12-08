@@ -1,0 +1,16 @@
+{"style": "punch", "music": {"preset": "house", "seed": 1208}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "chat", "name": "Bestie", "dur": 2, "messages": [
+   {"from": "them", "text": "It's Christmas jumper day at work!"},
+   {"from": "me", "text": "I'm wearing my new Gucci frames instead"},
+   {"from": "them", "text": "That is NOT how it works"}],
+  "say": "Jumper day? I'm wearing Gucci.", "say_at": 0.05},
+ {"type": "versus", "question": "WHICH ONE'S MY JUMPER?",
+  "a": {"image": "assets/cutouts/gucci-gg2224o.png", "brand": "GUCCI", "name": "GG2224O", "price": "£290"},
+  "b": {"image": "assets/cutouts/tom-ford-ft5842-b.png", "brand": "TOM FORD", "name": "FT5842-B", "price": "£335.99"}, "dur": 2.5,
+  "say": "Gucci or Tom Ford. Way less itchy."},
+ {"type": "feature", "icon": "spark", "title": "STILL CAN'T PICK?", "sub": "Ask our frame finder on the website", "dur": 2,
+  "say": "Can't pick? Ask our frame finder."},
+ {"type": "shop", "mode": "print", "image": "assets/store/storefront.jpg", "zoom": [1.0, 1.08], "caption": "56 High Street, Leicester", "text": "OR POP IN", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "Or pop in. Fifty-six High Street."},
+ {"type": "end", "headline": "JUMPER: OPTIONAL.", "sub": "Gucci, Tom Ford, Saint Laurent & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Jumper optional. The eye centre dot com."}]}
