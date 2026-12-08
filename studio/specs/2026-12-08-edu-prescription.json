@@ -1,0 +1,16 @@
+{"style": "clinic", "music": {"preset": "lofi", "seed": 1258}, "voice": {"name": "bm_lewis", "speed": 1.0}, "scenes": [
+ {"type": "pov", "text": "POV: your glasses prescription looks like a secret code", "image": "assets/edu/rx-slip-example.png", "dur": 2.1,
+  "say": "Can't crack your prescription?", "say_at": 0.05},
+ {"type": "decode", "title": "YOUR PRESCRIPTION, DECODED", "label": "Example", "boxes": [
+   {"code": "SPH", "value": "-1.25", "meaning": "How short- or long-sighted you are"},
+   {"code": "CYL", "value": "-0.50", "meaning": "The amount of astigmatism"},
+   {"code": "AXIS", "value": "90", "meaning": "The direction of the part of the lens that corrects astigmatism"},
+   {"code": "ADD", "value": "+1.50", "meaning": "Extra power for reading and close work, usually only after about 45"}],
+  "source": "College of Optometrists", "dur": 6.0,
+  "say": "Sphere: short or long sight. Cylinder: astigmatism. Axis: direction. Add: reading power."},
+ {"type": "quiz", "question": "On your prescription, which sign means short-sighted?", "options": ["Minus ( - )", "Plus ( + )"], "answer": 0,
+  "note": "Plus means long-sighted. The higher the number, the stronger the lens.", "source": "College of Optometrists", "dur": 3.4,
+  "say": "Quick quiz. Which one means short-sighted?", "say_at": 0.1},
+ {"type": "end", "headline": "SCREENSHOT THIS ONE", "sub": "Book an eye test in Leicester", "cta": "book.theeyecentre.com",
+  "small": ["General advice. Ask your optometrist about your own eyes."], "dur": 3.4,
+  "say": "Book an eye test: book dot the eye centre dot com."}]}
