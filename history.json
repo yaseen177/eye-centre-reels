@@ -1488,5 +1488,55 @@
    "post_id": "1330737563467275_122120239989533740"
   },
   "notes": "No public offer live (EYE20 EXPIRED 2026-11-27; no automatic discounts) - full prices, no offer wording. Website banner still shows '20% OFF all frames online - Use code EYE20' and BLACK FRIDAY nav; product pages show an EYE20 'Apply code' price. Site root up; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "lens-behind-eye",
+  "file": "videos/2026-12-09-edu-lens-behind-eye.mp4",
+  "spec": "studio/specs/2026-12-09-edu-lens-behind-eye.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "mythfact",
+  "scenes": [
+   "mythfact",
+   "steps",
+   "end"
+  ],
+  "hook": "mythfact (opener): 'MYTH OR FACT?' claim card 'A contact lens can get lost behind your eye' -> MYTH stamp -> 'It's impossible for a lens to get behind your eye.'; steps 'HERE'S WHY' (conjunctiva covers the white of your eye / also lines your eyelids / so a lens can't get behind your eye); end 'TAG A LENS WEARER'",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1259,
+   "key": 11
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Can a contact lens get lost behind your eye? Myth, says the College of Optometrists.",
+    "The conjunctiva covers the white of your eye and lines your eyelids. So it can't get behind.",
+    "Book an eye test: book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#contactlenses",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18158946112527029"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2367909990676329",
+   "post_id": "1330737563467275_122120426145533740"
+  }
  }
 ]
