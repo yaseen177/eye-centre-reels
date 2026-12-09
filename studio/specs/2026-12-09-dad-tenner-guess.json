@@ -1,0 +1,9 @@
+{"style": "cream", "music": {"preset": "synthwave", "seed": 1209}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "guess", "question": "DAD GUESSED £10", "image": "assets/cutouts/gucci-gg0011o.png", "brand": "GUCCI", "name": "GG0011O", "price": "£290", "dur": 2,
+  "say": "Dad guessed a tenner.", "say_at": 0.05},
+ {"type": "versus", "question": "DAD'S NEXT GUESS?", "a": {"image": "assets/cutouts/burberry-0be2427u.png", "brand": "BURBERRY", "name": "0BE2427U", "price": "From £231.49"}, "b": {"image": "assets/cutouts/ray-ban-0rx7046.png", "brand": "RAY-BAN", "name": "RX7046 Erika", "price": "From £130.49"}, "dur": 3,
+  "say": "Burberry or Ray-Ban? He's still guessing."},
+ {"type": "feature", "icon": "home", "title": "LET DAD JUDGE AT HOME", "sub": "Try up to 2 frames at home for 10 days", "dur": 2.5,
+  "say": "Try two frames at home for ten days."},
+ {"type": "end", "headline": "SORRY, DAD.", "sub": "Gucci, Burberry, Ray-Ban & more", "cta": "theeyecentre.com", "small": ["Pay later with Klarna or Clearpay"], "dur": 3,
+  "say": "Sorry, Dad. The eye centre dot com."}]}
