@@ -1538,5 +1538,72 @@
    "video_id": "2367909990676329",
    "post_id": "1330737563467275_122120426145533740"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-09-dad-tenner-guess.mp4",
+  "spec": "studio/specs/2026-12-09-dad-tenner-guess.json",
+  "style": "cream",
+  "format": "versus",
+  "opener": "guess",
+  "scenes": [
+   "guess",
+   "versus",
+   "feature",
+   "end"
+  ],
+  "hook": "guess (opener): 'DAD GUESSED £10' on Gucci GG0011O -> £290 reveal with confetti; versus 'DAD'S NEXT GUESS?' (Burberry 0BE2427U vs Ray-Ban RX7046 Erika); feature 'LET DAD JUDGE AT HOME' (home trial); end 'SORRY, DAD.' (caption: 'Dad guessed £10 😅')",
+  "products": [
+   {
+    "handle": "gucci-gg0011o",
+    "price": "290.00",
+    "shown": "£290"
+   },
+   {
+    "handle": "burberry-0be2427u",
+    "price": "231.49 (from)",
+    "shown": "From £231.49"
+   },
+   {
+    "handle": "ray-ban-0rx7046",
+    "price": "130.49 (from)",
+    "shown": "From £130.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "synthwave",
+   "seed": 1209,
+   "key": 11
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Dad guessed a tenner.",
+    "Burberry or Ray-Ban? He's still guessing.",
+    "Try two frames at home for ten days.",
+    "Sorry, Dad. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#guesstheprice"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17958324165302998"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1099701603111965",
+   "post_id": "1330737563467275_122120497533533740"
+  },
+  "notes": "No public offer live (no automatic discounts; only individual customer codes) - full prices, no offer wording. Pages deploy for e153412 succeeded; Meta fetched the video first time."
  }
 ]
