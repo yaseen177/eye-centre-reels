@@ -1,0 +1,56 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "piano",
+  "seed": 1259
+ },
+ "voice": {
+  "name": "bf_isabella",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "A contact lens can get lost behind your eye",
+   "verdict": "MYTH",
+   "fact": "It's impossible for a lens to get behind your eye.",
+   "source": "College of Optometrists",
+   "dur": 4.6,
+   "say": "Can a contact lens get lost behind your eye? Myth, says the College of Optometrists.",
+   "say_at": 0.05
+  },
+  {
+   "type": "steps",
+   "title": "HERE'S WHY",
+   "steps": [
+    {
+     "big": "1",
+     "text": "The conjunctiva covers the white of your eye"
+    },
+    {
+     "big": "2",
+     "text": "It also lines your eyelids"
+    },
+    {
+     "big": "3",
+     "text": "So a lens can't get behind your eye"
+    }
+   ],
+   "source": "College of Optometrists",
+   "dur": 4.6,
+   "say": "The conjunctiva covers the white of your eye and lines your eyelids. So it can't get behind."
+  },
+  {
+   "type": "end",
+   "headline": "TAG A LENS WEARER",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.2,
+   "say": "Book an eye test: book dot the eye centre dot com."
+  }
+ ]
+}
