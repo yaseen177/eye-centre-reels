@@ -1605,5 +1605,57 @@
    "post_id": "1330737563467275_122120497533533740"
   },
   "notes": "No public offer live (no automatic discounts; only individual customer codes) - full prices, no offer wording. Pages deploy for e153412 succeeded; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "eye-exercises",
+  "file": "videos/2026-12-10-edu-eye-exercises.mp4",
+  "spec": "studio/specs/2026-12-10-edu-eye-exercises.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "glitch",
+  "scenes": [
+   "glitch",
+   "mythfact",
+   "quiz",
+   "end"
+  ],
+  "hook": "glitch (opener): 'WAIT.' / 'EYE EXERCISES' / 'INSTEAD OF GLASSES?' -> mythfact 'Eye exercises mean you can throw away your glasses' -> MYTH ('Needing glasses comes from the shape and size of your eye. Exercises won't change that.'); quiz 'How often does the NHS recommend an eye test?' (Every 10 years / Every 2 years / Never, I do eye exercises -> B); end 'SEND THIS TO THE GROUP CHAT' (caption: 'Wait… eye exercises instead of glasses?')",
+  "source": "College of Optometrists; NHS",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "garage",
+   "seed": 1260,
+   "key": 6
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Eye exercises instead of glasses?",
+    "Myth, says the College of Optometrists. Exercises won't change your eye's shape or size.",
+    "The NHS recommends an eye test every two years.",
+    "Book an eye test: book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17873355168662748"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2692835244471735",
+   "post_id": "1330737563467275_122120675613533740"
+  }
  }
 ]
