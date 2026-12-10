@@ -1,0 +1,11 @@
+{"style": "gold", "music": {"preset": "jingle", "seed": 1210}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "pov", "text": "POV: you've changed your profile pic 4 times since your new frames arrived", "image": "assets/cutouts/saint-laurent-sl-574-card.png", "dur": 2,
+  "say": "Profile pic number four. This week.", "say_at": 0.05},
+ {"type": "product", "headline": "THE STAR OF PIC #4", "image": "assets/cutouts/saint-laurent-sl-574.png", "brand": "SAINT LAURENT", "name": "SL 574", "price": "£385", "dur": 2,
+  "say": "Saint Laurent. Worth every selfie."},
+ {"type": "versus", "question": "PROFILE PIC #5?", "a": {"image": "assets/cutouts/saint-laurent-sl-622.png", "brand": "SAINT LAURENT", "name": "SL 622", "price": "£365"}, "b": {"image": "assets/cutouts/saint-laurent-sl-170.png", "brand": "SAINT LAURENT", "name": "SL 170", "price": "£195"}, "dur": 2.5,
+  "say": "Number five? Saint Laurent, or Saint Laurent."},
+ {"type": "shop", "mode": "pan", "image": "assets/store/shop-floor.jpg", "from": [0.15, 0.45], "to": [0.15, 0.7], "zoom": [1.4, 1.5], "tag": "56 High Street, Leicester", "text": "SEE US IN PERSON", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "Or see us on High Street."},
+ {"type": "end", "headline": "PROFILE PIC: UPDATED.", "sub": "Saint Laurent, Gucci, Tom Ford & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 2.5,
+  "say": "Updated. The eye centre dot com."}]}
