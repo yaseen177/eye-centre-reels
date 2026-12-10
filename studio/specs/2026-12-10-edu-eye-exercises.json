@@ -1,0 +1,59 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "garage",
+  "seed": 1260
+ },
+ "voice": {
+  "name": "bm_lewis",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "glitch",
+   "lines": [
+    "WAIT.",
+    "EYE EXERCISES",
+    "INSTEAD OF GLASSES?"
+   ],
+   "dur": 2.0,
+   "say": "Eye exercises instead of glasses?",
+   "say_at": 0.05
+  },
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "Eye exercises mean you can throw away your glasses",
+   "verdict": "MYTH",
+   "fact": "Needing glasses comes from the shape and size of your eye. Exercises won't change that.",
+   "source": "College of Optometrists",
+   "dur": 5.0,
+   "say": "Myth, says the College of Optometrists. Exercises won't change your eye's shape or size."
+  },
+  {
+   "type": "quiz",
+   "question": "How often does the NHS recommend an eye test?",
+   "options": [
+    "Every 10 years",
+    "Every 2 years",
+    "Never, I do eye exercises"
+   ],
+   "answer": 1,
+   "note": "You may need them more often if your optometrist advises it.",
+   "source": "NHS",
+   "dur": 4.2,
+   "say": "The NHS recommends an eye test every two years."
+  },
+  {
+   "type": "end",
+   "headline": "SEND THIS TO THE GROUP CHAT",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.0,
+   "say": "Book an eye test: book dot the eye centre dot com."
+  }
+ ]
+}
