@@ -1657,5 +1657,76 @@
    "video_id": "2692835244471735",
    "post_id": "1330737563467275_122120675613533740"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-10-profile-pic-pov.mp4",
+  "spec": "studio/specs/2026-12-10-profile-pic-pov.json",
+  "style": "gold",
+  "format": "brand spotlight",
+  "opener": "pov",
+  "scenes": [
+   "pov",
+   "product",
+   "versus",
+   "shop",
+   "end"
+  ],
+  "hook": "pov (opener): 'POV: you've changed your profile pic 4 times since your new frames arrived' over Saint Laurent SL 574 on a white card; product headline 'THE STAR OF PIC #4' (SL 574); versus 'PROFILE PIC #5?' (SL 622 vs SL 170); shop pan 'SEE US IN PERSON'; end 'PROFILE PIC: UPDATED.' (caption: 'POV: you've changed your profile pic 4 times since your new frames arrived 📸')",
+  "products": [
+   {
+    "handle": "saint-laurent-sl-574",
+    "price": "385.00",
+    "shown": "£385"
+   },
+   {
+    "handle": "saint-laurent-sl-622",
+    "price": "365.00",
+    "shown": "£365"
+   },
+   {
+    "handle": "saint-laurent-sl-170",
+    "price": "195.00",
+    "shown": "£195"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "shop-floor.jpg"
+  ],
+  "music": {
+   "preset": "jingle",
+   "seed": 1210,
+   "key": 9
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Profile pic number four. This week.",
+    "Saint Laurent. Worth every selfie.",
+    "Number five? Saint Laurent, or Saint Laurent.",
+    "Or see us on High Street.",
+    "Updated. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#saintlaurent"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17960722827298697"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "3106843166336359",
+   "post_id": "1330737563467275_122120741577533740"
+  },
+  "notes": "No public offer live (no automatic discounts; EYE20 expired 2026-11-27; only individual customer codes) - full prices, no offer wording. Live site still shows a '20% OFF all frames online / code EYE20' banner and 'with code EYE20' price boxes on product pages - flagged to Abbas. Shop-floor pan uses the no_offer_safe framing (Ray-Ban optical wall, no SALE sign). SL 760 cut-out rejected (seam across frame). Pages site up; Meta fetched the video first time."
  }
 ]
