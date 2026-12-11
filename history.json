@@ -1780,5 +1780,76 @@
    "video_id": "1185122767222252",
    "post_id": "1330737563467275_122120918553533740"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-11-drip-levels-glitch.mp4",
+  "spec": "studio/specs/2026-12-11-drip-levels-glitch.json",
+  "style": "punch",
+  "format": "price-point",
+  "opener": "glitch",
+  "scenes": [
+   "glitch",
+   "product",
+   "product",
+   "product",
+   "feature",
+   "end"
+  ],
+  "hook": "glitch (opener): 'ERROR:' / 'TOO MUCH' / 'DRIP DETECTED'; product headlines 'DRIP LEVEL 1: LOW-KEY' (Oakley 0OX8166 Wheel House), 'DRIP LEVEL 2: SMART' (Polo Ralph Lauren 0PH1229), 'DRIP LEVEL 3: MAXIMUM' (Gucci GG0027O); feature 'LEVEL UP. PAY LATER.' (Klarna or Clearpay); end 'PICK YOUR LEVEL.' (caption: 'ERROR: too much drip detected 🚨')",
+  "products": [
+   {
+    "handle": "oakley-0ox8166",
+    "price": "163.88",
+    "shown": "£163.88"
+   },
+   {
+    "handle": "polo-ralph-lauren-0ph1229",
+    "price": "186.99 (from)",
+    "shown": "From £186.99"
+   },
+   {
+    "handle": "gucci-gg0027o",
+    "price": "235.00",
+    "shown": "£235"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "funk",
+   "seed": 1211,
+   "key": 6
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Error. Too much drip.",
+    "Level one. Oakley.",
+    "Level two. Polo.",
+    "Level three. Gucci!",
+    "Klarna or Clearpay.",
+    "Pick yours. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#gucci"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17978960310171939"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1855903505722554",
+   "post_id": "1330737563467275_122120998089533740"
+  },
+  "notes": "No public offer used. Shopify shows EYE20 as an ACTIVE code (no end date) today, unlike the 2026-12-10 note saying it expired 2026-11-27 - not used in the video; flagged to Abbas. Other active codes are individual/test codes. Existing cut-outs reused (none used in last 14 days). No shop photos this time (used yesterday). Pages URL could not be checked from the session network; Meta fetched the video first time."
  }
 ]
