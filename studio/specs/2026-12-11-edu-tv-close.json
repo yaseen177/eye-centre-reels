@@ -1,0 +1,68 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "pop",
+  "seed": 1261
+ },
+ "voice": {
+  "name": "bf_isabella",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "search",
+   "query": "does the telly give you square eyes?",
+   "result": "The Eye Centre",
+   "url": "theeyecentre.com",
+   "lines": [
+    "Myth-busting from your local opticians",
+    "Independent opticians since 1974"
+   ],
+   "dur": 2.0,
+   "say": "Square eyes from the telly?",
+   "say_at": 0.05
+  },
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "Sitting close to the TV damages your eyes",
+   "verdict": "MYTH",
+   "fact": "It may tire your eyes or give you a headache, but it won't cause permanent damage.",
+   "source": "College of Optometrists",
+   "dur": 4.8,
+   "say": "Myth, says the College of Optometrists. It may tire your eyes, but no permanent damage."
+  },
+  {
+   "type": "steps",
+   "title": "KIDS SITTING RIGHT UP CLOSE?",
+   "steps": [
+    {
+     "big": "1",
+     "text": "If a child sits very close to the TV..."
+    },
+    {
+     "big": "2",
+     "text": "...they may have trouble seeing in the distance."
+    },
+    {
+     "big": "3",
+     "text": "Book them an eye test."
+    }
+   ],
+   "source": "College of Optometrists",
+   "dur": 4.2,
+   "say": "But if a child sits very close to the TV, book them an eye test."
+  },
+  {
+   "type": "end",
+   "headline": "SAVE THIS FOR FILM NIGHT",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.0,
+   "say": "Book an eye test: book dot the eye centre dot com."
+  }
+ ]
+}
