@@ -1,0 +1,7 @@
+{"style": "punch", "music": {"preset": "funk", "seed": 1211}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "glitch", "lines": ["ERROR:", "TOO MUCH", "DRIP DETECTED"], "dur": 1.5, "say": "Error. Too much drip.", "say_at": 0.05},
+ {"type": "product", "headline": "DRIP LEVEL 1: LOW-KEY", "image": "assets/cutouts/oakley-0ox8166.png", "brand": "OAKLEY", "name": "0OX8166 WHEEL HOUSE", "price": "£163.88", "dur": 2, "say": "Level one. Oakley."},
+ {"type": "product", "headline": "DRIP LEVEL 2: SMART", "image": "assets/cutouts/polo-ralph-lauren-0ph1229.png", "brand": "POLO RALPH LAUREN", "name": "0PH1229", "price": "From £186.99", "dur": 2, "say": "Level two. Polo."},
+ {"type": "product", "headline": "DRIP LEVEL 3: MAXIMUM", "image": "assets/cutouts/gucci-gg0027o.png", "brand": "GUCCI", "name": "GG0027O", "price": "£235", "dur": 2, "say": "Level three. Gucci!"},
+ {"type": "feature", "icon": "pay", "title": "LEVEL UP. PAY LATER.", "sub": "Pay later with Klarna or Clearpay", "dur": 2, "say": "Klarna or Clearpay."},
+ {"type": "end", "headline": "PICK YOUR LEVEL.", "sub": "Oakley, Polo Ralph Lauren, Gucci & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3, "say": "Pick yours. The eye centre dot com."}]}
