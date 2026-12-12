@@ -1,0 +1,16 @@
+{"style": "cream", "music": {"preset": "disco", "seed": 1212}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "chat", "name": "Me in 2019", "dur": 2, "messages": [
+   {"from": "them", "text": "These frames will last forever"},
+   {"from": "me", "text": "It's 2026. I'm in Gucci now."},
+   {"from": "them", "text": "Wait... WE wear Gucci now??"}],
+  "say": "Past me? I'm in Gucci now.", "say_at": 0.05},
+ {"type": "product", "headline": "THE 2026 UPGRADE", "image": "assets/cutouts/gucci-gg0038oann.png", "brand": "GUCCI", "name": "GG0038OANN", "price": "£270", "dur": 2,
+  "say": "The upgrade. Gucci."},
+ {"type": "versus", "question": "NEXT UPGRADE?",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-39.png", "brand": "SAINT LAURENT", "name": "SL 39", "price": "£270"},
+  "b": {"image": "assets/cutouts/burberry-0be1389.png", "brand": "BURBERRY", "name": "0BE1389", "price": "£270.99"}, "dur": 2.5,
+  "say": "Saint Laurent or Burberry?"},
+ {"type": "shop", "mode": "print", "image": "assets/store/storefront.jpg", "zoom": [1.0, 1.08], "caption": "56 High Street, Leicester", "text": "UPGRADE IN PERSON", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "Or come and see us in Leicester."},
+ {"type": "end", "headline": "SORRY, 2019 ME.", "sub": "Gucci, Saint Laurent, Burberry & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Sorry, past me. The eye centre dot com."}]}
