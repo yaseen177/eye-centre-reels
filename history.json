@@ -1972,5 +1972,57 @@
    "post_id": "1330737563467275_122121292473533740"
   },
   "notes": "No public offer used: no automatic discounts live; EYE20 still shows ACTIVE in Shopify but its status was disputed in earlier notes, so left out (same as 2026-12-11). Existing cut-outs reused (none used in last 14 days); Tom Ford FT0711/FT0904/FT1176 and SL M919 cut-outs skipped as they are sunglasses. Storefront print used (no offer live, so no interior SALE-sign shots). Pages video URL could not be checked from the session network (proxy); site root up and Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "kids-tests",
+  "file": "videos/2026-12-13-edu-kids-tests.mp4",
+  "spec": "studio/specs/2026-12-13-edu-kids-tests.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "mythfact",
+  "scenes": [
+   "mythfact",
+   "quiz",
+   "steps",
+   "end"
+  ],
+  "hook": "mythfact (opener): 'MYTH OR FACT?' claim 'Kids must read to have an eye test' -> MYTH stamp; fact 'Children don't have to be able to read or talk to have their eyes examined.'; quiz 'Regular eye tests for kids should start from age...' A '3-4' (correct) / B '8-9' / C '12-13'; steps 'SAVE THIS, PARENTS' (1-2 years between tests unless your optometrist advises otherwise / Under 16? Eye exams are paid for by the NHS / ABC: no reading or talking needed); end 'SEND THIS TO A PARENT'",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1263,
+   "key": 9
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Do kids need to read for an eye test? Myth, says the College of Optometrists.",
+    "So when should regular eye tests start? From age three to four.",
+    "Then every one to two years. And the NHS pays for under sixteens.",
+    "Book an eye test: book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#kidseyetest",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18025578248958026"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "939407789162907",
+   "post_id": "1330737563467275_122121483381533740"
+  }
  }
 ]
