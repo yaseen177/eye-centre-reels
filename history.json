@@ -2024,5 +2024,79 @@
    "video_id": "939407789162907",
    "post_id": "1330737563467275_122121483381533740"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-13-office-party-rate.mp4",
+  "spec": "studio/specs/2026-12-13-office-party-rate.json",
+  "style": "gold",
+  "format": "versus",
+  "opener": "rate",
+  "scenes": [
+   "rate",
+   "product",
+   "versus",
+   "feature",
+   "end"
+  ],
+  "hook": "rate (opener): 'RATING FRAMES BY OFFICE PARTY ENERGY' 11/10 stamp on Gucci GG0184O; product headline 'IN CHARGE OF THE PLAYLIST' (Tom Ford FT6130-B); versus 'WHO'S GIVING THE SPEECH?' (Saint Laurent SL 124 vs Burberry 0BE1323); feature 'DRESS REHEARSAL AT HOME' (home trial); end 'PARTY READY.' (caption: 'Rating frames by office party energy')",
+  "products": [
+   {
+    "handle": "gucci-gg0184o",
+    "price": "320.00",
+    "shown": "£320"
+   },
+   {
+    "handle": "tom-ford-ft6130-b",
+    "price": "330.49",
+    "shown": "£330.49"
+   },
+   {
+    "handle": "saint-laurent-sl-124",
+    "price": "330.00",
+    "shown": "£330"
+   },
+   {
+    "handle": "burberry-0be1323",
+    "price": "225.99",
+    "shown": "£225.99"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "house",
+   "seed": 1213,
+   "key": 1
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Office party frames, rated.",
+    "In charge of the playlist.",
+    "And who's giving the speech?",
+    "Try up to two frames at home for ten days.",
+    "Party ready. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#officeparty"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18032211419697215"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2091589928175861",
+   "post_id": "1330737563467275_122121552621533740"
+  },
+  "notes": "No public offer used: no automatic discounts live; EYE20 still shows ACTIVE in Shopify but left out as in earlier runs (status disputed). Existing cut-outs reused (none used in last 14 days); Armani Exchange 0AX3048 dropped from versus because the brand name overflowed the card. No shop photos (used yesterday). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
  }
 ]
