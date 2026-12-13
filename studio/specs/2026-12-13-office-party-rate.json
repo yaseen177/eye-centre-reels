@@ -1,0 +1,72 @@
+{
+ "style": "gold",
+ "music": {
+  "preset": "house",
+  "seed": 1213
+ },
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.1
+ },
+ "scenes": [
+  {
+   "type": "rate",
+   "title": "RATING FRAMES BY OFFICE PARTY ENERGY",
+   "score": "11/10",
+   "image": "assets/cutouts/gucci-gg0184o.png",
+   "brand": "GUCCI",
+   "name": "GG0184O",
+   "price": "£320",
+   "dur": 2,
+   "say": "Office party frames, rated.",
+   "say_at": 0.05
+  },
+  {
+   "type": "product",
+   "headline": "IN CHARGE OF THE PLAYLIST",
+   "image": "assets/cutouts/tom-ford-ft6130-b.png",
+   "brand": "TOM FORD",
+   "name": "FT6130-B",
+   "price": "£330.49",
+   "dur": 2,
+   "say": "In charge of the playlist."
+  },
+  {
+   "type": "versus",
+   "question": "WHO'S GIVING THE SPEECH?",
+   "a": {
+    "image": "assets/cutouts/saint-laurent-sl-124.png",
+    "brand": "SAINT LAURENT",
+    "name": "SL 124",
+    "price": "£330"
+   },
+   "b": {
+    "image": "assets/cutouts/burberry-0be1323.png",
+    "brand": "BURBERRY",
+    "name": "0BE1323",
+    "price": "£225.99"
+   },
+   "dur": 2.5,
+   "say": "And who's giving the speech?"
+  },
+  {
+   "type": "feature",
+   "icon": "home",
+   "title": "DRESS REHEARSAL AT HOME",
+   "sub": "Try up to 2 frames at home for 10 days",
+   "dur": 2.5,
+   "say": "Try up to two frames at home for ten days."
+  },
+  {
+   "type": "end",
+   "headline": "PARTY READY.",
+   "sub": "Gucci, Tom Ford, Burberry & more",
+   "cta": "theeyecentre.com",
+   "small": [
+    "Prescription lenses by Essilor"
+   ],
+   "dur": 3,
+   "say": "Party ready. The eye centre dot com."
+  }
+ ]
+}
