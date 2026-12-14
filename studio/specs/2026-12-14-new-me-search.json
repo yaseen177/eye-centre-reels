@@ -1,0 +1,14 @@
+{"style": "punch", "music": {"preset": "jingle", "seed": 1214}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "search", "query": "how to be the new me before january", "result": "The Eye Centre", "url": "theeyecentre.com", "dur": 2,
+  "lines": ["Polo Ralph Lauren frames £134", "Tom Ford frames £320.49", "56 High Street, Leicester"],
+  "say": "New me... before January?", "say_at": 0.05},
+ {"type": "product", "headline": "NEW ME: SMART", "image": "assets/cutouts/polo-ralph-lauren-0ph2251u.png", "brand": "POLO RALPH LAUREN", "name": "0PH2251U", "price": "£134", "dur": 2,
+  "say": "New me. Smart. Polo."},
+ {"type": "product", "headline": "NEW ME: MYSTERIOUS", "image": "assets/cutouts/saint-laurent-sl-287-slim.png", "brand": "SAINT LAURENT", "name": "SL 287 SLIM", "price": "£320", "dur": 2,
+  "say": "Mysterious. Saint Laurent."},
+ {"type": "product", "headline": "NEW ME: IN CHARGE", "image": "assets/cutouts/tom-ford-ft5938-b.png", "brand": "TOM FORD", "name": "FT5938-B", "price": "£320.49", "dur": 2,
+  "say": "In charge. Tom Ford."},
+ {"type": "shop", "mode": "pan", "image": "assets/store/brand-wall.jpg", "from": [0.46, 0.45], "to": [0.52, 0.55], "zoom": [1.18, 1.25], "tag": "56 High Street, Leicester", "text": "TRY THE NEW YOU ON", "dur": 1.5,
+  "say": "Or try it on in store."},
+ {"type": "end", "headline": "NEW ME: LOADING...", "sub": "Tom Ford, Saint Laurent, Polo Ralph Lauren & more", "cta": "theeyecentre.com", "small": ["Try frames on virtually before you order"], "dur": 2.5,
+  "say": "New me, loading. The eye centre dot com."}]}
