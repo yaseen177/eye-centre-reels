@@ -1,0 +1,80 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "garage",
+  "seed": 1264
+ },
+ "voice": {
+  "name": "bm_lewis",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "chat",
+   "name": "Bestie",
+   "dur": 2.8,
+   "messages": [
+    {
+     "from": "them",
+     "text": "When did you last have an eye test?"
+    },
+    {
+     "from": "me",
+     "text": "Does the one at school count?"
+    },
+    {
+     "from": "them",
+     "text": "Bestie. That was years ago"
+    }
+   ],
+   "say": "When did you last have an eye test? Be honest.",
+   "say_at": 0.05
+  },
+  {
+   "type": "quiz",
+   "question": "The NHS recommends an eye test every...",
+   "options": [
+    "6 months",
+    "2 years",
+    "10 years"
+   ],
+   "answer": 1,
+   "note": "Every 2 years, says the NHS",
+   "source": "NHS",
+   "dur": 3.6,
+   "say": "How often does the NHS say? Every two years."
+  },
+  {
+   "type": "steps",
+   "title": "YOUR EYE TEST CHEAT SHEET",
+   "steps": [
+    {
+     "big": "2",
+     "text": "Years between eye tests, as the NHS recommends"
+    },
+    {
+     "big": "+",
+     "text": "More often if your optometrist advises it"
+    },
+    {
+     "big": "NHS",
+     "text": "NHS eye tests if you're eligible: check nhs.uk"
+    }
+   ],
+   "source": "NHS",
+   "dur": 3.8,
+   "say": "Or more often, if your optometrist advises it."
+  },
+  {
+   "type": "end",
+   "headline": "SEND THIS TO YOUR BESTIE",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.4,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
