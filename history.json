@@ -2098,5 +2098,57 @@
    "post_id": "1330737563467275_122121552621533740"
   },
   "notes": "No public offer used: no automatic discounts live; EYE20 still shows ACTIVE in Shopify but left out as in earlier runs (status disputed). Existing cut-outs reused (none used in last 14 days); Armani Exchange 0AX3048 dropped from versus because the brand name overflowed the card. No shop photos (used yesterday). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "how-often",
+  "file": "videos/2026-12-14-edu-how-often.mp4",
+  "spec": "studio/specs/2026-12-14-edu-how-often.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "quiz",
+   "steps",
+   "end"
+  ],
+  "hook": "chat with Bestie (opener): 'When did you last have an eye test?' / Me 'Does the one at school count?' / 'Bestie. That was years ago'; quiz 'The NHS recommends an eye test every...' A '6 months' / B '2 years' (correct) / C '10 years'; steps 'YOUR EYE TEST CHEAT SHEET' (2 years between tests, as the NHS recommends / More often if your optometrist advises it / NHS eye tests if you're eligible: check nhs.uk); end 'SEND THIS TO YOUR BESTIE'",
+  "source": "NHS",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "garage",
+   "seed": 1264,
+   "key": 11
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "When did you last have an eye test? Be honest.",
+    "How often does the NHS say? Every two years.",
+    "Or more often, if your optometrist advises it.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#eyetest",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18162729121450832"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1575842967683439",
+   "post_id": "1330737563467275_122121714621533740"
+  }
  }
 ]
