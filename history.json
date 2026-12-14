@@ -2150,5 +2150,78 @@
    "video_id": "1575842967683439",
    "post_id": "1330737563467275_122121714621533740"
   }
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-14-new-me-search.mp4",
+  "spec": "studio/specs/2026-12-14-new-me-search.json",
+  "style": "punch",
+  "format": "list",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "product",
+   "product",
+   "product",
+   "shop",
+   "end"
+  ],
+  "hook": "search (opener): 'how to be the new me before january' -> The Eye Centre result card (Polo Ralph Lauren frames £134 / Tom Ford frames £320.49 / 56 High Street, Leicester); product headlines 'NEW ME: SMART' (Polo Ralph Lauren 0PH2251U), 'NEW ME: MYSTERIOUS' (Saint Laurent SL 287 SLIM), 'NEW ME: IN CHARGE' (Tom Ford FT5938-B); shop pan brand-wall (no_offer_safe framing) 'TRY THE NEW YOU ON'; end 'NEW ME: LOADING...' (caption: 'How to be the new me before January?')",
+  "products": [
+   {
+    "handle": "polo-ralph-lauren-0ph2251u",
+    "price": "134.00",
+    "shown": "£134"
+   },
+   {
+    "handle": "saint-laurent-sl-287-slim",
+    "price": "320.00",
+    "shown": "£320"
+   },
+   {
+    "handle": "tom-ford-ft5938-b",
+    "price": "320.49",
+    "shown": "£320.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "brand-wall.jpg"
+  ],
+  "music": {
+   "preset": "jingle",
+   "seed": 1214,
+   "key": 1
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "New me... before January?",
+    "New me. Smart. Polo.",
+    "Mysterious. Saint Laurent.",
+    "In charge. Tom Ford.",
+    "Or try it on in store.",
+    "New me, loading. The eye centre dot com."
+   ]
+  },
+  "caption": "How to be the new me before January? 🔍\nSmart, mysterious or in charge: the new you comes in Polo Ralph Lauren, Saint Laurent and Tom Ford. Try frames on virtually before you order, or try them on at 56 High Street, Leicester.\nShop at theeyecentre.com\n#designerglasses #eyewear #leicester #opticians #newyearnewme",
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#newyearnewme"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17944969692400547"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1856419409015185",
+   "post_id": "1330737563467275_122121787425533740"
+  }
  }
 ]
