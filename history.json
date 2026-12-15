@@ -2223,5 +2223,57 @@
    "video_id": "1856419409015185",
    "post_id": "1330737563467275_122121787425533740"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "eye-test-checks",
+  "file": "videos/2026-12-15-edu-eye-test-checks.mp4",
+  "spec": "studio/specs/2026-12-15-edu-eye-test-checks.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "pov",
+  "scenes": [
+   "pov",
+   "steps",
+   "quiz",
+   "end"
+  ],
+  "hook": "pov (opener): 'POV: you thought an eye test was just reading letters' over a drawn letter chart; steps 'WHAT AN EYE TEST CHECKS' (The inside and outside of your eyes / It may check how your eyes focus and work together / ...and how you see depth and colours); quiz 'An eye test can pick up conditions such as...' A 'Glaucoma' / B 'Cataracts' / C 'Both' (correct), note 'And macular degeneration, says the NHS'; end 'SAVE THIS FOR LATER'",
+  "source": "NHS",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "pop",
+   "seed": 1265,
+   "key": 0
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Just reading letters? Not quite.",
+    "They examine the inside and outside of your eyes, and may check focus and colours.",
+    "It can pick up conditions like glaucoma and cataracts.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyetest",
+   "#eyehealth",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17955268386056311"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1146583548207180",
+   "post_id": "1330737563467275_122121987957533740"
+  }
  }
 ]
