@@ -1,0 +1,67 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "pop",
+  "seed": 1265
+ },
+ "voice": {
+  "name": "bf_isabella",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "pov",
+   "text": "POV: you thought an eye test was just reading letters",
+   "image": "assets/edu/letter-chart-pov.png",
+   "dur": 2.1,
+   "say": "Just reading letters? Not quite.",
+   "say_at": 0.05
+  },
+  {
+   "type": "steps",
+   "title": "WHAT AN EYE TEST CHECKS",
+   "steps": [
+    {
+     "big": "1",
+     "text": "The inside and outside of your eyes"
+    },
+    {
+     "big": "2",
+     "text": "It may check how your eyes focus and work together"
+    },
+    {
+     "big": "3",
+     "text": "...and how you see depth and colours"
+    }
+   ],
+   "source": "NHS",
+   "dur": 4.2,
+   "say": "They examine the inside and outside of your eyes, and may check focus and colours."
+  },
+  {
+   "type": "quiz",
+   "question": "An eye test can pick up conditions such as...",
+   "options": [
+    "Glaucoma",
+    "Cataracts",
+    "Both"
+   ],
+   "answer": 2,
+   "note": "And macular degeneration, says the NHS",
+   "source": "NHS",
+   "dur": 4.0,
+   "say": "It can pick up conditions like glaucoma and cataracts."
+  },
+  {
+   "type": "end",
+   "headline": "SAVE THIS FOR LATER",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.2,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
