@@ -1,0 +1,11 @@
+{"style": "cream", "music": {"preset": "trap", "seed": 1215}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "guess", "question": "GUESS IT. NO GOOGLING.", "image": "assets/cutouts/gucci-gg2244o.png", "brand": "GUCCI", "name": "GG2244O", "price": "£270", "dur": 2,
+  "say": "Guess the price. No googling.", "say_at": 0.05},
+ {"type": "guess", "question": "OK... THE AVIATORS?", "image": "assets/cutouts/ray-ban-rb3025-aviator-classic.png", "brand": "RAY-BAN", "name": "RB3025 AVIATOR", "price": "£204.49", "dur": 2,
+  "say": "Okay. The aviators?"},
+ {"type": "product", "headline": "BONUS ROUND: TOM FORD", "image": "assets/cutouts/tom-ford-ft5812-b.png", "brand": "TOM FORD", "name": "FT5812-B", "price": "£349.49", "dur": 2,
+  "say": "Bonus round. Tom Ford."},
+ {"type": "feature", "icon": "tryon", "title": "STOP GUESSING", "sub": "Try frames on virtually before you order", "dur": 2.5,
+  "say": "Stop guessing. Try them on virtually."},
+ {"type": "end", "headline": "HOW CLOSE WERE YOU?", "sub": "Gucci, Ray-Ban, Tom Ford & more", "cta": "theeyecentre.com", "small": ["Pay later with Klarna or Clearpay"], "dur": 3,
+  "say": "How close were you? The eye centre dot com."}]}
