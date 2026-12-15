@@ -2275,5 +2275,73 @@
    "video_id": "1146583548207180",
    "post_id": "1330737563467275_122121987957533740"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-15-no-googling-guess.mp4",
+  "spec": "studio/specs/2026-12-15-no-googling-guess.json",
+  "style": "cream",
+  "format": "price-point",
+  "opener": "guess",
+  "scenes": [
+   "guess",
+   "guess",
+   "product",
+   "feature",
+   "end"
+  ],
+  "hook": "guess (opener): 'GUESS IT. NO GOOGLING.' on Gucci GG2244O -> £270 reveal with confetti; guess 'OK... THE AVIATORS?' Ray-Ban RB3025 -> £204.49; product headline 'BONUS ROUND: TOM FORD' (FT5812-B £349.49); feature 'STOP GUESSING' (virtual try-on); end 'HOW CLOSE WERE YOU?' (caption: 'Guess the price. No Googling.')",
+  "products": [
+   {
+    "handle": "gucci-gg2244o",
+    "price": "270.00",
+    "shown": "£270"
+   },
+   {
+    "handle": "ray-ban-rb3025-aviator-classic",
+    "price": "204.49",
+    "shown": "£204.49"
+   },
+   {
+    "handle": "tom-ford-ft5812-b",
+    "price": "349.49",
+    "shown": "£349.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "trap",
+   "seed": 1215,
+   "key": 11
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Guess the price. No googling.",
+    "Okay. The aviators?",
+    "Bonus round. Tom Ford.",
+    "Stop guessing. Try them on virtually.",
+    "How close were you? The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#guesstheprice"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18113757086219377"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1668741504792117",
+   "post_id": "1330737563467275_122122056471533740"
+  }
  }
 ]
