@@ -2395,5 +2395,81 @@
    "video_id": "1714312767156449",
    "post_id": "1330737563467275_122122257291533740"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-16-cracker-hat-pov.mp4",
+  "spec": "studio/specs/2026-12-16-cracker-hat-pov.json",
+  "style": "gold",
+  "format": "versus",
+  "opener": "pov",
+  "scenes": [
+   "pov",
+   "product",
+   "versus",
+   "shop",
+   "end"
+  ],
+  "hook": "pov (opener): 'POV: your cracker hat doesn't match your outfit but your frames do' over Gucci GG0634O on a white photo card; product headline 'BETTER THAN THE CRACKER GIFT' (Tom Ford FT5295); versus 'WHICH ONE'S YOUR CHRISTMAS PAIR?' (Saint Laurent SL 776 vs Oakley 0OX8172); storefront print 'OR POP IN AND SAY HI'; end 'HAT: PAPER. FRAMES: DESIGNER.' (caption: 'POV: your cracker hat doesn't match your outfit but your frames do')",
+  "products": [
+   {
+    "handle": "gucci-gg0634o",
+    "price": "195.00",
+    "shown": "(no price on POV card)"
+   },
+   {
+    "handle": "tom-ford-ft5295",
+    "price": "327.99",
+    "shown": "£327.99"
+   },
+   {
+    "handle": "saint-laurent-sl-776",
+    "price": "255.00",
+    "shown": "£255"
+   },
+   {
+    "handle": "oakley-0ox8172",
+    "price": "197.49",
+    "shown": "£197.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "storefront.jpg"
+  ],
+  "music": {
+   "preset": "synthwave",
+   "seed": 1216,
+   "key": 3
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Paper hat? Tragic. Frames? Gucci.",
+    "Beats the cracker gift. Tom Ford.",
+    "Saint Laurent, or Oakley?",
+    "Or pop in, on High Street.",
+    "Hat optional. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#christmaslook"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18002239998022763"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1716272270200435",
+   "post_id": "1330737563467275_122122327107533740"
+  },
+  "notes": "No public offer used: no automatic discounts live; EYE20 still shows ACTIVE in Shopify but left out as in earlier runs (status disputed); other active codes are individual/test codes. Existing cut-outs reused (none used in last 14 days); new white photo card gucci-gg0634o-card.png for the POV (tortoiseshell lenses looked murky on the dark background). Shop scene wording avoids any in-store stock claim. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
  }
 ]
