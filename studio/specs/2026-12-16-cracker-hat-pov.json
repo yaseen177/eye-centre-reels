@@ -1,0 +1,13 @@
+{"style": "gold", "music": {"preset": "synthwave", "seed": 1216}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "pov", "text": "POV: your cracker hat doesn't match your outfit but your frames do", "image": "assets/cutouts/gucci-gg0634o-card.png", "dur": 2,
+  "say": "Paper hat? Tragic. Frames? Gucci.", "say_at": 0.05},
+ {"type": "product", "headline": "BETTER THAN THE CRACKER GIFT", "image": "assets/cutouts/tom-ford-ft5295.png", "brand": "TOM FORD", "name": "FT5295", "price": "£327.99", "dur": 2,
+  "say": "Beats the cracker gift. Tom Ford."},
+ {"type": "versus", "question": "WHICH ONE'S YOUR CHRISTMAS PAIR?",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-776.png", "brand": "SAINT LAURENT", "name": "SL 776", "price": "£255"},
+  "b": {"image": "assets/cutouts/oakley-0ox8172.png", "brand": "OAKLEY", "name": "0OX8172", "price": "£197.49"}, "dur": 2.5,
+  "say": "Saint Laurent, or Oakley?"},
+ {"type": "shop", "mode": "print", "image": "assets/store/storefront.jpg", "zoom": [1.0, 1.08], "caption": "56 High Street, Leicester", "text": "OR POP IN AND SAY HI", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "Or pop in, on High Street."},
+ {"type": "end", "headline": "HAT: PAPER. FRAMES: DESIGNER.", "sub": "Gucci, Tom Ford, Saint Laurent & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 2.5,
+  "say": "Hat optional. The eye centre dot com."}]}
