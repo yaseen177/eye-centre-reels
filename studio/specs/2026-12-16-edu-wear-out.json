@@ -1,0 +1,69 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "lofi",
+  "seed": 1266
+ },
+ "voice": {
+  "name": "bm_lewis",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "chat",
+   "name": "Dad",
+   "dur": 2.8,
+   "messages": [
+    {
+     "from": "them",
+     "text": "Get off that jigsaw. You'll wear your eyes out"
+    },
+    {
+     "from": "me",
+     "text": "Dad, eyes don't run out"
+    },
+    {
+     "from": "them",
+     "text": "Source??"
+    }
+   ],
+   "say": "Can you wear your eyes out?",
+   "say_at": 0.05
+  },
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "Using your eyes a lot wears them out",
+   "verdict": "MYTH",
+   "fact": "The health of your eyes has nothing to do with how many hours you use them.",
+   "source": "College of Optometrists",
+   "dur": 5.0,
+   "say": "Myth, says the College of Optometrists. Eye health isn't about how many hours you use them."
+  },
+  {
+   "type": "quiz",
+   "question": "So when should you get your eyes tested?",
+   "options": [
+    "When they \"run out\"",
+    "Every 2 years",
+    "Only at New Year"
+   ],
+   "answer": 1,
+   "note": "Or more often if your optometrist advises it.",
+   "source": "NHS",
+   "dur": 3.8,
+   "say": "The NHS recommends an eye test every two years."
+  },
+  {
+   "type": "end",
+   "headline": "SEND THIS TO YOUR DAD",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.2,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
