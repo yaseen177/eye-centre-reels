@@ -2471,5 +2471,57 @@
    "post_id": "1330737563467275_122122327107533740"
   },
   "notes": "No public offer used: no automatic discounts live; EYE20 still shows ACTIVE in Shopify but left out as in earlier runs (status disputed); other active codes are individual/test codes. Existing cut-outs reused (none used in last 14 days); new white photo card gucci-gg0634o-card.png for the POV (tortoiseshell lenses looked murky on the dark background). Shop scene wording avoids any in-store stock claim. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "carrots",
+  "file": "videos/2026-12-17-edu-carrots.mp4",
+  "spec": "studio/specs/2026-12-17-edu-carrots.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "glitch",
+  "scenes": [
+   "glitch",
+   "mythfact",
+   "steps",
+   "end"
+  ],
+  "hook": "glitch (opener): 'WAIT.' / 'EAT YOUR CARROTS' / 'FOR YOUR EYES?'; mythfact 'Carrots are good for your eyes' -> HALF TRUE ('Carrots are a source of vitamin A, which is important for your eyes.'); steps 'PASS THE CARROTS?' (Carrots are a source of vitamin A / Vitamin A is important for your eyes / Enjoy them as part of a balanced diet); end 'SAVE THIS FOR CHRISTMAS' (caption first line: 'Wait… are carrots actually good for your eyes?')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1267,
+   "key": 10
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Are carrots good for your eyes?",
+    "Half true, says the College of Optometrists. Carrots are a source of vitamin A.",
+    "Vitamin A matters for your eyes. Enjoy them in a balanced diet.",
+    "Book an eye test at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18135653872690137"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1847097013240912",
+   "post_id": "1330737563467275_122122500309533740"
+  }
  }
 ]
