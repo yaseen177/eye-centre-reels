@@ -122,7 +122,8 @@ class EduScenes:
             d.line([(x0, yy + 30), (x1, yy - 30 * (2 * ps - 1))], fill=col + (170,), width=10)
         ps = prog(lt, t_hit, .14)
         if ps > 0:
-            place(c, self._vstamp(sc.get('verdict', 'MYTH').upper(), col), W / 2 + 220, cy + cd.height / 2 - 30, scale=lerp(2.3, 1, ease_in(ps)), rot=-9, alpha=clamp(ps * 3))
+            vs = self._vstamp(sc.get('verdict', 'MYTH').upper(), col); bw = vs.width * .988 + vs.height * .156   # rotated width
+            place(c, vs, min(W / 2 + 220, W - 50 - bw / 2), cy + cd.height / 2 - 30, scale=lerp(2.3, 1, ease_in(ps)), rot=-9, alpha=clamp(ps * 3))
         if sc.get('fact'):
             pf = self.enter(lt, t_hit + .45, .4)
             if pf > 0:
