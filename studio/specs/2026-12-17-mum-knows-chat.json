@@ -1,0 +1,14 @@
+{"style": "punch", "music": {"preset": "garage", "seed": 1217}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "chat", "name": "Mum", "dur": 2, "messages": [
+   {"from": "me", "text": "Mum help. Gucci or Tom Ford?"},
+   {"from": "them", "text": "Try both at home first, love"},
+   {"from": "me", "text": "Since when are YOU the expert??"}],
+  "say": "Gucci or Tom Ford, Mum?", "say_at": 0.05},
+ {"type": "product", "headline": "CONTENDER ONE", "image": "assets/cutouts/gucci-gg0093o.png", "brand": "GUCCI", "name": "GG0093O", "price": "£235", "dur": 2,
+  "say": "Contender one. Gucci."},
+ {"type": "product", "headline": "CONTENDER TWO", "image": "assets/cutouts/tom-ford-ft6042-b.png", "brand": "TOM FORD", "name": "FT6042-B", "price": "£334.99", "dur": 2,
+  "say": "Contender two. Tom Ford."},
+ {"type": "feature", "icon": "home", "title": "MUM'S MASTER PLAN", "sub": "Try up to 2 frames at home for 10 days", "dur": 3,
+  "say": "Try up to two frames at home, for ten days."},
+ {"type": "end", "headline": "MUM WAS RIGHT. AGAIN.", "sub": "Gucci, Tom Ford, Saint Laurent & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Mum wins. The eye centre dot com."}]}
