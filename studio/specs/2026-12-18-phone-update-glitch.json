@@ -1,0 +1,12 @@
+{"style": "cream", "music": {"preset": "funk", "seed": 1218}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "glitch", "lines": ["WAIT.", "GLASSES OLDER", "THAN YOUR PHONE?"], "dur": 1.5, "say": "Wait. Older than your phone?", "say_at": 0.05},
+ {"type": "product", "headline": "UPDATE AVAILABLE", "image": "assets/cutouts/gucci-gg2236o.png", "brand": "GUCCI", "name": "GG2236O", "price": "£195", "dur": 2,
+  "say": "Update available. Gucci."},
+ {"type": "versus", "question": "CHOOSE YOUR SETTINGS",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-166.png", "brand": "SAINT LAURENT", "name": "SL 166", "price": "£320"},
+  "b": {"image": "assets/cutouts/polo-ralph-lauren-0ph2245u.png", "brand": "POLO RALPH LAUREN", "name": "0PH2245U", "price": "£140.99"}, "dur": 2.5,
+  "say": "Saint Laurent, or Polo?"},
+ {"type": "feature", "icon": "tryon", "title": "PREVIEW BEFORE YOU INSTALL", "sub": "Try frames on virtually before you order", "dur": 2,
+  "say": "Try them on virtually first."},
+ {"type": "end", "headline": "UPDATE COMPLETE.", "sub": "Gucci, Saint Laurent, Polo Ralph Lauren & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Update complete. The eye centre dot com."}]}

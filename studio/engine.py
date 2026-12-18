@@ -251,7 +251,9 @@ class Video(ViralScenes, StoreScenes, GameScenes, EduScenes, ExplainScenes):
         cd.alpha_composite(im2, (pad + (w - im2.width) // 2, pad + int(h * .1) + int((h * .55 - im2.height) / 2)))
         y = pad + int(h * .7)
         if prod.get('brand'):
-            b = fill(text_mask(prod['brand'].upper(), font('dm', 44 if w > 600 else 34, 'Bold'), track=12), st['card_fg']); cd.alpha_composite(b, (pad + (w - b.width) // 2, y)); y += b.height + 14
+            bm = text_mask(prod['brand'].upper(), font('dm', 44 if w > 600 else 34, 'Bold'), track=12)
+            if bm.width > w - 50: bm = bm.resize((w - 50, max(1, int(bm.height * (w - 50) / bm.width))), Image.LANCZOS)
+            b = fill(bm, st['card_fg']); cd.alpha_composite(b, (pad + (w - b.width) // 2, y)); y += b.height + 14
         if prod.get('name'):
             n = fill(text_mask(prod['name'], font('dm', 34 if w > 600 else 28, 'Medium')), (110, 110, 110)); cd.alpha_composite(n, (pad + (w - n.width) // 2, y)); y += n.height + 16
         if show_price and prod.get('price'):
