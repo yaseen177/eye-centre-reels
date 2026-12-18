@@ -1,0 +1,61 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "pop",
+  "seed": 1268
+ },
+ "voice": {
+  "name": "bm_lewis",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "quiz",
+   "question": "Quick quiz: in England, you can get an NHS eye test if you're...",
+   "options": [
+    "Under 16",
+    "60 or over",
+    "Both!"
+   ],
+   "answer": 2,
+   "note": "Both - and there are more groups too.",
+   "source": "NHS",
+   "say": "Quick quiz: who gets an NHS eye test? Under sixteens, over sixties, or both?",
+   "say_at": 0.05,
+   "dur": 5.0
+  },
+  {
+   "type": "steps",
+   "title": "NHS EYE TEST IF YOU...",
+   "steps": [
+    {
+     "big": "1",
+     "text": "Are under 16, or 16 to 18 in full-time education"
+    },
+    {
+     "big": "2",
+     "text": "Are 60 or over"
+    },
+    {
+     "big": "3",
+     "text": "Have been diagnosed with diabetes or glaucoma"
+    }
+   ],
+   "source": "NHS  \u00b7  more groups at nhs.uk",
+   "say": "Both, says the NHS. Or if you've been diagnosed with diabetes or glaucoma.",
+   "dur": 4.8
+  },
+  {
+   "type": "end",
+   "headline": "SHARE WITH YOUR FAMILY",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "And more groups - check nhs.uk",
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "say": "Book yours at book dot the eye centre dot com.",
+   "dur": 3.2
+  }
+ ]
+}
