@@ -2587,5 +2587,55 @@
    "post_id": "1330737563467275_122122567779533740"
   },
   "notes": "No public offer used (no automatic discounts live; EYE20 left out as in earlier runs). Existing cut-outs reused, neither used in last 14 days. No shop photo this time (used in previous product reel). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "nhs-eligible",
+  "file": "videos/2026-12-18-edu-nhs-eligible.mp4",
+  "spec": "studio/specs/2026-12-18-edu-nhs-eligible.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "quiz",
+  "scenes": [
+   "quiz",
+   "steps",
+   "end"
+  ],
+  "hook": "quiz (opener): 'Quick quiz: in England, you can get an NHS eye test if you're...' A 'Under 16' / B '60 or over' / C 'Both!' (answer C, note 'Both - and there are more groups too.'); steps 'NHS EYE TEST IF YOU...' (under 16, or 16 to 18 in full-time education / 60 or over / diagnosed with diabetes or glaucoma; source 'NHS · more groups at nhs.uk'); end 'SHARE WITH YOUR FAMILY' (caption first line: 'Quick quiz: who can get an NHS eye test?')",
+  "source": "NHS",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "pop",
+   "seed": 1268,
+   "key": 4
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Quick quiz: who gets an NHS eye test? Under sixteens, over sixties, or both?",
+    "Both, says the NHS. Or if you've been diagnosed with diabetes or glaucoma.",
+    "Book yours at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18138543208683304"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2125757551475903",
+   "post_id": "1330737563467275_122122737927533740"
+  }
  }
 ]
