@@ -1,0 +1,15 @@
+{"style": "gold", "music": {"preset": "disco", "seed": 1219}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "rate", "title": "RATING FRAMES BY 'NEW HAIRCUT?' ENERGY", "score": "11/10",
+  "image": "assets/cutouts/gucci-gg0692o.png", "brand": "GUCCI", "name": "GG0692O", "price": "£290", "dur": 2,
+  "say": "Did you get a haircut? Nope.", "say_at": 0.05},
+ {"type": "product", "headline": "SAME HAIR. NEW TOM FORDS.", "image": "assets/cutouts/tom-ford-ft5737-b.png", "brand": "TOM FORD", "name": "FT5737-B", "price": "£340.49", "dur": 2,
+  "say": "Same hair. New Tom Fords."},
+ {"type": "shop", "image": "assets/store/rayban-wall.jpg", "mode": "pan", "from": [0.18, 0.35], "to": [0.18, 0.65], "zoom": [1.2, 1.3],
+  "tag": "56 HIGH STREET, LEICESTER", "text": "NO HAIRCUT NEEDED", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "No haircut needed."},
+ {"type": "versus", "question": "WHICH ONE CONFUSES THEM MORE?",
+  "a": {"image": "assets/cutouts/polo-ralph-lauren-0ph1222.png", "brand": "POLO RALPH LAUREN", "name": "0PH1222", "price": "£136.99"},
+  "b": {"image": "assets/cutouts/armani-exchange-0ax3048.png", "brand": "ARMANI EXCHANGE", "name": "0AX3048", "price": "£97.49"}, "dur": 2.5,
+  "say": "Which one confuses them more?"},
+ {"type": "end", "headline": "IT WAS THE FRAMES.", "sub": "Gucci, Tom Ford, Polo Ralph Lauren & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "It was the frames. The eye centre dot com."}]}
