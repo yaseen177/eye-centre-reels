@@ -2706,5 +2706,57 @@
    "post_id": "1330737563467275_122122800939533740"
   },
   "notes": "No public offer used (no automatic discounts live; EYE20 still shows ACTIVE in Shopify but left out as in earlier runs). Existing cut-outs reused, none used in last 14 days. No shop photo (used 12-16; due next product reel). engine.py: card brand names now shrink to fit (Polo Ralph Lauren overflowed the versus card). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "frame-numbers",
+  "file": "videos/2026-12-19-edu-frame-numbers.mp4",
+  "spec": "studio/specs/2026-12-19-edu-frame-numbers.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "decode",
+   "steps",
+   "end"
+  ],
+  "hook": "search (opener): 'what do the numbers on my glasses mean?' -> The Eye Centre result card ('Explained by your local opticians' / 'Independent opticians since 1974'); decode 'THE 3 NUMBERS INSIDE THE ARM' (Example: 53-18-145, LENS 53 / BRIDGE 18 / ARM 145); steps 'WILL IT FIT YOU?' (find the 3 numbers / enter them under 'Will it fit you?' on a frame's page / compare before you order); end 'GO ON, CHECK YOURS' (caption first line: 'What do the numbers on your glasses mean?')",
+  "source": "theeyecentre.com product pages (Gucci GG2236O page checked 2026-12-19: 53-18-145 and 'Will it fit you? Compare with your current glasses')",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 1269,
+   "key": 10
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Those tiny numbers on your glasses?",
+    "They're sizes. Lens width, the bridge over your nose, and the arm length.",
+    "Then pop them into Will it fit you, on our website, to compare.",
+    "Book an eye test at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#glasses",
+   "#eyewear",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18143706682646573"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1132950653113914",
+   "post_id": "1330737563467275_122122965003533740"
+  }
  }
 ]
