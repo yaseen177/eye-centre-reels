@@ -1,0 +1,14 @@
+{"style": "punch", "music": {"preset": "jingle", "seed": 1220}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "chat", "name": "My Wallet", "dur": 2, "messages": [
+   {"from": "me", "text": "Presents: sorted."},
+   {"from": "me", "text": "Now one for me. Tom Ford."},
+   {"from": "them", "text": "...I need to sit down"}],
+  "say": "Now one for me. Tom Ford.", "say_at": 0.05},
+ {"type": "product", "headline": "YOU'VE EARNED IT.", "image": "assets/cutouts/tom-ford-ft6133-b.png", "brand": "TOM FORD", "name": "FT6133-B", "price": "£397.49", "dur": 2,
+  "say": "You've earned it."},
+ {"type": "product", "headline": "OK, MAYBE THIS ONE TOO.", "image": "assets/cutouts/tom-ford-ft5947-b.png", "brand": "TOM FORD", "name": "FT5947-B", "price": "£360", "dur": 2,
+  "say": "Okay. Maybe this one too."},
+ {"type": "feature", "icon": "pay", "title": "DEAR WALLET, RELAX.", "sub": "Pay later with Klarna or Clearpay", "dur": 3,
+  "say": "Dear wallet, relax. Pay later with Klarna or Clearpay."},
+ {"type": "end", "headline": "TREAT. YOURSELF.", "sub": "Tom Ford, Gucci, Saint Laurent & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Treat yourself. The eye centre dot com."}]}
