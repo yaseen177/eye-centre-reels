@@ -2886,5 +2886,69 @@
    "video_id": "1647866796553125",
    "post_id": "1330737563467275_122123202009533740"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-20-wallet-tom-ford.mp4",
+  "spec": "studio/specs/2026-12-20-wallet-tom-ford.json",
+  "style": "punch",
+  "format": "brand spotlight",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "product",
+   "product",
+   "feature",
+   "end"
+  ],
+  "hook": "chat with My Wallet (opener): Me 'Presents: sorted.' / Me 'Now one for me. Tom Ford.' / My Wallet '...I need to sit down'; product headlines 'YOU'VE EARNED IT.' (Tom Ford FT6133-B), 'OK, MAYBE THIS ONE TOO.' (Tom Ford FT5947-B); feature 'DEAR WALLET, RELAX.' (pay later with Klarna or Clearpay); end 'TREAT. YOURSELF.' (caption: 'Presents: sorted. Now one for me… Tom Ford.')",
+  "products": [
+   {
+    "handle": "tom-ford-ft6133-b",
+    "price": "397.49",
+    "shown": "£397.49"
+   },
+   {
+    "handle": "tom-ford-ft5947-b",
+    "price": "360.00",
+    "shown": "£360"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "jingle",
+   "seed": 1220,
+   "key": 8
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Now one for me. Tom Ford.",
+    "You've earned it.",
+    "Okay. Maybe this one too.",
+    "Dear wallet, relax. Pay later with Klarna or Clearpay.",
+    "Treat yourself. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#tomford",
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18121601726032172"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2445896079276688",
+   "post_id": "1330737563467275_122123271345533740"
+  },
+  "notes": "No public offer used (no automatic discounts live; EYE20 still shows ACTIVE and on the site banner but left out as in earlier runs). New cut-outs tom-ford-ft6133-b and tom-ford-ft5947-b (site's 'Ask an Expert' pill is now gold, not teal, so cut.py no longer removes it; masked it before cutting). No Christmas-delivery wording: frames are made to order (2-3 weeks). No shop photo (used in previous product reel). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
  }
 ]
