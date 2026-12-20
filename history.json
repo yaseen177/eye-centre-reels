@@ -2834,5 +2834,57 @@
    "post_id": "1330737563467275_122123038809533740"
   },
   "notes": "No public offer used (no automatic discounts live). Existing cut-outs reused, none used in last 14 days. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "sunglasses",
+  "file": "videos/2026-12-20-edu-sunglasses.mp4",
+  "spec": "studio/specs/2026-12-20-edu-sunglasses.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "mythfact",
+  "scenes": [
+   "mythfact",
+   "steps",
+   "quiz",
+   "end"
+  ],
+  "hook": "mythfact (opener): 'MYTH OR FACT?' claim 'The darker the sunglasses, the more UV they block' -> MYTH stamp -> 'Dark lenses without a proper UV filter can let more UV in, because your pupils open wider behind them.'; steps 'LOOK FOR THESE MARKS' (UV400 / CE or UKCA / British Standard ISO 12312-1:2022); quiz 'Fake sunglasses often give...' Full UV protection / Little or no protection (answer B, note 'Skip the fakes.'); end 'SAVE THIS FOR YOUR NEXT PAIR' (caption first line: 'Myth or fact: the darker the sunglasses, the more UV they block?')",
+  "source": "Moorfields Eye Hospital (UV 400, dark lenses, fakes); College of Optometrists (CE/UKCA, ISO 12312-1:2022) - per studio/edu_topics.md",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1270,
+   "key": 0
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Darker sunglasses block more UV? Myth, says Moorfields.",
+    "Look for the UV four hundred mark, and C E or U K C A.",
+    "And fakes often give little or no protection.",
+    "Book an eye test at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#sunglasses",
+   "#eyehealth",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18025549211956590"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1647866796553125",
+   "post_id": "1330737563467275_122123202009533740"
+  }
  }
 ]
