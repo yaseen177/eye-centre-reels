@@ -1,0 +1,69 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "piano",
+  "seed": 1270
+ },
+ "voice": {
+  "name": "bm_lewis",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "The darker the sunglasses, the more UV they block",
+   "verdict": "MYTH",
+   "fact": "Dark lenses without a proper UV filter can let more UV in, because your pupils open wider behind them.",
+   "source": "Moorfields Eye Hospital",
+   "say": "Darker sunglasses block more UV? Myth, says Moorfields.",
+   "say_at": 0.05,
+   "dur": 4.0
+  },
+  {
+   "type": "steps",
+   "title": "LOOK FOR THESE MARKS",
+   "steps": [
+    {
+     "big": "UV400",
+     "text": "The UV 400 mark"
+    },
+    {
+     "big": "CE",
+     "text": "The CE or UKCA mark"
+    },
+    {
+     "big": "ISO",
+     "text": "British Standard ISO 12312-1:2022"
+    }
+   ],
+   "source": "Moorfields Eye Hospital, College of Optometrists",
+   "say": "Look for the UV four hundred mark, and C E or U K C A.",
+   "dur": 4.2
+  },
+  {
+   "type": "quiz",
+   "question": "Fake sunglasses often give...",
+   "options": [
+    "Full UV protection",
+    "Little or no protection"
+   ],
+   "answer": 1,
+   "note": "Skip the fakes.",
+   "source": "Moorfields Eye Hospital",
+   "say": "And fakes often give little or no protection.",
+   "dur": 3.3
+  },
+  {
+   "type": "end",
+   "headline": "SAVE THIS FOR YOUR NEXT PAIR",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "say": "Book an eye test at book dot the eye centre dot com.",
+   "dur": 3.2
+  }
+ ]
+}
