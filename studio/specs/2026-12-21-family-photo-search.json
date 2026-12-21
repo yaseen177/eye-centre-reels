@@ -1,0 +1,14 @@
+{"style": "cream", "music": {"preset": "house", "seed": 1221}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "search", "query": "how to win the family christmas photo", "result": "The Eye Centre", "url": "theeyecentre.com", "dur": 2,
+  "lines": ["Ray-Ban frames from £183.49", "Burberry frames from £304.99", "56 High Street, Leicester"],
+  "say": "How to win the family photo?", "say_at": 0.05},
+ {"type": "product", "headline": "FRONT ROW. OBVIOUSLY.", "image": "assets/cutouts/ray-ban-0rx7140.png", "brand": "RAY-BAN", "name": "0RX7140", "price": "From £183.49", "dur": 2,
+  "say": "Front row. Ray-Ban."},
+ {"type": "versus", "question": "WHO GETS THE MIDDLE SPOT?",
+  "a": {"image": "assets/cutouts/burberry-0be2420.png", "brand": "BURBERRY", "name": "0BE2420", "price": "From £304.99"},
+  "b": {"image": "assets/cutouts/tom-ford-ft0904-aurele.png", "brand": "TOM FORD", "name": "FT0904 AURELE", "price": "£350.49"}, "dur": 2.5,
+  "say": "Burberry, or Tom Ford?"},
+ {"type": "shop", "mode": "print", "image": "assets/store/storefront.jpg", "zoom": [1.0, 1.08], "caption": "56 High Street, Leicester", "text": "TRY THEM ON BEFORE THE FLASH", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "Try them on, on High Street."},
+ {"type": "end", "headline": "PHOTO: WON.", "sub": "Ray-Ban, Burberry, Tom Ford & more", "cta": "theeyecentre.com", "small": ["Try up to 2 frames at home for 10 days"], "dur": 3,
+  "say": "Photo won. The eye centre dot com."}]}
