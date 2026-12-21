@@ -1,0 +1,76 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "garage",
+  "seed": 1271
+ },
+ "voice": {
+  "name": "bf_isabella",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "chat",
+   "name": "The Group Chat",
+   "dur": 2.8,
+   "messages": [
+    {
+     "from": "them",
+     "text": "Pool after work?"
+    },
+    {
+     "from": "me",
+     "text": "I'm in! Keeping my contacts in, obviously"
+    },
+    {
+     "from": "them",
+     "text": "Obviously... not"
+    }
+   ],
+   "say": "Swimming in your contact lenses?",
+   "say_at": 0.05
+  },
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "It's fine to go swimming with my contact lenses in",
+   "verdict": "MYTH",
+   "fact": "Avoid swimming in your lenses, and never shower or bath with them in.",
+   "source": "Moorfields Eye Hospital",
+   "dur": 4.6,
+   "say": "Myth, says Moorfields Eye Hospital. Avoid swimming in them, and never shower in them."
+  },
+  {
+   "type": "steps",
+   "title": "LENS HABITS TO KEEP",
+   "steps": [
+    {
+     "big": "1",
+     "text": "Wash and dry your hands before lenses go in or out"
+    },
+    {
+     "big": "2",
+     "text": "Fresh solution in your lens case every day"
+    },
+    {
+     "big": "3",
+     "text": "Daily lenses: throw away after one use"
+    }
+   ],
+   "source": "Moorfields Eye Hospital",
+   "dur": 4.0,
+   "say": "Clean, dry hands. Fresh solution daily. Dailies, one use only."
+  },
+  {
+   "type": "end",
+   "headline": "SEND THIS TO YOUR SWIM BUDDY",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.2,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
