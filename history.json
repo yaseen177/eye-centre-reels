@@ -2950,5 +2950,58 @@
    "post_id": "1330737563467275_122123271345533740"
   },
   "notes": "No public offer used (no automatic discounts live; EYE20 still shows ACTIVE and on the site banner but left out as in earlier runs). New cut-outs tom-ford-ft6133-b and tom-ford-ft5947-b (site's 'Ask an Expert' pill is now gold, not teal, so cut.py no longer removes it; masked it before cutting). No Christmas-delivery wording: frames are made to order (2-3 weeks). No shop photo (used in previous product reel). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "contact-care",
+  "file": "videos/2026-12-21-edu-contact-care.mp4",
+  "spec": "studio/specs/2026-12-21-edu-contact-care.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "mythfact",
+   "steps",
+   "end"
+  ],
+  "hook": "chat (opener) 'The Group Chat': 'Pool after work?' / Me 'I'm in! Keeping my contacts in, obviously' / 'Obviously... not'; mythfact 'It's fine to go swimming with my contact lenses in' -> MYTH, 'Avoid swimming in your lenses, and never shower or bath with them in.'; steps 'LENS HABITS TO KEEP' (wash & dry hands / fresh solution daily / dailies one use); end 'SEND THIS TO YOUR SWIM BUDDY' (caption first line: 'Swimming in your contact lenses? Myth or fact...')",
+  "source": "Moorfields Eye Hospital - per studio/edu_topics.md",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "garage",
+   "seed": 1271,
+   "key": 10
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Swimming in your contact lenses?",
+    "Myth, says Moorfields Eye Hospital. Avoid swimming in them, and never shower in them.",
+    "Clean, dry hands. Fresh solution daily. Dailies, one use only.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#contactlenses",
+   "#eyehealth",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18032476277875659"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1697940088503518",
+   "post_id": "1330737563467275_122123436615533740"
+  },
+  "notes": "All ready topics used within 21 days; reused the oldest (contact-care, 2026-12-04) with a new format (chat opener, swimming myth, steps) and new wording."
  }
 ]
