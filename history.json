@@ -3003,5 +3003,76 @@
    "post_id": "1330737563467275_122123436615533740"
   },
   "notes": "All ready topics used within 21 days; reused the oldest (contact-care, 2026-12-04) with a new format (chat opener, swimming myth, steps) and new wording."
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-21-family-photo-search.mp4",
+  "spec": "studio/specs/2026-12-21-family-photo-search.json",
+  "style": "cream",
+  "format": "versus",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "product",
+   "versus",
+   "shop",
+   "end"
+  ],
+  "hook": "search (opener): 'how to win the family christmas photo' -> The Eye Centre result card (Ray-Ban frames from £183.49 / Burberry frames from £304.99 / 56 High Street, Leicester); product headline 'FRONT ROW. OBVIOUSLY.' (Ray-Ban 0RX7140); versus 'WHO GETS THE MIDDLE SPOT?' (Burberry 0BE2420 vs Tom Ford FT0904 Aurele); shop print storefront 'TRY THEM ON BEFORE THE FLASH'; end 'PHOTO: WON.' (caption: 'How to win the family Christmas photo')",
+  "products": [
+   {
+    "handle": "ray-ban-0rx7140",
+    "price": "183.49",
+    "shown": "From £183.49"
+   },
+   {
+    "handle": "burberry-0be2420",
+    "price": "304.99",
+    "shown": "From £304.99"
+   },
+   {
+    "handle": "tom-ford-ft0904-aurele",
+    "price": "350.49",
+    "shown": "£350.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "storefront.jpg"
+  ],
+  "music": {
+   "preset": "house",
+   "seed": 1221,
+   "key": 5
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "How to win the family photo?",
+    "Front row. Ray-Ban.",
+    "Burberry, or Tom Ford?",
+    "Try them on, on High Street.",
+    "Photo won. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#christmas"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17887516944534338"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "974890158891546",
+   "post_id": "1330737563467275_122123501517533740"
+  },
+  "notes": "No public offer used (EYE20 still ACTIVE and on the site banner, left out as in earlier runs). Reused existing cut-outs (0RX7140 checked against the live product page). Prices with variant ranges shown as 'From' lowest. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
  }
 ]
