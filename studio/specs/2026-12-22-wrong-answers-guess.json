@@ -1,0 +1,13 @@
+{"style": "gold", "music": {"preset": "trap", "seed": 1222}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "guess", "question": "GUESS THE PRICE: WRONG ANSWERS ONLY", "image": "assets/cutouts/tom-ford-ft1176-vincent.png", "brand": "TOM FORD", "name": "FT1176 VINCENT", "price": "£348.49", "dur": 2,
+  "say": "Guess the price. Wrong answers only.", "say_at": 0.05},
+ {"type": "list", "title": "OUR WRONG ANSWERS:", "items": ["3 mince pies", "1 sprout (used)", "Gran's gravy recipe", "A firm handshake"], "dur": 2.5,
+  "say": "Three mince pies? A firm handshake?"},
+ {"type": "versus", "question": "ROUND TWO: PICK ONE",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-m919.png", "brand": "SAINT LAURENT", "name": "SL M919", "price": "£385"},
+  "b": {"image": "assets/cutouts/ray-ban-0rx8908.png", "brand": "RAY-BAN", "name": "0RX8908", "price": "From £237.49"}, "dur": 2.5,
+  "say": "Round two. Saint Laurent, or Ray-Ban?"},
+ {"type": "feature", "icon": "home", "title": "STILL GUESSING?", "sub": "Try up to 2 frames at home for 10 days", "dur": 2,
+  "say": "Try up to two frames at home."},
+ {"type": "end", "headline": "DROP YOUR WRONG ANSWER", "sub": "Tom Ford, Saint Laurent, Ray-Ban & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Drop your wrong answer. The eye centre dot com."}]}
