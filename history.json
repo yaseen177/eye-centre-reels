@@ -3127,5 +3127,74 @@
    "post_id": "1330737563467275_122123750223533740"
   },
   "notes": "All ready topics used within 21 days; oldest are photochromic and contact-care (2026-12-04). Contact-care ran yesterday and photochromic's source (ABDO) is outside the NHS/College/GOV.UK/Moorfields list in the run prompt, so reused the next oldest, screens (2026-12-05), with a new format (pov opener + quiz instead of search + steps) and new wording. New drawn asset studio/assets/edu/screen-time-pov.png (generic phone, no real app UI). Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-22-wrong-answers-guess.mp4",
+  "spec": "studio/specs/2026-12-22-wrong-answers-guess.json",
+  "style": "gold",
+  "format": "versus",
+  "opener": "guess",
+  "scenes": [
+   "guess",
+   "list",
+   "versus",
+   "feature",
+   "end"
+  ],
+  "hook": "guess (opener): 'GUESS THE PRICE: WRONG ANSWERS ONLY' on Tom Ford FT1176 Vincent -> £348.49 reveal with confetti; list 'OUR WRONG ANSWERS:' (3 mince pies / 1 sprout (used) / Gran's gravy recipe / A firm handshake); versus 'ROUND TWO: PICK ONE' (Saint Laurent SL M919 vs Ray-Ban 0RX8908); feature 'STILL GUESSING?' (try up to 2 frames at home for 10 days); end 'DROP YOUR WRONG ANSWER' (caption: 'Guess the price: wrong answers only')",
+  "products": [
+   {
+    "handle": "tom-ford-ft1176-vincent",
+    "price": "348.49",
+    "shown": "£348.49"
+   },
+   {
+    "handle": "saint-laurent-sl-m919",
+    "price": "385.00",
+    "shown": "£385"
+   },
+   {
+    "handle": "ray-ban-0rx8908",
+    "price": "237.49",
+    "shown": "From £237.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "trap",
+   "seed": 1222,
+   "key": 11
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Guess the price. Wrong answers only.",
+    "Three mince pies? A firm handshake?",
+    "Round two. Saint Laurent, or Ray-Ban?",
+    "Try up to two frames at home.",
+    "Drop your wrong answer. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#tomford"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18131897443911991"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1967784494631677",
+   "post_id": "1330737563467275_122123858229533740"
+  },
+  "notes": "No public offer used (EYE20 still ACTIVE, left out as in earlier runs; no automatic discount live). Reused existing cut-outs. Prices read from Shopify today; Ray-Ban variants differ so 'From' lowest. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
  }
 ]
