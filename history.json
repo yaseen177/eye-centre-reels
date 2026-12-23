@@ -3247,5 +3247,74 @@
    "post_id": "1330737563467275_122124034713533740"
   },
   "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped, screens ran yesterday, so reused the next oldest, driving (2026-12-06), with a new format (chat opener + steps instead of quiz + mythfact) and new wording. Pages URL not reachable from the session network (proxy); confirmed the Pages deploy for a067d90 succeeded via the Actions API before posting. Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-23-festive-forecast-glitch.mp4",
+  "spec": "studio/specs/2026-12-23-festive-forecast-glitch.json",
+  "style": "punch",
+  "format": "list",
+  "opener": "glitch",
+  "scenes": [
+   "glitch",
+   "product",
+   "list",
+   "versus",
+   "end"
+  ],
+  "hook": "glitch (opener): 'WARNING:' / 'FESTIVE' / 'FORECAST'; product headline 'HEAVY COMPLIMENTS EXPECTED' (Ray-Ban 0RX0840V Mega Wayfarer); list 'THIS WEEK'S FORECAST:' (Scattered wrapping paper / Board game storms by 4pm / Heavy sofa naps / Outlook: new frames); versus 'SUNNY SPELLS: PICK ONE' (Gucci GG2224O vs Tom Ford FT5752-B); end 'OUTLOOK: SHARP.' (caption: 'Festive weather warning: heavy compliments expected')",
+  "products": [
+   {
+    "handle": "ray-ban-0rx0840v",
+    "price": "195.49",
+    "shown": "From £195.49"
+   },
+   {
+    "handle": "gucci-gg2224o",
+    "price": "290.00",
+    "shown": "£290"
+   },
+   {
+    "handle": "tom-ford-ft5752-b",
+    "price": "339.49",
+    "shown": "£339.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "synthwave",
+   "seed": 1223,
+   "key": 6
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Festive weather warning.",
+    "Heavy compliments expected.",
+    "Board game storms. Outlook: new frames.",
+    "Sunny spells. Gucci, or Tom Ford?",
+    "Outlook: sharp. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#rayban"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17934290733179945"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1877922613528815",
+   "post_id": "1330737563467275_122124096951533740"
+  },
+  "notes": "No public offer used (only customer-specific codes and EYE20 active; no automatic discount live). Reused existing cut-outs. Prices read from Shopify today; Ray-Ban variants differ so 'From' lowest. No delivery-before-Christmas claim. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
  }
 ]
