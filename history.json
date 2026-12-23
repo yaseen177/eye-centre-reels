@@ -3196,5 +3196,56 @@
    "post_id": "1330737563467275_122123858229533740"
   },
   "notes": "No public offer used (EYE20 still ACTIVE, left out as in earlier runs; no automatic discount live). Reused existing cut-outs. Prices read from Shopify today; Ray-Ban variants differ so 'From' lowest. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "driving",
+  "file": "videos/2026-12-23-edu-driving.mp4",
+  "spec": "studio/specs/2026-12-23-edu-driving.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "steps",
+   "end"
+  ],
+  "hook": "chat with Mum (opener): Mum 'Can you drive us to Gran's on Christmas Day?' / Me 'Course! Just need to find my glasses' / Mum 'It's 10 minutes. Go without' / Me 'Mum, that's not the rule'; steps 'BEFORE YOU DRIVE': '20' metres: you must read a number plate from this far away / '0' drives without them, if you need glasses or contacts to meet the standard; end 'SEND THIS TO THE FAMILY DRIVER' (caption first line: 'Skip your glasses for a short drive?')",
+  "source": "GOV.UK",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 1273,
+   "key": 8
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Skip your glasses for a short drive?",
+    "GOV.UK says: read a number plate from twenty metres. Need glasses for that? Wear them every drive.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyetest",
+   "#driving",
+   "#roadsafety",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18062615267573902"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1849108896132133",
+   "post_id": "1330737563467275_122124034713533740"
+  },
+  "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped, screens ran yesterday, so reused the next oldest, driving (2026-12-06), with a new format (chat opener + steps instead of quiz + mythfact) and new wording. Pages URL not reachable from the session network (proxy); confirmed the Pages deploy for a067d90 succeeded via the Actions API before posting. Meta fetched the video first time."
  }
 ]
