@@ -1,0 +1,6 @@
+{"style": "punch", "music": {"preset": "synthwave", "seed": 1223}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "glitch", "lines": ["WARNING:", "FESTIVE", "FORECAST"], "dur": 1.5, "say": "Festive weather warning.", "say_at": 0.05},
+ {"type": "product", "headline": "HEAVY COMPLIMENTS EXPECTED", "image": "assets/cutouts/ray-ban-0rx0840v.png", "brand": "RAY-BAN", "name": "0RX0840V MEGA WAYFARER", "price": "From £195.49", "dur": 2, "say": "Heavy compliments expected."},
+ {"type": "list", "title": "THIS WEEK'S FORECAST:", "items": ["Scattered wrapping paper", "Board game storms by 4pm", "Heavy sofa naps", "Outlook: new frames"], "dur": 3, "say": "Board game storms. Outlook: new frames."},
+ {"type": "versus", "question": "SUNNY SPELLS: PICK ONE", "a": {"image": "assets/cutouts/gucci-gg2224o.png", "brand": "GUCCI", "name": "GG2224O", "price": "£290"}, "b": {"image": "assets/cutouts/tom-ford-ft5752-b.png", "brand": "TOM FORD", "name": "FT5752-B", "price": "£339.49"}, "dur": 2.5, "say": "Sunny spells. Gucci, or Tom Ford?"},
+ {"type": "end", "headline": "OUTLOOK: SHARP.", "sub": "Ray-Ban, Gucci, Tom Ford & more", "cta": "theeyecentre.com", "small": ["Try up to 2 frames at home for 10 days"], "dur": 3, "say": "Outlook: sharp. The eye centre dot com."}]}
