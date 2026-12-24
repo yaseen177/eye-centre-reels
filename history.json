@@ -3316,5 +3316,56 @@
    "post_id": "1330737563467275_122124096951533740"
   },
   "notes": "No public offer used (only customer-specific codes and EYE20 active; no automatic discount live). Reused existing cut-outs. Prices read from Shopify today; Ray-Ban variants differ so 'From' lowest. No delivery-before-Christmas claim. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "dim-light",
+  "file": "videos/2026-12-24-edu-dim-light.mp4",
+  "spec": "studio/specs/2026-12-24-edu-dim-light.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "mythfact",
+  "scenes": [
+   "mythfact",
+   "quiz",
+   "end"
+  ],
+  "hook": "mythfact (opener): 'MYTH OR FACT?' claim 'Reading by the Christmas tree lights ruins your eyes' -> MYTH, 'Dim light makes it harder to see and may give you a headache, but it does no lasting harm.'; quiz 'So what can reading in dim light actually do?' (Do lasting damage / Make it harder to see / Wear your eyes out -> Make it harder to see, note 'It may give you a headache, but no lasting harm'); end 'SEND THIS TO THE BOOKWORM' (caption first line: 'Reading by the Christmas tree lights ruins your eyes? Myth or fact...')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1274,
+   "key": 10
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Dim light ruins your eyes? Myth, says the College of Optometrists.",
+    "It just makes it harder to see, maybe a headache. No lasting harm.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18124089689075130"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1733877278401054",
+   "post_id": "1330737563467275_122124238449533740"
+  },
+  "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped as in earlier runs, so reused the next oldest, dim-light (2026-12-07, chat opener), with a new format (mythfact opener + quiz) and new Christmas Eve wording. Pages URL not reachable from the session network (proxy); confirmed the Pages deploy for b304b50 succeeded via the Actions API before posting. Meta fetched the video first time."
  }
 ]
