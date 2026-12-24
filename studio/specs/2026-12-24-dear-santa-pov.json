@@ -1,0 +1,13 @@
+{"style": "cream", "music": {"preset": "jingle", "seed": 1224}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "pov", "text": "POV: your note for Santa just says 'these, thanks'", "image": "assets/cutouts/tom-ford-ft0711-fausto.png", "dur": 2,
+  "say": "Dear Santa. These, thanks.", "say_at": 0.05},
+ {"type": "product", "headline": "PLAN B, IN CASE HE MISSES IT", "image": "assets/cutouts/burberry-0be2390.png", "brand": "BURBERRY", "name": "0BE2390", "price": "From £203.49", "dur": 2,
+  "say": "Backup plan. Burberry."},
+ {"type": "versus", "question": "SANTA, PICK ONE",
+  "a": {"image": "assets/cutouts/ray-ban-0rx3681v.png", "brand": "RAY-BAN", "name": "0RX3681V", "price": "From £141.49"},
+  "b": {"image": "assets/cutouts/armani-exchange-0ax1034.png", "brand": "ARMANI EXCHANGE", "name": "0AX1034", "price": "From £112.99"}, "dur": 2.5,
+  "say": "Ray-Ban, or Armani Exchange?"},
+ {"type": "shop", "mode": "pan", "image": "assets/store/brand-wall.jpg", "from": [0.46, 0.45], "to": [0.52, 0.55], "zoom": [1.18, 1.25], "tag": "56 High Street, Leicester", "text": "NO CHIMNEY NEEDED", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "No chimney needed. Just High Street."},
+ {"type": "end", "headline": "NOTE: DELIVERED.", "sub": "Tom Ford, Burberry, Ray-Ban & more", "cta": "theeyecentre.com", "small": ["Pay later with Klarna or Clearpay"], "dur": 2.5,
+  "say": "Note delivered. The eye centre dot com."}]}
