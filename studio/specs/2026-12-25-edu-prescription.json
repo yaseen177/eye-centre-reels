@@ -1,0 +1,81 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "garage",
+  "seed": 1275
+ },
+ "voice": {
+  "name": "bf_isabella",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "glitch",
+   "lines": [
+    "ERROR:",
+    "SPH? CYL? AXIS?",
+    "DECODING..."
+   ],
+   "dur": 1.9,
+   "say": "What does your prescription actually mean?",
+   "say_at": 0.05
+  },
+  {
+   "type": "decode",
+   "title": "YOUR PRESCRIPTION, DECODED",
+   "label": "Example",
+   "boxes": [
+    {
+     "code": "SPH",
+     "value": "-2.00",
+     "meaning": "How short- or long-sighted you are"
+    },
+    {
+     "code": "CYL",
+     "value": "-0.75",
+     "meaning": "The amount of astigmatism"
+    },
+    {
+     "code": "AXIS",
+     "value": "180",
+     "meaning": "The direction of the part of the lens that corrects astigmatism"
+    },
+    {
+     "code": "ADD",
+     "value": "+2.00",
+     "meaning": "Extra power for reading and close work, usually only after about 45"
+    }
+   ],
+   "source": "College of Optometrists",
+   "dur": 5.2,
+   "say": "Sphere: short or long sight. Cylinder: astigmatism. Axis: direction. Add: reading power."
+  },
+  {
+   "type": "quiz",
+   "question": "The higher the SPH number, the...",
+   "options": [
+    "Weaker the lens",
+    "Stronger the lens",
+    "Merrier your Christmas"
+   ],
+   "answer": 1,
+   "note": "Minus (-) means short-sighted, plus (+) means long-sighted",
+   "source": "College of Optometrists",
+   "dur": 4.6,
+   "say": "Stronger lens, says the College of Optometrists.",
+   "say_at": 2.4
+  },
+  {
+   "type": "end",
+   "headline": "MERRY CHRISTMAS! SAVE THIS",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.3,
+   "say": "Book at book dot the eye centre dot com.",
+   "say_at": 0.55
+  }
+ ]
+}
