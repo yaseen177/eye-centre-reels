@@ -1,0 +1,14 @@
+{"style": "gold", "music": {"preset": "funk", "seed": 1225}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "chat", "name": "Gran", "dur": 2, "messages": [
+   {"from": "them", "text": "Spend your Christmas money on something sensible x"},
+   {"from": "me", "text": "New glasses. Very sensible."},
+   {"from": "them", "text": "...are they Gucci?"}],
+  "say": "Something sensible? New glasses.", "say_at": 0.05},
+ {"type": "product", "headline": "SENSIBLE GUCCI.", "image": "assets/cutouts/gucci-gg0011o.png", "brand": "GUCCI", "name": "GG0011O", "price": "£290", "dur": 2,
+  "say": "Sensible... Gucci."},
+ {"type": "versus", "question": "STILL SENSIBLE: UNDER £150", "a": {"image": "assets/cutouts/armani-exchange-0ax3109.png", "brand": "ARMANI EXCHANGE", "name": "0AX3109", "price": "£100.99"}, "b": {"image": "assets/cutouts/oakley-0ox8177.png", "brand": "OAKLEY", "name": "0OX8177 Ojector Rx", "price": "£143"}, "dur": 2.5,
+  "say": "Still sensible. Under one fifty."},
+ {"type": "feature", "icon": "check", "title": "GRAN-APPROVED BIT", "sub": "Every prescription checked by our optometrist", "dur": 2.5,
+  "say": "Prescriptions checked by our optometrist."},
+ {"type": "end", "headline": "GRAN WAS RIGHT.", "sub": "Gucci, Oakley, Armani Exchange & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Gran was right. The eye centre dot com."}]}
