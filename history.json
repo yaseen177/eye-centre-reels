@@ -3496,5 +3496,74 @@
    "post_id": "1330737563467275_122124470361533740"
   },
   "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped as in earlier runs, so reused the next oldest, prescription (2026-12-08, pov opener + decode + quiz on the minus sign), with a new format (glitch opener + decode + quiz on 'higher number = stronger lens') and new Christmas Day wording. Pages URL not reachable from the session network (proxy); confirmed the Pages deploy for d85537c succeeded via the Actions API before posting. Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "evening (~18:47 UK)",
+  "kind": "product",
+  "file": "videos/2026-12-25-sensible-gran-chat.mp4",
+  "spec": "studio/specs/2026-12-25-sensible-gran-chat.json",
+  "style": "gold",
+  "format": "price-point",
+  "opener": "chat",
+  "hook": "chat with Gran (opener): Gran 'Spend your Christmas money on something sensible x' / Me 'New glasses. Very sensible.' / Gran '...are they Gucci?'; product headline 'SENSIBLE GUCCI.' (Gucci GG0011O); versus 'STILL SENSIBLE: UNDER £150' (Armani Exchange 0AX3109 vs Oakley 0OX8177 Ojector Rx); feature 'GRAN-APPROVED BIT' (every prescription checked by our optometrist); end 'GRAN WAS RIGHT.' (caption: 'Gran: \"Spend your Christmas money on something sensible x\"')",
+  "scenes": [
+   "chat",
+   "product",
+   "versus",
+   "feature",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "gucci-gg0011o",
+    "price": "290.00",
+    "shown": "£290"
+   },
+   {
+    "handle": "armani-exchange-0ax3109",
+    "price": "100.99",
+    "shown": "£100.99"
+   },
+   {
+    "handle": "oakley-0ox8177",
+    "price": "143.00",
+    "shown": "£143"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "funk",
+   "seed": 1225,
+   "key": 8
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Something sensible? New glasses.",
+    "Sensible... Gucci.",
+    "Still sensible. Under one fifty.",
+    "Prescriptions checked by our optometrist.",
+    "Gran was right. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#christmasmoney"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17922048864502076"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1942764690434552",
+   "post_id": "1330737563467275_122124528039533740"
+  },
+  "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel. Pages URL not reachable from the session network (proxy) and Pages API blocked; Meta fetched the video first time on both platforms."
  }
 ]
