@@ -3443,5 +3443,58 @@
    "post_id": "1330737563467275_122124300477533740"
   },
   "notes": "No public offer used (only customer-specific codes and EYE20 active; no automatic discount live). Reused existing cut-outs. Prices read from Shopify today; variant prices differ so 'From' lowest. Pages URL could not be checked from the session network (proxy); Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "prescription",
+  "file": "videos/2026-12-25-edu-prescription.mp4",
+  "spec": "studio/specs/2026-12-25-edu-prescription.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "glitch",
+  "scenes": [
+   "glitch",
+   "decode",
+   "quiz",
+   "end"
+  ],
+  "hook": "glitch (opener): 'ERROR:' / 'SPH? CYL? AXIS?' / 'DECODING...'; decode 'YOUR PRESCRIPTION, DECODED' (Example SPH -2.00 / CYL -0.75 / AXIS 180 / ADD +2.00); quiz 'The higher the SPH number, the...' (Weaker the lens / Stronger the lens / Merrier your Christmas -> Stronger the lens, note 'Minus (-) means short-sighted, plus (+) means long-sighted'); end 'MERRY CHRISTMAS! SAVE THIS' (caption first line: 'ERROR: SPH? CYL? AXIS? Your prescription, decoded')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "garage",
+   "seed": 1275,
+   "key": 8
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "What does your prescription actually mean?",
+    "Sphere: short or long sight. Cylinder: astigmatism. Axis: direction. Add: reading power.",
+    "Stronger lens, says the College of Optometrists.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18135999148700262"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1855124265815010",
+   "post_id": "1330737563467275_122124470361533740"
+  },
+  "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped as in earlier runs, so reused the next oldest, prescription (2026-12-08, pov opener + decode + quiz on the minus sign), with a new format (glitch opener + decode + quiz on 'higher number = stronger lens') and new Christmas Day wording. Pages URL not reachable from the session network (proxy); confirmed the Pages deploy for d85537c succeeded via the Actions API before posting. Meta fetched the video first time."
  }
 ]
