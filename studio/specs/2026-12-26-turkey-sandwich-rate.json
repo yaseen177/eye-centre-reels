@@ -1,0 +1,15 @@
+{"style": "punch", "music": {"preset": "disco", "seed": 1226}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "rate", "title": "RATED: 'TURKEY SANDWICH NO.4' ENERGY", "score": "11/10",
+  "image": "assets/cutouts/tom-ford-ft5842-b.png", "brand": "TOM FORD", "name": "FT5842-B", "price": "£335.99", "dur": 2,
+  "say": "Sandwich four? Eleven out of ten.", "say_at": 0.05},
+ {"type": "shop", "image": "assets/store/shop-floor.jpg", "mode": "pan", "from": [0.15, 0.62], "to": [0.15, 0.75], "zoom": [1.4, 1.5],
+  "tag": "56 HIGH STREET, LEICESTER", "text": "THE RAY-BAN CORNER", "sub": "Independent opticians since 1974", "dur": 2,
+  "say": "Our Ray-Ban corner, in Leicester."},
+ {"type": "versus", "question": "SECOND HELPINGS: PICK ONE",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-170.png", "brand": "SAINT LAURENT", "name": "SL 170", "price": "£195"},
+  "b": {"image": "assets/cutouts/gucci-gg0027o.png", "brand": "GUCCI", "name": "GG0027O", "price": "£235"}, "dur": 2.5,
+  "say": "Second helpings? Pick one."},
+ {"type": "feature", "icon": "tryon", "title": "TOO FULL TO MOVE?", "sub": "Try frames on virtually before you order", "dur": 2.5,
+  "say": "Too full to move? Try frames on virtually."},
+ {"type": "end", "headline": "SOFA-APPROVED.", "sub": "Tom Ford, Saint Laurent, Gucci & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 3,
+  "say": "Sofa approved. The eye centre dot com."}]}
