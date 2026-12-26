@@ -3616,5 +3616,76 @@
    "post_id": "1330737563467275_122124684015533740"
   },
   "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped as before, so reused the oldest, lens-behind-eye (2026-12-09, mythfact opener + steps), with a new format (quiz opener + steps) and new wording. Pages deploy for 72b8233 confirmed via Actions API; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "evening (~18:47 UK)",
+  "kind": "product",
+  "file": "videos/2026-12-26-turkey-sandwich-rate.mp4",
+  "spec": "studio/specs/2026-12-26-turkey-sandwich-rate.json",
+  "style": "punch",
+  "format": "versus",
+  "opener": "rate",
+  "hook": "rate (opener): \"RATED: 'TURKEY SANDWICH NO.4' ENERGY\" 11/10 stamp on Tom Ford FT5842-B; shop pan shop-floor (no_offer_safe Ray-Ban optical wall) 'THE RAY-BAN CORNER'; versus 'SECOND HELPINGS: PICK ONE' (Saint Laurent SL 170 vs Gucci GG0027O); feature 'TOO FULL TO MOVE?' (try frames on virtually before you order); end 'SOFA-APPROVED.' (caption: \"Rated: 'turkey sandwich no.4' energy. 11/10\")",
+  "scenes": [
+   "rate",
+   "shop",
+   "versus",
+   "feature",
+   "end"
+  ],
+  "products": [
+   {
+    "handle": "tom-ford-ft5842-b",
+    "price": "335.99",
+    "shown": "£335.99"
+   },
+   {
+    "handle": "saint-laurent-sl-170",
+    "price": "195.00",
+    "shown": "£195"
+   },
+   {
+    "handle": "gucci-gg0027o",
+    "price": "235.00",
+    "shown": "£235"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "shop-floor.jpg"
+  ],
+  "music": {
+   "preset": "disco",
+   "seed": 1226,
+   "key": 9
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Sandwich four? Eleven out of ten.",
+    "Our Ray-Ban corner, in Leicester.",
+    "Second helpings? Pick one.",
+    "Too full to move? Try frames on virtually.",
+    "Sofa approved. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#boxingday"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18123071411045733"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2471214323454743",
+   "post_id": "1330737563467275_122124755151533740"
+  },
+  "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel; shop-floor pan kept to the Ray-Ban wall (no SALE sign), started lower than photos.json no_offer_safe so the logo doesn't sit on the Ray-Ban sign. Pages URL blocked by the session proxy; Meta fetched the video first time on both platforms."
  }
 ]
