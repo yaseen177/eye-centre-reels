@@ -3687,5 +3687,56 @@
    "post_id": "1330737563467275_122124755151533740"
   },
   "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel; shop-floor pan kept to the Ray-Ban wall (no SALE sign), started lower than photos.json no_offer_safe so the logo doesn't sit on the Ray-Ban sign. Pages URL blocked by the session proxy; Meta fetched the video first time on both platforms."
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "eye-exercises",
+  "file": "videos/2026-12-27-edu-eye-exercises.mp4",
+  "spec": "studio/specs/2026-12-27-edu-eye-exercises.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "steps",
+   "end"
+  ],
+  "hook": "chat with Bestie (opener): Bestie 'New Year's resolution?' / Me 'Eye exercises, so I can bin my glasses' / Bestie 'Wait... does that actually work?'; steps 'IT'S A MYTH, BESTIE' (Needing glasses comes from the shape and size of your eye / Eye exercises won't change that / So the glasses stay. New resolution needed); end 'SEND THIS TO YOUR BESTIE' (caption first line: 'New Year's resolution: eye exercises so you can bin your glasses?')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 1277,
+   "key": 5
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Eye exercises instead of glasses?",
+    "Myth, says the College of Optometrists. Exercises won't change your eye's shape or size.",
+    "Book an eye test at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17939161503421663"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1801695247599406",
+   "post_id": "1330737563467275_122124940017533740"
+  },
+  "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped, so reused the oldest, eye-exercises (2026-12-10: glitch + mythfact + quiz), with a new format (chat opener + steps) and new wording. Pages deploy for 23498ac confirmed via Actions API; Meta fetched the video first time."
  }
 ]
