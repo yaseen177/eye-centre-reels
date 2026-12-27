@@ -3738,5 +3738,74 @@
    "post_id": "1330737563467275_122124940017533740"
   },
   "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped, so reused the oldest, eye-exercises (2026-12-10: glitch + mythfact + quiz), with a new format (chat opener + steps) and new wording. Pages deploy for 23498ac confirmed via Actions API; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "evening (~18:47 UK)",
+  "kind": "product",
+  "file": "videos/2026-12-27-resolutions-search.mp4",
+  "spec": "studio/specs/2026-12-27-resolutions-search.json",
+  "style": "cream",
+  "format": "versus",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "list",
+   "product",
+   "versus",
+   "end"
+  ],
+  "hook": "search (opener): \"new year's resolutions i'll actually keep\" -> The Eye Centre result card (Saint Laurent frames £365 / Oakley frames £173 / 56 High Street, Leicester); list 'MY 2027 RESOLUTIONS' (Gym every day: we'll see / Early nights: doubtful / New frames: DONE); product headline 'RESOLUTION #1: LOOK SHARP' (Saint Laurent SL 622); versus 'RESOLUTION #2: PICK ONE' (Burberry 0BE2427U vs Oakley 0OX8166 Wheel House); end 'RESOLUTION: KEPT.' (caption: \"Searching: new year's resolutions I'll actually keep\")",
+  "products": [
+   {
+    "handle": "saint-laurent-sl-622",
+    "price": "365.00",
+    "shown": "£365"
+   },
+   {
+    "handle": "burberry-0be2427u",
+    "price": "240.49",
+    "shown": "From £240.49"
+   },
+   {
+    "handle": "oakley-0ox8166",
+    "price": "173.00",
+    "shown": "£173"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "house",
+   "seed": 1227,
+   "key": 6
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Resolutions I'll actually keep?",
+    "The gym? We'll see. New frames? Done.",
+    "Resolution one. Saint Laurent.",
+    "Burberry, or Oakley?",
+    "Kept. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#newyear"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18108487127536977"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1503505231984489",
+   "post_id": "1330737563467275_122125015773533740"
+  },
+  "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel. No shop photos this time (used 12-26). Pages URL blocked by the session proxy; Meta fetched the video first time on both platforms."
  }
 ]
