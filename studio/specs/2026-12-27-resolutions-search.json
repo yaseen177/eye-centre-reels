@@ -1,0 +1,14 @@
+{"style": "cream", "music": {"preset": "house", "seed": 1227}, "voice": {"name": "bm_george", "speed": 1.1}, "scenes": [
+ {"type": "search", "query": "new year's resolutions i'll actually keep", "result": "The Eye Centre", "url": "theeyecentre.com", "dur": 2,
+  "lines": ["Saint Laurent frames £365", "Oakley frames £173", "56 High Street, Leicester"],
+  "say": "Resolutions I'll actually keep?", "say_at": 0.05},
+ {"type": "list", "title": "MY 2027 RESOLUTIONS", "items": ["Gym every day: we'll see", "Early nights: doubtful", "New frames: DONE"], "dur": 2.5,
+  "say": "The gym? We'll see. New frames? Done."},
+ {"type": "product", "headline": "RESOLUTION #1: LOOK SHARP", "image": "assets/cutouts/saint-laurent-sl-622.png", "brand": "SAINT LAURENT", "name": "SL 622", "price": "£365", "dur": 2,
+  "say": "Resolution one. Saint Laurent."},
+ {"type": "versus", "question": "RESOLUTION #2: PICK ONE",
+  "a": {"image": "assets/cutouts/burberry-0be2427u.png", "brand": "BURBERRY", "name": "0BE2427U", "price": "From £240.49"},
+  "b": {"image": "assets/cutouts/oakley-0ox8166.png", "brand": "OAKLEY", "name": "0OX8166 WHEEL HOUSE", "price": "£173"}, "dur": 2.5,
+  "say": "Burberry, or Oakley?"},
+ {"type": "end", "headline": "RESOLUTION: KEPT.", "sub": "Saint Laurent, Burberry, Oakley & more", "cta": "theeyecentre.com", "small": ["Try up to 2 frames at home for 10 days", "Pay later with Klarna or Clearpay"], "dur": 2.5,
+  "say": "Kept. The eye centre dot com."}]}
