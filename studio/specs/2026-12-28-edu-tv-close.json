@@ -1,0 +1,67 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "piano",
+  "seed": 1278
+ },
+ "voice": {
+  "name": "bm_lewis",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "pov",
+   "text": "POV: you've sat this close to the telly since Boxing Day",
+   "image": "assets/edu/tv-still-watching-pov.png",
+   "dur": 2.0,
+   "say": "Too close to the telly?",
+   "say_at": 0.05
+  },
+  {
+   "type": "quiz",
+   "question": "Sitting really close to the TV can...",
+   "options": [
+    "Damage your eyes for good",
+    "Tire your eyes or give you a headache",
+    "Give you square eyes"
+   ],
+   "answer": 1,
+   "note": "But no permanent damage",
+   "source": "College of Optometrists",
+   "dur": 4.6,
+   "say": "Maybe tired eyes. No permanent damage, says the College of Optometrists."
+  },
+  {
+   "type": "steps",
+   "title": "WHAT ABOUT THE KIDS?",
+   "steps": [
+    {
+     "big": "1",
+     "text": "If a child sits very close to the TV..."
+    },
+    {
+     "big": "2",
+     "text": "...they may have trouble seeing in the distance"
+    },
+    {
+     "big": "3",
+     "text": "Book them an eye test"
+    }
+   ],
+   "source": "College of Optometrists",
+   "dur": 4.0,
+   "say": "But if a child sits very close, book them an eye test."
+  },
+  {
+   "type": "end",
+   "headline": "PAUSE. BOOK. PRESS PLAY.",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.0,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
