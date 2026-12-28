@@ -3807,5 +3807,58 @@
    "post_id": "1330737563467275_122125015773533740"
   },
   "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel. No shop photos this time (used 12-26). Pages URL blocked by the session proxy; Meta fetched the video first time on both platforms."
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "tv-close",
+  "file": "videos/2026-12-28-edu-tv-close.mp4",
+  "spec": "studio/specs/2026-12-28-edu-tv-close.json",
+  "style": "clinic",
+  "format": "education",
+  "opener": "pov",
+  "scenes": [
+   "pov",
+   "quiz",
+   "steps",
+   "end"
+  ],
+  "hook": "pov (opener): 'POV: you've sat this close to the telly since Boxing Day' over a drawn TV ('Episode 8 of 8' / 'Still watching?' Obviously / ...yes); quiz 'Sitting really close to the TV can...' (Damage your eyes for good / Tire your eyes or give you a headache [answer] / Give you square eyes; note 'But no permanent damage'); steps 'WHAT ABOUT THE KIDS?' (If a child sits very close to the TV... / ...they may have trouble seeing in the distance / Book them an eye test); end 'PAUSE. BOOK. PRESS PLAY.'",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "piano",
+   "seed": 1278,
+   "key": 1
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Too close to the telly?",
+    "Maybe tired eyes. No permanent damage, says the College of Optometrists.",
+    "But if a child sits very close, book them an eye test.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18150340573722232"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1110573215344385",
+   "post_id": "1330737563467275_122125191849533740"
+  },
+  "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped, so reused the oldest, tv-close (2026-12-11: search + mythfact + steps), with a new format (pov opener + quiz + steps) and new wording. New drawn asset studio/assets/edu/tv-still-watching-pov.png. Pages deploy for fc65e13 confirmed via Actions API; Meta fetched the video first time."
  }
 ]
