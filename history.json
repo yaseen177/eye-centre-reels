@@ -3860,5 +3860,60 @@
    "post_id": "1330737563467275_122125191849533740"
   },
   "notes": "All ready topics used within 21 days; photochromic (ABDO source, outside the run prompt's source list) skipped, so reused the oldest, tv-close (2026-12-11: search + mythfact + steps), with a new format (pov opener + quiz + steps) and new wording. New drawn asset studio/assets/edu/tv-still-watching-pov.png. Pages deploy for fc65e13 confirmed via Actions API; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "product",
+  "file": "videos/2026-12-28-what-day-guess.mp4",
+  "style": "gold",
+  "format": "price-point",
+  "hook": "guess (opener): 'GUESS THE PRICE (OR WHAT DAY IT IS)' on Gucci GG0038OANN, reveal £270; list 'THINGS I KNOW THIS WEEK' (What day it is: no idea / Chocolates left: zero / Frames I want: these); versus \"NEW YEAR'S EVE FIT: PICK ONE\" (Saint Laurent SL 39 vs Polo Ralph Lauren 0PH1229); shop print storefront 'COME SAY HI' (56 High Street, Leicester); end 'TODAY IS FRAME DAY.' (caption: 'Guess the price (or what day it is)')",
+  "opener": "guess",
+  "products": [
+   {
+    "handle": "gucci-gg0038oann",
+    "price": "270.00",
+    "shown": "£270"
+   },
+   {
+    "handle": "saint-laurent-sl-39",
+    "price": "270.00",
+    "shown": "£270"
+   },
+   {
+    "handle": "polo-ralph-lauren-0ph1229",
+    "price": "188.49",
+    "shown": "£188.49"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "storefront.jpg"
+  ],
+  "music": {
+   "preset": "trap",
+   "seed": 1228,
+   "key": 6
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Guess the price. Or what day it is.",
+    "What day is it? No idea. The frames? Sorted.",
+    "Saint Laurent, or Ralph Lauren?",
+    "Fifty-six High Street.",
+    "Frame day. The eye centre dot com."
+   ]
+  },
+  "instagram": {
+   "status": "posted",
+   "media_id": "17925602106462725"
+  },
+  "facebook": {
+   "status": "posted",
+   "video_id": "1846878903523119",
+   "post_id": "1330737563467275_122125269801533740"
+  },
+  "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel. Reused existing cut-outs; prices read from Shopify today (all single-price). Storefront print (no SALE sign). Pages URL not checked from the session network (proxy); Meta fetched the video first time on both platforms."
  }
 ]
