@@ -1,0 +1,13 @@
+{"style": "gold", "music": {"preset": "trap", "seed": 1228}, "voice": {"name": "bf_emma", "speed": 1.1}, "scenes": [
+ {"type": "guess", "question": "GUESS THE PRICE (OR WHAT DAY IT IS)", "image": "assets/cutouts/gucci-gg0038oann.png", "brand": "GUCCI", "name": "GG0038OANN", "price": "£270", "dur": 2,
+  "say": "Guess the price. Or what day it is.", "say_at": 0.05},
+ {"type": "list", "title": "THINGS I KNOW THIS WEEK", "items": ["What day it is: no idea", "Chocolates left: zero", "Frames I want: these"], "dur": 2.5,
+  "say": "What day is it? No idea. The frames? Sorted."},
+ {"type": "versus", "question": "NEW YEAR'S EVE FIT: PICK ONE",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-39.png", "brand": "SAINT LAURENT", "name": "SL 39", "price": "£270"},
+  "b": {"image": "assets/cutouts/polo-ralph-lauren-0ph1229.png", "brand": "POLO RALPH LAUREN", "name": "0PH1229", "price": "£188.49"}, "dur": 2.5,
+  "say": "Saint Laurent, or Ralph Lauren?"},
+ {"type": "shop", "mode": "print", "image": "assets/store/storefront.jpg", "zoom": [1.0, 1.08], "caption": "56 High Street, Leicester", "tag": "Come and see us", "text": "COME SAY HI", "dur": 1.8,
+  "say": "Fifty-six High Street."},
+ {"type": "end", "headline": "TODAY IS FRAME DAY.", "sub": "Gucci, Saint Laurent, Ralph Lauren & more", "cta": "theeyecentre.com", "small": ["Try up to 2 frames at home for 10 days", "Pay later with Klarna or Clearpay"], "dur": 2.5,
+  "say": "Frame day. The eye centre dot com.", "say_at": 0.05}]}
