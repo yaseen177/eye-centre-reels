@@ -1,0 +1,6 @@
+{"style": "punch", "music": {"preset": "synthwave", "seed": 1229}, "voice": {"name": "bm_lewis", "speed": 1.1}, "scenes": [
+ {"type": "glitch", "lines": ["NEXT YEAR", "IS LITERALLY", "FRIDAY."], "dur": 1.5, "say": "Next year? It's Friday.", "say_at": 0.05},
+ {"type": "product", "headline": "STOP SAYING \"NEXT YEAR\"", "image": "assets/cutouts/saint-laurent-sl-574.png", "brand": "SAINT LAURENT", "name": "SL 574", "price": "£308", "was": "£385", "badge": "CODE EYE20", "dur": 2, "say": "Twenty percent off, code eye twenty."},
+ {"type": "versus", "question": "WITH EYE20: WHICH ONE?", "a": {"image": "assets/cutouts/ray-ban-0rx7046.png", "brand": "RAY-BAN", "name": "0RX7046 ERIKA", "price": "From £104.39"}, "b": {"image": "assets/cutouts/polo-ralph-lauren-0ph2267.png", "brand": "POLO RALPH LAUREN", "name": "0PH2267", "price": "£120", "was": "£150"}, "dur": 2.5, "say": "Ray-Ban, or Polo Ralph Lauren?"},
+ {"type": "feature", "icon": "home", "title": "CAN'T DECIDE?", "sub": "Try up to 2 frames at home for 10 days", "dur": 2.5, "say": "Try up to two at home for ten days."},
+ {"type": "end", "headline": "NEXT YEAR: SORTED.", "sub": "20% off frames online with code EYE20", "cta": "theeyecentre.com", "small": ["Excludes Ray-Ban Meta.", "Pay later with Klarna or Clearpay"], "dur": 3, "say": "Next year, sorted. The eye centre dot com."}]}
