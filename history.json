@@ -4019,5 +4019,67 @@
    "post_id": "1330737563467275_122125494009533740"
   },
   "notes": "Second education reel on 2026-12-29, made because the owner explicitly asked for it in this session (section 7.0 would otherwise stop). All ready topics used within 21 days except photochromic (ABDO source, outside the run prompt's source list), so reused the oldest, kids-tests (2026-12-13: mythfact + quiz + steps), with a new opener (search) and new wording. Pages deploy for f35ccf4 confirmed via Actions API; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "evening",
+  "kind": "product",
+  "file": "videos/2026-12-29-next-year-friday-glitch.mp4",
+  "spec": "studio/specs/2026-12-29-next-year-friday-glitch.json",
+  "style": "punch",
+  "format": "offer",
+  "opener": "glitch",
+  "hook": "glitch (opener): 'NEXT YEAR' / 'IS LITERALLY' / 'FRIDAY.'; product headline 'STOP SAYING \"NEXT YEAR\"' (Saint Laurent SL 574 £308, was £385, badge 'CODE EYE20'); versus 'WITH EYE20: WHICH ONE?' (Ray-Ban 0RX7046 Erika from £104.39 vs Polo Ralph Lauren 0PH2267 £120 was £150); feature home 'CAN'T DECIDE?' (Try up to 2 frames at home for 10 days); end 'NEXT YEAR: SORTED.' (caption: 'Next year is literally Friday.')",
+  "products": [
+   {
+    "handle": "saint-laurent-sl-574",
+    "price": "385.00",
+    "shown": "£308 (was £385, EYE20)"
+   },
+   {
+    "handle": "ray-ban-0rx7046",
+    "price": "130.49",
+    "shown": "From £104.39 (EYE20, lowest variant)"
+   },
+   {
+    "handle": "polo-ralph-lauren-0ph2267",
+    "price": "150.00",
+    "shown": "£120 (was £150, EYE20)"
+   }
+  ],
+  "offer": "EYE20 code, 20% off EYE20-eligible collection (excl. Ray-Ban Meta), ACTIVE, open to all buyers, no end date; promoted in live site banner '20% OFF all frames online - Use code EYE20'. All 3 products verified in eye20-eligible.",
+  "shop_photos": [],
+  "music": {
+   "preset": "synthwave",
+   "seed": 1229,
+   "key": 10
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Next year? It's Friday.",
+    "Twenty percent off, code eye twenty.",
+    "Ray-Ban, or Polo Ralph Lauren?",
+    "Try up to two at home for ten days.",
+    "Next year, sorted. The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#newyear"
+  ],
+  "instagram": {
+   "status": "posted",
+   "media_id": "18103670993662425"
+  },
+  "facebook": {
+   "status": "posted",
+   "video_id": "2222775855258703",
+   "post_id": "1330737563467275_122125566717533740"
+  },
+  "notes": "EYE20 re-activated in Shopify (active, no end date, all buyers) and shown in the site banner, so used as the live offer; no automatic discount live. New cut-out polo-ralph-lauren-0ph2267 (Ask an Expert pill removed). Ray-Ban 0RX0316V skipped (not available), Burberry 0BE1389 skipped (draft). No shop photos (storefront used yesterday). Meta fetched the video first time on both platforms."
  }
 ]
