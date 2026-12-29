@@ -3966,5 +3966,58 @@
    "post_id": "1330737563467275_122125487349533740"
   },
   "notes": "All ready topics used within 21 days except photochromic (ABDO source, outside the run prompt's source list; skipped as on 2026-12-28), so reused the oldest, other-glasses (2026-12-12: quiz + steps), with a new format (two-round myth or fact) and new wording. Pages deploy for 15b910f confirmed via Actions API; Meta fetched the video first time."
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "extra (~13:20 UK, run by hand; owner approved a second education reel today)",
+  "kind": "education",
+  "topic": "kids-tests",
+  "file": "videos/2026-12-29-edu-kids-tests.mp4",
+  "spec": "studio/specs/2026-12-29-edu-kids-tests.json",
+  "style": "clinic",
+  "format": "education (search + quiz + steps)",
+  "opener": "search",
+  "scenes": [
+   "search",
+   "quiz",
+   "steps",
+   "end"
+  ],
+  "hook": "search (opener): \"eye test if my kid can't read?\" -> The Eye Centre result card ('Yes: no reading or talking needed' / 'Source: College of Optometrists'); quiz 'How often should kids have their eyes tested?' (Every 1-2 years [answer] / Every 5 years / Every 10 years; note 'Every 1-2 years, unless your optometrist advises otherwise.'); steps 'THE PARENT CHEAT SHEET' (3-4: the age to start regular eye tests / 16: Under 16? Eye exams are paid for by the NHS); end \"SEND THIS TO THE PARENTS' GROUP CHAT\" (caption: \"Eye test if my kid can't read?\")",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "pop",
+   "seed": 1281,
+   "key": 10
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Kids can't read yet? They can still have an eye test.",
+    "Every one to two years, says the College of Optometrists.",
+    "Start at three or four. Under sixteen? The NHS pays.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17982743001171580"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2609443582874646",
+   "post_id": "1330737563467275_122125494009533740"
+  },
+  "notes": "Second education reel on 2026-12-29, made because the owner explicitly asked for it in this session (section 7.0 would otherwise stop). All ready topics used within 21 days except photochromic (ABDO source, outside the run prompt's source list), so reused the oldest, kids-tests (2026-12-13: mythfact + quiz + steps), with a new opener (search) and new wording. Pages deploy for f35ccf4 confirmed via Actions API; Meta fetched the video first time."
  }
 ]
