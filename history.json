@@ -3915,5 +3915,56 @@
    "post_id": "1330737563467275_122125269801533740"
   },
   "notes": "No automatic/public offer live (only codes incl. EYE20), so non-offer reel. Reused existing cut-outs; prices read from Shopify today (all single-price). Storefront print (no SALE sign). Pages URL not checked from the session network (proxy); Meta fetched the video first time on both platforms."
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "other-glasses",
+  "file": "videos/2026-12-29-edu-other-glasses.mp4",
+  "spec": "studio/specs/2026-12-29-edu-other-glasses.json",
+  "style": "clinic",
+  "format": "education (myth or fact, 2 rounds)",
+  "opener": "mythfact",
+  "scenes": [
+   "mythfact",
+   "mythfact",
+   "end"
+  ],
+  "hook": "mythfact (opener): 'MYTH OR FACT? 1/2' claim 'Borrowing your mate's glasses damages your eyes' -> MYTH stamp; fact 'You won't come to any harm, but they may give you a headache or double vision.'; mythfact 'MYTH OR FACT? 2/2' claim 'Borrowed glasses are fine for driving' -> MYTH; fact 'Only wear your own prescription glasses when you drive.'; end 'SEND THIS TO THE BORROWER' (caption: 'Myth or fact? Borrowing your mate's glasses damages your eyes')",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "garage",
+   "seed": 1279,
+   "key": 10
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Borrowed glasses ruin your eyes? Myth, says the College of Optometrists.",
+    "Behind the wheel? Only your own prescription glasses.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18590567971079323"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1625539122932838",
+   "post_id": "1330737563467275_122125487349533740"
+  },
+  "notes": "All ready topics used within 21 days except photochromic (ABDO source, outside the run prompt's source list; skipped as on 2026-12-28), so reused the oldest, other-glasses (2026-12-12: quiz + steps), with a new format (two-round myth or fact) and new wording. Pages deploy for 15b910f confirmed via Actions API; Meta fetched the video first time."
  }
 ]
