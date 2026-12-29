@@ -1,0 +1,69 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "pop",
+  "seed": 1281
+ },
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "search",
+   "query": "eye test if my kid can't read?",
+   "result": "The Eye Centre",
+   "url": "theeyecentre.com",
+   "lines": [
+    "Yes: no reading or talking needed",
+    "Source: College of Optometrists"
+   ],
+   "source": "College of Optometrists",
+   "dur": 3.2,
+   "say": "Kids can't read yet? They can still have an eye test.",
+   "say_at": 0.05
+  },
+  {
+   "type": "quiz",
+   "question": "How often should kids have their eyes tested?",
+   "options": [
+    "Every 1-2 years",
+    "Every 5 years",
+    "Every 10 years"
+   ],
+   "answer": 0,
+   "note": "Every 1-2 years, unless your optometrist advises otherwise.",
+   "source": "College of Optometrists",
+   "dur": 3.8,
+   "say": "Every one to two years, says the College of Optometrists."
+  },
+  {
+   "type": "steps",
+   "title": "THE PARENT CHEAT SHEET",
+   "steps": [
+    {
+     "big": "3-4",
+     "text": "The age to start regular eye tests"
+    },
+    {
+     "big": "16",
+     "text": "Under 16? Eye exams are paid for by the NHS"
+    }
+   ],
+   "source": "College of Optometrists",
+   "dur": 3.8,
+   "say": "Start at three or four. Under sixteen? The NHS pays."
+  },
+  {
+   "type": "end",
+   "headline": "SEND THIS TO THE PARENTS' GROUP CHAT",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.0,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
