@@ -4081,5 +4081,60 @@
    "post_id": "1330737563467275_122125566717533740"
   },
   "notes": "EYE20 re-activated in Shopify (active, no end date, all buyers) and shown in the site banner, so used as the live offer; no automatic discount live. New cut-out polo-ralph-lauren-0ph2267 (Ask an Expert pill removed). Ray-Ban 0RX0316V skipped (not available), Burberry 0BE1389 skipped (draft). No shop photos (storefront used yesterday). Meta fetched the video first time on both platforms."
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "education (~12:47 UK)",
+  "kind": "education",
+  "topic": "photochromic",
+  "file": "videos/2026-12-30-edu-photochromic-car.mp4",
+  "spec": "studio/specs/2026-12-30-edu-photochromic-car.json",
+  "style": "clinic",
+  "format": "education (mythfact + animated explainer)",
+  "opener": "mythfact",
+  "scenes": [
+   "mythfact",
+   "lens car",
+   "lens molecules",
+   "lens hook",
+   "end"
+  ],
+  "hook": "mythfact (opener): 'MYTH OR FACT?' claim 'Light-reactive lenses go dark in the car' -> MYTH stamp, 'Most of the UV doesn't get through the windscreen, so they may not darken much.'; lens car 'WHY?'; lens molecules 'HOW THEY WORK' (sped up); lens hook 'BONUS FACT' 'They go darker in the cold / and clear more slowly'; end 'SEND THIS TO SOMEONE WHO HAS THESE' (caption: 'Myth or fact: light-reactive lenses go dark in the car?')",
+  "source": "ABDO",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 1280,
+   "key": 1
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Light-reactive lenses go dark in the car? Myth!",
+    "The windscreen blocks most of the UV light.",
+    "UV makes tiny molecules change shape, so the lens darkens.",
+    "Bonus fact: they go darker in the cold.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyecare",
+   "#optometrist",
+   "#lenses",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18123582988792391"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "2085958428754842",
+   "post_id": "1330737563467275_122125730961533740"
+  },
+  "notes": "Every other ready topic was used within 21 days; photochromic (ready, Abbas-approved 2026-12-04) last used 2026-12-04, so reused with a new opener (mythfact vs lens hook), new order and the cold fact. Source ABDO per edu_topics.md. Pages deploy for ebc3f95 confirmed via Actions API; Meta fetched first time."
  }
 ]
