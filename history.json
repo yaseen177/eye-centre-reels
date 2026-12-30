@@ -4136,5 +4136,76 @@
    "post_id": "1330737563467275_122125730961533740"
   },
   "notes": "Every other ready topic was used within 21 days; photochromic (ready, Abbas-approved 2026-12-04) last used 2026-12-04, so reused with a new opener (mythfact vs lens hook), new order and the cold fact. Source ABDO per edu_topics.md. Pages deploy for ebc3f95 confirmed via Actions API; Meta fetched first time."
+ },
+ {
+  "date": "2026-12-30",
+  "slot": "product (~18:47 UK)",
+  "kind": "product",
+  "file": "videos/2026-12-30-me-in-2027.mp4",
+  "spec": "studio/specs/2026-12-30-me-in-2027.json",
+  "style": "cream",
+  "format": "feature",
+  "opener": "chat",
+  "scenes": [
+   "chat",
+   "product",
+   "versus",
+   "shop pan",
+   "end"
+  ],
+  "hook": "chat with 'Me in 2027' (opener): Me in 2027 'Don't bring those old glasses into 2027' / Me 'Not even for the Gucci ones?' / Me in 2027 'Those can come. Obviously.'; product headline 'APPROVED BY FUTURE ME'; versus 'WHICH ONE MAKES THE CUT?'; shop 'OUR RAY-BAN CORNER'; end 'SEE YOU IN 2027' (caption: 'Text from future me: don't bring those old glasses into 2027')",
+  "products": [
+   {
+    "handle": "gucci-gg2244o",
+    "price": "270.00",
+    "shown": "£270"
+   },
+   {
+    "handle": "tom-ford-ft5938-b",
+    "price": "320.49",
+    "shown": "£320.49"
+   },
+   {
+    "handle": "saint-laurent-sl-287-slim",
+    "price": "320.00",
+    "shown": "£320"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [
+   "rayban-wall.jpg"
+  ],
+  "music": {
+   "preset": "funk",
+   "seed": 1230,
+   "key": 0
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "Text from future me.",
+    "Future me says yes. Gucci.",
+    "Tom Ford, or Saint Laurent?",
+    "Or come and see us on High Street.",
+    "The eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#designerglasses",
+   "#eyewear",
+   "#leicester",
+   "#opticians",
+   "#newyear"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18516263308128207"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1204410588790214",
+   "post_id": "1330737563467275_122125804953533740"
+  },
+  "notes": "EYE20 still active but not mentioned (yesterday was the offer reel); feature format with home trial + Klarna/Clearpay on the end card. rayban-wall used with no_offer_safe framing (Ray-Ban towers, no SALE sign). Pages deploy for c664d2b confirmed via Actions API; Meta fetched first time."
  }
 ]
