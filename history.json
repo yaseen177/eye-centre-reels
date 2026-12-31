@@ -4260,5 +4260,58 @@
    "post_id": "1330737563467275_122125974237533740"
   },
   "notes": "Every ready topic was used within 21 days; how-often (oldest, 2026-12-14, chat+quiz+steps) reused with a new opener (glitch) and a new animated 'timeline' scene added to studio/edu.py. Pages deploy for e6b0bb8 confirmed via Actions API; Meta fetched first time."
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "product",
+  "file": "videos/2026-12-31-nothing-to-wear-pov.mp4",
+  "style": "gold",
+  "format": "versus",
+  "hook": "pov (opener): 'POV: 7pm, New Year's Eve, nothing to wear' over Tom Ford FT6130-B; product headline 'THE FRAMES ARE THE OUTFIT' (Tom Ford FT6130-B £330.49); versus 'MIDNIGHT FRAMES: PICK ONE' (Saint Laurent SL 776 £255 vs Gucci GG0184O £320); feature pay 'SKINT BY JANUARY?' (Pay later with Klarna or Clearpay); end 'DRESS CODE: FRAMES' (caption: 'POV: 7pm, New Year's Eve, nothing to wear')",
+  "opener": "pov",
+  "products": [
+   {
+    "handle": "tom-ford-ft6130-b",
+    "price": "330.49",
+    "shown": "£330.49"
+   },
+   {
+    "handle": "saint-laurent-sl-776",
+    "price": "255.00",
+    "shown": "£255"
+   },
+   {
+    "handle": "gucci-gg0184o",
+    "price": "320.00",
+    "shown": "£320"
+   }
+  ],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "disco",
+   "seed": 1231,
+   "key": 5
+  },
+  "voice": {
+   "name": "bm_lewis",
+   "lines": [
+    "Nothing to wear tonight?",
+    "Easy. The frames are the outfit.",
+    "Saint Laurent, or Gucci?",
+    "Skint by January? Klarna or Clearpay.",
+    "Happy New Year. The eye centre dot com."
+   ]
+  },
+  "instagram": {
+   "status": "posted",
+   "executed_at": "2026-12-31T18:59:18Z",
+   "note": "call interrupted in session; Windsor action history shows success"
+  },
+  "facebook": {
+   "status": "posted",
+   "video_id": "1194194693324381",
+   "post_id": "1330737563467275_122126049255533740"
+  }
  }
 ]
