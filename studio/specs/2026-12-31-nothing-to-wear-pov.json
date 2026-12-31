@@ -1,0 +1,14 @@
+{"style": "gold", "music": {"preset": "disco", "seed": 1231}, "voice": {"name": "bm_lewis", "speed": 1.1}, "scenes": [
+ {"type": "pov", "text": "POV: 7pm, New Year's Eve, nothing to wear", "image": "assets/cutouts/tom-ford-ft6130-b.png", "dur": 1.5,
+  "say": "Nothing to wear tonight?", "say_at": 0.05},
+ {"type": "product", "headline": "THE FRAMES ARE THE OUTFIT", "image": "assets/cutouts/tom-ford-ft6130-b.png", "brand": "TOM FORD", "name": "FT6130-B", "price": "£330.49", "dur": 2,
+  "say": "Easy. The frames are the outfit."},
+ {"type": "versus", "question": "MIDNIGHT FRAMES: PICK ONE",
+  "a": {"image": "assets/cutouts/saint-laurent-sl-776.png", "brand": "SAINT LAURENT", "name": "SL 776", "price": "£255"},
+  "b": {"image": "assets/cutouts/gucci-gg0184o.png", "brand": "GUCCI", "name": "GG0184O", "price": "£320"}, "dur": 2.5,
+  "say": "Saint Laurent, or Gucci?"},
+ {"type": "feature", "icon": "pay", "title": "SKINT BY JANUARY?", "sub": "Pay later with Klarna or Clearpay", "dur": 2.5,
+  "say": "Skint by January? Klarna or Clearpay."},
+ {"type": "end", "headline": "DRESS CODE: FRAMES", "sub": "Tom Ford, Saint Laurent, Gucci & more", "cta": "theeyecentre.com",
+  "small": ["Try up to 2 frames at home for 10 days", "Prescription lenses by Essilor"], "dur": 3,
+  "say": "Happy New Year. The eye centre dot com."}]}
