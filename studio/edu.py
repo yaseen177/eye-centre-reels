@@ -13,6 +13,9 @@
   decode   {"title": "YOUR PRESCRIPTION, DECODED", "label": "Example", "boxes": [{"code": "SPH", "value": "-1.25",
             "meaning": "The main lens power for short or long sight"}, ...], "source": ""}
            a card of boxes (prescription / frame size); each box lights up in turn with its meaning. ~0.9 s per box.
+  timeline {"title": "THE NHS SAYS", "big": "EVERY 2 YEARS", "nodes": ["NOW", "+2 YEARS", "+4 YEARS"],
+            "lines": ["main caption", "second caption"], "source": "NHS"}
+           animated: a line draws across a timeline, an eye pops up at each node, captions follow. Give it 3.5-4 s.
 Every scene takes an optional "source" (small line at the bottom: where the fact comes from).
 Wording rules for education videos are in STUDIO.md (section 7) and studio/edu_topics.md.
 """
@@ -220,6 +223,58 @@ class EduScenes:
         self._source(c, i, sc, bgcol, lt, .6)
         return c
 
+    # ---------------------------------------------------------------- timeline
+    def _eye_glyph(self, w=150):
+        key = ('eyeg', w)
+        if key in self.cache: return self.cache[key]
+        S = 3; h = int(w * .62); im = Image.new('RGBA', (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        cx, cy = w * S / 2, h * S / 2; pts_u, pts_l = [], []
+        for k in range(41):
+            x = -1 + k / 20; y = (1 - x * x) ** .9
+            pts_u.append((cx + x * w * S * .47, cy - y * h * S * .44)); pts_l.append((cx + x * w * S * .47, cy + y * h * S * .44))
+        d.polygon(pts_u + pts_l[::-1], fill=(255, 255, 255, 255), outline=TEAL_D + (255,))
+        d.line(pts_u, fill=TEAL_D + (255,), width=6 * S); d.line(pts_l, fill=TEAL_D + (255,), width=6 * S)
+        r = h * S * .3; d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=TEAL_D + (255,))
+        r2 = r * .45; d.ellipse((cx - r2, cy - r2, cx + r2, cy + r2), fill=(20, 32, 28, 255))
+        d.ellipse((cx + r * .2, cy - r * .55, cx + r * .2 + r * .32, cy - r * .55 + r * .32), fill=(255, 255, 255, 230))
+        im = im.resize((w, h), Image.LANCZOS); self.cache[key] = im; return im
+
+    def s_timeline(self, i, sc, lt, dur):
+        """timeline {"title": "THE NHS SAYS", "big": "EVERY 2 YEARS", "nodes": ["NOW", "+2 YEARS", "+4 YEARS"],
+                     "lines": ["caption", "caption"], "source": "NHS"}
+           a line draws across a timeline and an eye pops up at each node; captions appear one after another."""
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        self._edu_head(c, i, 'tlt', sc.get('title', ''), bgcol, 380, 120, lt)
+        if sc.get('big'):
+            from engine import fit
+            bm = self.txt(('tlb', i), lambda: fit(sc['big'], 'Anton', 860, 180, size=200))
+            pb = ease_back(prog(lt, .15, .35))
+            if pb > 0: place(c, fill(bm, TEAL_D), W / 2, 585, scale=pb)
+        nodes = sc.get('nodes', ['NOW', '+2 YEARS', '+4 YEARS'])[:4]; n = len(nodes)
+        x0, x1, y = 150, W - 150, 860; t0, t1 = .5, max(1.2, dur * .7)
+        pl = ease_inout(prog(lt, t0, t1 - t0)); d = ImageDraw.Draw(c)
+        d.rounded_rectangle((x0, y - 9, x1, y + 9), 9, fill=(214, 226, 222, 255))
+        if pl > 0: d.rounded_rectangle((x0, y - 9, x0 + (x1 - x0) * pl, y + 9), 9, fill=TEAL_D + (255,))
+        for j, lab in enumerate(nodes):
+            fx = j / max(1, n - 1); x = x0 + (x1 - x0) * fx
+            hit = t0 + (t1 - t0) * fx; on = pl >= fx - 1e-6 and lt >= t0
+            r = 22; d.ellipse((x - r, y - r, x + r, y + r), fill=(TEAL_D if on else (214, 226, 222)) + (255,))
+            if on:
+                pe = ease_back(prog(lt, hit, .3)); bob = 6 * math.sin((lt - hit) * 5) if lt > hit + .3 else 0
+                place(c, self._eye_glyph(150), x, y - 110 + bob, scale=pe)
+            lm = self.txt(('tln', i, j), lambda lab=lab: text_mask(lab, font('dm', 40, 'Bold'), track=2))
+            place(c, fill(lm, TEAL_D if on else (130, 140, 136)), x, y + 70, alpha=self.enter(lt, .3, .3))
+        if pl > 0 and pl < 1:                              # travelling dot
+            xd = x0 + (x1 - x0) * pl; d.ellipse((xd - 16, y - 16, xd + 16, y + 16), fill=(255, 255, 255, 255), outline=TEAL_D + (255,), width=6)
+        lines = sc.get('lines', [])[:2]; yy = 1060
+        for j, ln in enumerate(lines):
+            p = self.enter(lt, .7 + j * max(.6, (dur - 1.2) / max(1, len(lines))), .35)
+            tb = self.txt(('tll', i, j), lambda ln=ln: text_block(ln, 56 if j == 0 else 50, self._txtcol(bgcol), 900, 'Bold' if j == 0 else 'Medium', 1.22, max_lines=3))
+            if p > 0: place(c, tb, W / 2, yy + tb.height / 2 + 25 * (1 - p), alpha=p)
+            yy += tb.height + 50
+        self._source(c, i, sc, bgcol, lt, .8)
+        return c
+
     # ---------------------------------------------------------------- sounds
     def edu_audio(self, tr, sfx, tone):
         for i, (a, e, sc) in enumerate(self.scenes):
@@ -236,6 +291,10 @@ class EduScenes:
             elif t == 'steps':
                 rows = sc['steps'][:3]; per = max(.6, (dur - .6) / len(rows))
                 for j in range(len(rows)): tr.add(sfx.bell(tone(j + 2), .16, .6), a + .3 + j * per); tr.add(sfx.whoosh(.18, .15), a + .25 + j * per)
+            elif t == 'timeline':
+                n = len(sc.get('nodes', ['NOW', '+2 YEARS', '+4 YEARS'])[:4]); t0, t1 = .5, max(1.2, dur * .7)
+                tr.add(sfx.whoosh(.2, .2), a + .1)
+                for j in range(n): tr.add(sfx.bell(tone(j + 2), .16, .6), a + t0 + (t1 - t0) * j / max(1, n - 1))
             elif t == 'decode':
                 n = len(sc['boxes'][:4]); per = max(.6, (dur - .5) / n)
                 for j in range(n): tr.add(sfx.bell(tone(j + 1), .15, .5), a + .4 + j * per)

@@ -1,0 +1,18 @@
+{
+ "style": "clinic",
+ "music": {"preset": "piano", "seed": 1281},
+ "voice": {"name": "bm_george", "speed": 1.0},
+ "scenes": [
+  {"type": "glitch", "lines": ["WAIT.", "WHEN WAS YOUR", "LAST EYE TEST?"], "dur": 2.0,
+   "say": "Wait. When was your last eye test?", "say_at": 0.05},
+  {"type": "list", "title": "2027 RESOLUTIONS", "items": ["Gym every day (we'll see)", "Drink more water", "Book an eye test"], "dur": 3.0,
+   "say": "One resolution you'll actually keep."},
+  {"type": "timeline", "title": "HOW OFTEN?", "big": "EVERY 2 YEARS", "nodes": ["NOW", "+2 YEARS", "+4 YEARS"],
+   "lines": ["The NHS recommends an eye test every 2 years.", "More often if your optometrist advises it."],
+   "source": "NHS", "dur": 4.5,
+   "say": "The NHS recommends an eye test every two years."},
+  {"type": "end", "headline": "SAVE THIS FOR 2027", "sub": "Book an eye test in Leicester", "cta": "book.theeyecentre.com",
+   "small": ["General advice. Ask your optometrist about your own eyes."], "dur": 3.0,
+   "say": "Book at book dot the eye centre dot com."}
+ ]
+}
