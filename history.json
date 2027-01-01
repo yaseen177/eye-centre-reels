@@ -4313,5 +4313,58 @@
    "video_id": "1194194693324381",
    "post_id": "1330737563467275_122126049255533740"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "education (~12:47 UK)",
+  "kind": "education",
+  "topic": "eye-test-checks",
+  "file": "videos/2027-01-01-edu-eye-test-checks.mp4",
+  "spec": "studio/specs/2027-01-01-edu-eye-test-checks.json",
+  "style": "clinic",
+  "format": "education (quiz + animated eyeexam look + animated eyeexam checks)",
+  "opener": "quiz",
+  "scenes": [
+   "quiz",
+   "eyeexam:look",
+   "eyeexam:checks",
+   "end"
+  ],
+  "hook": "quiz (opener): 'QUICK QUIZ: in an eye test, the optometrist examines...' A 'Only the outside' / B 'Only the inside' / C 'Inside AND outside' (correct), note 'Both - says the NHS'; eyeexam look (new animated scene) 'WHAT THEY EXAMINE': drawn eye blinks, magnifier circles the outside (chip OUTSIDE), zoom through the pupil to a drawn inside view (chip INSIDE), 'The optometrist examines the inside and outside of your eyes.'; eyeexam checks 'IT MAY ALSO CHECK' tiles How your eyes focus / How they work together / How you see depth / How you see colours; end 'NEW YEAR, NEW EYE TEST?' (caption: 'Quick quiz: in an eye test, what does the optometrist examine?')",
+  "source": "NHS",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "garage",
+   "seed": 151,
+   "key": 1
+  },
+  "voice": {
+   "name": "bf_emma",
+   "lines": [
+    "Quick quiz! What does your optometrist actually look at?",
+    "The outside of your eyes... and the inside too.",
+    "It may also check focus, teamwork, depth and colour.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyetest",
+   "#eyehealth",
+   "#optometrist",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "17931355308200485"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1494036099525562",
+   "post_id": "1330737563467275_122126206809533740"
+  },
+  "notes": "Every ready topic was used within 21 days; eye-test-checks (oldest, 2026-12-15, pov opener) reused with a quiz opener and a new animated 'eyeexam' scene (modes look / checks) added to studio/edu.py. Pages deploy for 43644b6 confirmed via Actions API; Meta fetched first time."
  }
 ]
