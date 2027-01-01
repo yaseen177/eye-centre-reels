@@ -4366,5 +4366,60 @@
    "post_id": "1330737563467275_122126206809533740"
   },
   "notes": "Every ready topic was used within 21 days; eye-test-checks (oldest, 2026-12-15, pov opener) reused with a quiz opener and a new animated 'eyeexam' scene (modes look / checks) added to studio/edu.py. Pages deploy for 43644b6 confirmed via Actions API; Meta fetched first time."
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "product",
+  "file": "videos/2027-01-01-first-selfie-rate.mp4",
+  "style": "punch",
+  "format": "versus",
+  "opener": "rate",
+  "hook": "rate (opener): 'FIRST SELFIE OF 2027: RATED' on Gucci GG0634O £195, stamp 11/10; versus 'THE 2027 LINE-UP: PICK ONE' (Tom Ford FT5295 £327.99 vs Burberry 0BE1323 £225.99); feature tryon 'STILL IN YOUR PYJAMAS?' (Try frames on virtually before you order); shop print storefront 'POP IN THIS YEAR' (tag 'Independent since 1974', caption '56 High Street, Leicester'); end 'FIRST LOOK OF 2027.' (caption: 'First selfie of 2027: rated 11/10')",
+  "products": [
+   {
+    "handle": "gucci-gg0634o",
+    "price": "195.00",
+    "shown": "£195"
+   },
+   {
+    "handle": "tom-ford-ft5295",
+    "price": "327.99",
+    "shown": "£327.99"
+   },
+   {
+    "handle": "burberry-0be1323",
+    "price": "225.99",
+    "shown": "£225.99"
+   }
+  ],
+  "offer": null,
+  "offer_note": "EYE20 expired 2027-01-01T00:03Z; no public offer live (only per-customer/test codes), so non-offer reel.",
+  "shop_photos": [
+   "storefront.jpg"
+  ],
+  "music": {
+   "preset": "pop",
+   "seed": 101,
+   "key": 9
+  },
+  "voice": {
+   "name": "bf_isabella",
+   "lines": [
+    "First selfie? Eleven out of ten.",
+    "Tom Ford or Burberry? Pick one.",
+    "Pyjamas on? Try them on virtually.",
+    "Or pop in. Fifty-six High Street.",
+    "The eye centre dot com."
+   ]
+  },
+  "instagram": {
+   "status": "posted",
+   "media_id": "18082528841735043"
+  },
+  "facebook": {
+   "status": "posted",
+   "video_id": "1495280716100184",
+   "post_id": "1330737563467275_122126260209533740"
+  }
  }
 ]
