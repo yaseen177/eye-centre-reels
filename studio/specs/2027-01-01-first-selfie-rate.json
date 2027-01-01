@@ -1,0 +1,15 @@
+{"style": "punch", "music": {"preset": "pop", "seed": 101}, "voice": {"name": "bf_isabella", "speed": 1.1}, "scenes": [
+ {"type": "rate", "title": "FIRST SELFIE OF 2027: RATED", "score": "11/10",
+  "image": "assets/cutouts/gucci-gg0634o.png", "brand": "GUCCI", "name": "GG0634O", "price": "£195", "dur": 2,
+  "say": "First selfie? Eleven out of ten.", "say_at": 0.05},
+ {"type": "versus", "question": "THE 2027 LINE-UP: PICK ONE",
+  "a": {"image": "assets/cutouts/tom-ford-ft5295.png", "brand": "TOM FORD", "name": "FT5295", "price": "£327.99"},
+  "b": {"image": "assets/cutouts/burberry-0be1323.png", "brand": "BURBERRY", "name": "0BE1323", "price": "£225.99"}, "dur": 2.5,
+  "say": "Tom Ford or Burberry? Pick one."},
+ {"type": "feature", "icon": "tryon", "title": "STILL IN YOUR PYJAMAS?", "sub": "Try frames on virtually before you order", "dur": 2,
+  "say": "Pyjamas on? Try them on virtually."},
+ {"type": "shop", "mode": "print", "image": "assets/store/storefront.jpg", "zoom": [1.0, 1.08], "caption": "56 High Street, Leicester",
+  "tag": "Independent since 1974", "text": "POP IN THIS YEAR", "dur": 2,
+  "say": "Or pop in. Fifty-six High Street."},
+ {"type": "end", "headline": "FIRST LOOK OF 2027.", "sub": "Gucci, Tom Ford, Burberry & more", "cta": "theeyecentre.com", "small": ["Prescription lenses by Essilor"], "dur": 2.5,
+  "say": "The eye centre dot com."}]}
