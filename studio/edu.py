@@ -16,10 +16,13 @@
   timeline {"title": "THE NHS SAYS", "big": "EVERY 2 YEARS", "nodes": ["NOW", "+2 YEARS", "+4 YEARS"],
             "lines": ["main caption", "second caption"], "source": "NHS"}
            animated: a line draws across a timeline, an eye pops up at each node, captions follow. Give it 3.5-4 s.
+  eyeexam  {"mode": "look" | "checks", ...} animated: an eye is examined outside then inside (look), or 2x2 animated
+            tiles (checks: focus / together / depth / colours). See s_eyeexam. look 4-4.5 s, checks 3-3.5 s.
 Every scene takes an optional "source" (small line at the bottom: where the fact comes from).
 Wording rules for education videos are in STUDIO.md (section 7) and studio/edu_topics.md.
 """
-import math
+import math, random
+import numpy as np
 from PIL import Image, ImageDraw
 from lib import *
 
@@ -275,6 +278,180 @@ class EduScenes:
         self._source(c, i, sc, bgcol, lt, .8)
         return c
 
+    # ---------------------------------------------------------------- eyeexam (animated: what an eye test looks at)
+    def _big_eye(self, w, open_=1.0, look=0.0):
+        """front view of an eye drawn in code: white, teal iris, pupil, lashes line. open_ 0..1 (blink), look -1..1 (gaze)"""
+        key = ('bige', w, round(open_, 2), round(look, 2))
+        if key in self.cache: return self.cache[key]
+        S = 2; h = int(w * .58); im = Image.new('RGBA', (w * S, h * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        cx, cy = w * S / 2, h * S / 2; oa = max(.04, open_); pu, pl = [], []
+        for k in range(61):
+            x = -1 + k / 30; y = (1 - x * x) ** .85
+            pu.append((cx + x * w * S * .47, cy - y * h * S * .45 * oa)); pl.append((cx + x * w * S * .47, cy + y * h * S * .45))
+        if open_ < 1:                                          # lower lid rises a little too
+            pl = [(x, cy + (y - cy) * max(oa, .35)) for x, y in pl]
+        mask = Image.new('L', im.size, 0); ImageDraw.Draw(mask).polygon(pu + pl[::-1], fill=255)
+        inner = Image.new('RGBA', im.size, (0, 0, 0, 0)); di = ImageDraw.Draw(inner)
+        di.rectangle((0, 0) + im.size, fill=(255, 255, 255, 255))
+        r = h * S * .33; ix = cx + look * w * S * .12
+        for k in range(12, 0, -1):                             # iris with a soft radial gradient
+            rr = r * k / 12; t = k / 12
+            col = tuple(int(a * (1 - t) + b * t) for a, b in zip((70, 200, 165), TEAL_D))
+            di.ellipse((ix - rr, cy - rr, ix + rr, cy + rr), fill=col + (255,))
+        for a in range(0, 360, 15):                             # iris fibres
+            ra = math.radians(a); di.line([(ix + math.cos(ra) * r * .5, cy + math.sin(ra) * r * .5), (ix + math.cos(ra) * r * .93, cy + math.sin(ra) * r * .93)], fill=(12, 96, 76, 150), width=2 * S)
+        r2 = r * .42; di.ellipse((ix - r2, cy - r2, ix + r2, cy + r2), fill=(18, 26, 24, 255))
+        di.ellipse((ix + r * .18, cy - r * .58, ix + r * .18 + r * .3, cy - r * .58 + r * .3), fill=(255, 255, 255, 235))
+        im.paste(inner, (0, 0), mask)
+        d.line(pu, fill=INK + (255,), width=9 * S, joint='curve'); d.line(pl, fill=TEAL_D + (200,), width=4 * S, joint='curve')
+        for k in range(7):                                      # lashes on the upper lid
+            j = 8 + k * 7; x0, y0 = pu[j]; x1, y1 = pu[j + 1]; nx, ny = (y1 - y0), (x0 - x1); ln = math.hypot(nx, ny) or 1
+            d.line([(x0, y0), (x0 + nx / ln * 34 * S * (.6 + .4 * oa), y0 + ny / ln * 34 * S * (.6 + .4 * oa))], fill=INK + (255,), width=6 * S)
+        im = im.resize((w, h), Image.LANCZOS); self.cache[key] = im; return im
+
+    def _fundus(self, D):
+        """stylised inside-of-the-eye view (circle), drawn in code"""
+        key = ('fundus', D)
+        if key in self.cache: return self.cache[key]
+        S = 2; N = D * S; yy, xx = np.mgrid[0:N, 0:N]
+        rr = np.sqrt((xx - N / 2) ** 2 + (yy - N / 2) ** 2) / (N / 2)
+        arr = np.zeros((N, N, 4)); base = np.array([236, 120, 66]); edge = np.array([150, 44, 28])
+        k = np.clip(rr, 0, 1)[..., None] ** 1.6
+        arr[..., :3] = base * (1 - k) + edge * k; arr[..., 3] = np.where(rr <= 1, 255, 0)
+        im = Image.fromarray(arr.astype(np.uint8), 'RGBA'); d = ImageDraw.Draw(im)
+        mx, my = N * .36, N * .52; d.ellipse((mx - N * .07, my - N * .07, mx + N * .07, my + N * .07), fill=(176, 62, 36, 150))
+        ox, oy = N * .64, N * .5; rnd = random.Random(7)
+        def branch(x, y, ang, ln, wd, depth):
+            if depth == 0 or wd < 1: return
+            pts = [(x, y)]
+            for _ in range(6):
+                ang += rnd.uniform(-.25, .25); x += math.cos(ang) * ln / 6; y += math.sin(ang) * ln / 6; pts.append((x, y))
+            d.line(pts, fill=(150, 26, 30, 255), width=int(wd), joint='curve')
+            for s_ in (-1, 1):
+                if rnd.random() < .85: branch(x, y, ang + s_ * rnd.uniform(.35, .7), ln * .68, wd * .68, depth - 1)
+        for a in (-2.2, -2.75, 2.2, 2.75, -.6, .6):
+            branch(ox, oy, a, N * .3, 9 * S, 4)
+        d.ellipse((ox - N * .075, oy - N * .075, ox + N * .075, oy + N * .075), fill=(252, 226, 160, 255))
+        d.ellipse((ox - N * .035, oy - N * .035, ox + N * .035, oy + N * .035), fill=(255, 244, 210, 255))
+        circ = Image.new('L', (N, N), 0); ImageDraw.Draw(circ).ellipse((0, 0, N - 1, N - 1), fill=255)
+        im.putalpha(Image.fromarray(np.minimum(np.array(im.split()[3]), np.array(circ))))
+        im = im.resize((D, D), Image.LANCZOS); self.cache[key] = im; return im
+
+    def _chip(self, txt, on=True):
+        key = ('chip', txt, on)
+        if key in self.cache: return self.cache[key]
+        m = text_mask(txt, font('dm', 46, 'Bold'), track=3); w = m.width + 130; h = 96
+        im = round_rect((w, h), 48, TEAL_D if on else (255, 255, 255), shadow=14); p = (im.width - w) // 2; d = ImageDraw.Draw(im)
+        d.ellipse((p + 20, p + 20, p + 76, p + 76), fill=(255, 255, 255, 255))
+        d.line([(p + 33, p + 48), (p + 44, p + 60), (p + 64, p + 36)], fill=TEAL_D + (255,), width=7)
+        im.alpha_composite(fill(m, (255, 255, 255)), (p + 96, p + (h - m.height) // 2)); self.cache[key] = im; return im
+
+    def _magnifier(self, R):
+        key = ('mag', R)
+        if key in self.cache: return self.cache[key]
+        S = 2; D = int(R * 3.2); im = Image.new('RGBA', (D * S, D * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = R * S * 1.1
+        d.ellipse((c - R * S, c - R * S, c + R * S, c + R * S), fill=(230, 248, 242, 70), outline=INK + (255,), width=14 * S)
+        d.arc((c - R * S * .7, c - R * S * .7, c + R * S * .7, c + R * S * .7), 200, 250, fill=(255, 255, 255, 220), width=8 * S)
+        a = math.radians(45); x0 = c + math.cos(a) * R * S * 1.05; y0 = c + math.sin(a) * R * S * 1.05
+        d.line([(x0, y0), (x0 + math.cos(a) * R * S * 1.3, y0 + math.sin(a) * R * S * 1.3)], fill=INK + (255,), width=30 * S)
+        im = im.resize((D, D), Image.LANCZOS); self.cache[key] = (im, R * 1.1); return self.cache[key]
+
+    def _check_icon(self, kind, lt, D=220):
+        """small animated icons for the 'checks' tiles"""
+        S = 2; im = Image.new('RGBA', (D * S, D * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = D * S / 2
+        if kind == 'focus':                                   # two blurry copies of a target slide into one sharp one
+            off = 34 * S * (1 - ease_inout(prog(lt, .1, .8)))
+            for dx, a in ((-off, 150 if off > 1 else 255), (off, 150 if off > 1 else 0)):
+                if a == 0: continue
+                for k, r in enumerate((90, 60, 30)):
+                    rr = r * S; d.ellipse((c + dx - rr, c - rr, c + dx + rr, c + rr), outline=TEAL_D + (a,), width=10 * S)
+                d.ellipse((c + dx - 10 * S, c - 10 * S, c + dx + 10 * S, c + 10 * S), fill=TEAL_D + (a,))
+        elif kind == 'together':                              # two eyes, sight lines meet at one point
+            e = self._eye_glyph(95); eS = e.resize((e.width * S, e.height * S))
+            for x in (c - 52 * S, c + 52 * S): im.alpha_composite(eS, (int(x - eS.width / 2), int(c + 40 * S - eS.height / 2)))
+            p = ease_out(prog(lt, .2, .6)); ty = c - 80 * S
+            for x in (c - 52 * S, c + 52 * S):
+                y0 = c + 20 * S; d.line([(x, y0), (x + (c - x) * p, y0 + (ty - y0) * p)], fill=TEAL_D + (255,), width=6 * S)
+            if p >= 1:
+                pr = (10 + 4 * math.sin(lt * 9)) * S; d.ellipse((c - pr, ty - pr, c + pr, ty + pr), fill=(214, 32, 44, 255))
+        elif kind == 'depth':                                 # three cards spread out front to back
+            sp = ease_out(prog(lt, .1, .7))
+            for k in range(3):
+                o = (k - 1) * 46 * S * sp; w2 = (66 - k * 8) * S
+                col = [(16, 122, 98), (70, 170, 140), (150, 214, 196)][k]
+                d.rounded_rectangle((c - o - w2, c + o * .6 - w2, c - o + w2, c + o * .6 + w2), 14 * S, fill=col + (255,), outline=(255, 255, 255, 255), width=4 * S)
+        elif kind == 'colours':                               # a ring of colour dots popping in
+            cols = [(214, 32, 44), (240, 150, 30), (240, 206, 40), (40, 160, 90), (40, 120, 210), (130, 70, 190)]
+            for k, col in enumerate(cols):
+                p = ease_back(prog(lt, .1 + k * .09, .25))
+                if p <= 0: continue
+                a = math.radians(-90 + k * 60); x = c + math.cos(a) * 66 * S; y = c + math.sin(a) * 66 * S; r = 30 * S * p
+                d.ellipse((x - r, y - r, x + r, y + r), fill=col + (255,))
+        return im.resize((D, D), Image.LANCZOS)
+
+    def s_eyeexam(self, i, sc, lt, dur):
+        """eyeexam {"mode": "look" | "checks", "title": "...", "lines": ["caption"], "source": "NHS",
+                    "chips": ["OUTSIDE", "INSIDE"],                       # look mode
+                    "tiles": [{"icon": "focus|together|depth|colours", "text": "How they focus"}, ...]}   # checks mode (up to 4)
+           look:   a big eye blinks in, a magnifier circles the outside (chip 1), then we zoom through the pupil to a
+                   drawn inside-of-the-eye view (chip 2). Give it 4-4.5 s.
+           checks: 2x2 tiles, each with a small animated icon, pop in one after another. Give it 3-3.5 s."""
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        if sc.get('title'): self._edu_head(c, i, 'eet', sc['title'], bgcol, 380, 120, lt)
+        mode = sc.get('mode', 'look')
+        if mode == 'look':
+            ex, ey, ew = W / 2, 790, 860
+            pe = ease_back(prog(lt, 0, .35))
+            blink = 1 - math.sin(math.pi * prog(lt, .42, .22))          # one blink, moving from frame 1
+            look = math.sin(prog(lt, .6, 1.0) * math.pi * 2) * .6 if lt < 1.6 else 0
+            t_zoom, zd = max(1.75, dur * .4), .7
+            pz = ease_inout(prog(lt, t_zoom, zd))
+            eye = self._big_eye(ew, blink, look)
+            place(c, eye, ex, ey, scale=pe * (1 + .25 * pz), alpha=1 - .35 * pz)
+            if lt < t_zoom + .1:                                       # magnifier circles the outside of the eye
+                pm = prog(lt, .55, t_zoom - .55); a = -math.pi * .9 + pm * math.pi * 2.0
+                mag, off = self._magnifier(95); al = self.enter(lt, .5, .2) * (1 - prog(lt, t_zoom - .15, .25))
+                mx = ex + math.cos(a) * ew * .36; my = ey + math.sin(a) * ew * .2
+                if al > 0: place(c, mag, mx - off + mag.width / 2, my - off + mag.height / 2, alpha=al)
+            if pz > 0:                                                  # zoom through the pupil: the inside of the eye
+                R = int(lerp(55, 330, pz)); fd = self._fundus(660)
+                fr = fd.resize((2 * R, 2 * R), Image.LANCZOS) if R < 330 else fd
+                ring = Image.new('RGBA', (2 * R + 40, 2 * R + 40), (0, 0, 0, 0)); ImageDraw.Draw(ring).ellipse((4, 4, 2 * R + 35, 2 * R + 35), fill=(255, 255, 255, 255), outline=TEAL_D + (255,), width=12)
+                place(c, ring, ex, ey); place(c, fr, ex, ey, rot=-40 * (1 - pz))
+            chips = sc.get('chips', ['OUTSIDE', 'INSIDE'])[:2]
+            for j, ch in enumerate(chips):
+                tj = (.9 if j == 0 else t_zoom + zd + .05)
+                pc = ease_back(prog(lt, tj, .3))
+                if pc > 0: place(c, self._chip(ch), W / 2 + (-240 if j == 0 else 240), 1180, scale=pc)
+            yy = 1290
+            for j, ln in enumerate(sc.get('lines', [])[:2]):
+                p = self.enter(lt, .5 + j * 1.2, .35)
+                tb = self.txt(('eel', i, j), lambda ln=ln, j=j: text_block(ln, 56 if j == 0 else 48, self._txtcol(bgcol), 920, 'Bold' if j == 0 else 'Medium', 1.2, max_lines=3))
+                if p > 0: place(c, tb, W / 2, yy + tb.height / 2 + 25 * (1 - p), alpha=p)
+                yy += tb.height + 30
+            self._source(c, i, sc, bgcol, lt, .8)
+        else:
+            tiles = sc.get('tiles', [])[:4]; tw, th = 460, 400
+            for j, tl in enumerate(tiles):
+                t0 = .25 + j * max(.3, (dur - 1.4) / max(1, len(tiles)))
+                p = ease_back(prog(lt, t0, .3))
+                if p <= 0: continue
+                x = W / 2 + (-1 if j % 2 == 0 else 1) * (tw / 2 + 18); y = 720 + (j // 2) * (th + 36)
+                card = self.txt(('eetile', i, j), lambda: round_rect((tw, th), 34, (255, 255, 255), shadow=18)).copy()
+                pd = (card.width - tw) // 2
+                card.alpha_composite(self._check_icon(tl.get('icon', 'focus'), lt - t0, 220), (pd + (tw - 220) // 2, pd + 22))
+                tb = self.txt(('eetx', i, j), lambda tl=tl: text_block(tl['text'], 44, INK, tw - 50, 'Bold', 1.12, max_lines=2))
+                card.alpha_composite(tb, (pd + (tw - tb.width) // 2, pd + 262 + (120 - tb.height) // 2))
+                place(c, card, x, y, scale=p)
+            yy = 720 + 2 * (th + 36) - th / 2 + 10
+            for j, ln in enumerate(sc.get('lines', [])[:1]):
+                p = self.enter(lt, .4, .35)
+                tb = self.txt(('eel', i, j), lambda ln=ln: text_block(ln, 46, self._txtcol(bgcol), 940, 'Medium', 1.2, max_lines=2))
+                if p > 0: place(c, tb, W / 2, yy + tb.height / 2, alpha=p)
+                yy += tb.height + 20
+            self._source(c, i, sc, bgcol, lt, .6, y=max(1560, int(yy) + 30))
+        return c
+
     # ---------------------------------------------------------------- sounds
     def edu_audio(self, tr, sfx, tone):
         for i, (a, e, sc) in enumerate(self.scenes):
@@ -295,6 +472,13 @@ class EduScenes:
                 n = len(sc.get('nodes', ['NOW', '+2 YEARS', '+4 YEARS'])[:4]); t0, t1 = .5, max(1.2, dur * .7)
                 tr.add(sfx.whoosh(.2, .2), a + .1)
                 for j in range(n): tr.add(sfx.bell(tone(j + 2), .16, .6), a + t0 + (t1 - t0) * j / max(1, n - 1))
+            elif t == 'eyeexam':
+                if sc.get('mode', 'look') == 'look':
+                    tz = max(1.75, dur * .4); tr.add(sfx.whoosh(.2, .2), a); tr.add(sfx.blip(1200, .12), a + .45)
+                    tr.add(sfx.bell(tone(2), .16, .6), a + .9); tr.add(sfx.whoosh(.35, .3), a + tz); tr.add(sfx.bell(tone(4), .18, .8), a + tz + .75)
+                else:
+                    n = len(sc.get('tiles', [])[:4])
+                    for j in range(n): tr.add(sfx.blip(900 + 140 * j, .15), a + .25 + j * max(.3, (dur - 1.4) / max(1, n)))
             elif t == 'decode':
                 n = len(sc['boxes'][:4]); per = max(.6, (dur - .5) / n)
                 for j in range(n): tr.add(sfx.bell(tone(j + 1), .15, .5), a + .4 + j * per)

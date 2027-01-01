@@ -1,0 +1,23 @@
+{
+ "style": "clinic",
+ "music": {"preset": "garage", "seed": 151},
+ "voice": {"name": "bf_emma", "speed": 1.0},
+ "scenes": [
+  {"type": "quiz", "question": "QUICK QUIZ: in an eye test, the optometrist examines...",
+   "options": ["Only the outside", "Only the inside", "Inside AND outside"], "answer": 2,
+   "note": "Both - says the NHS", "source": "NHS", "dur": 3.0,
+   "say": "Quick quiz! What does your optometrist actually look at?", "say_at": 0.05},
+  {"type": "eyeexam", "mode": "look", "title": "WHAT THEY EXAMINE", "chips": ["OUTSIDE", "INSIDE"],
+   "lines": ["The optometrist examines the inside and outside of your eyes."],
+   "source": "NHS", "dur": 4.5,
+   "say": "The outside of your eyes... and the inside too."},
+  {"type": "eyeexam", "mode": "checks", "title": "IT MAY ALSO CHECK",
+   "tiles": [{"icon": "focus", "text": "How your eyes focus"}, {"icon": "together", "text": "How they work together"},
+             {"icon": "depth", "text": "How you see depth"}, {"icon": "colours", "text": "How you see colours"}],
+   "source": "NHS", "dur": 3.5,
+   "say": "It may also check focus, teamwork, depth and colour."},
+  {"type": "end", "headline": "NEW YEAR, NEW EYE TEST?", "sub": "Book an eye test in Leicester", "cta": "book.theeyecentre.com",
+   "small": ["General advice. Ask your optometrist about your own eyes."], "dur": 2.5,
+   "say": "Book at book dot the eye centre dot com."}
+ ]
+}
