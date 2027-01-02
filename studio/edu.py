@@ -18,6 +18,8 @@
            animated: a line draws across a timeline, an eye pops up at each node, captions follow. Give it 3.5-4 s.
   eyeexam  {"mode": "look" | "checks", ...} animated: an eye is examined outside then inside (look), or 2x2 animated
             tiles (checks: focus / together / depth / colours). See s_eyeexam. look 4-4.5 s, checks 3-3.5 s.
+  battery  {"text": "POV: ...", "label": "EYE BATTERY", "from": 100, "to": 3, "warn": "LOW BATTERY"} animated hook: an
+            "eye battery" drains while a cartoon eye gets sleepy (shows a myth as a joke; bust it in the next scene). 2-2.5 s.
 Every scene takes an optional "source" (small line at the bottom: where the fact comes from).
 Wording rules for education videos are in STUDIO.md (section 7) and studio/edu_topics.md.
 """
@@ -453,9 +455,73 @@ class EduScenes:
         return c
 
     # ---------------------------------------------------------------- sounds
+    # ---------------------------------------------------------------- battery (animated hook)
+    def _battery(self, level, col, pct_txt):
+        """phone-style battery icon, level 0..1, with the percentage inside"""
+        key = ('batt', round(level, 3), col, pct_txt)
+        if key in self.cache: return self.cache[key]
+        bw, bh, nub = 600, 230, 34; S = 2
+        im = Image.new('RGBA', ((bw + nub + 20) * S, (bh + 20) * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        o = 10 * S
+        d.rounded_rectangle((o, o, o + bw * S, o + bh * S), 44 * S, fill=(255, 255, 255, 255), outline=INK + (255,), width=14 * S)
+        d.rounded_rectangle((o + bw * S + 6 * S, o + bh * .3 * S, o + (bw + nub) * S, o + bh * .7 * S), 12 * S, fill=INK + (255,))
+        pad = 28; fw = (bw - 2 * pad) * max(.02, level)
+        d.rounded_rectangle((o + pad * S, o + pad * S, o + (pad + fw) * S, o + (bh - pad) * S), 24 * S, fill=col + (255,))
+        im = im.resize((im.width // S, im.height // S), Image.LANCZOS)
+        from engine import fit
+        m = fit(pct_txt, 'Anton', 300, 130, size=140)
+        tx = 10 + bw // 2; place(im, fill(m, INK), tx, 10 + bh // 2)
+        self.cache[key] = im; return im
+
+    def s_battery(self, i, sc, lt, dur):
+        """battery {"text": "POV: ...", "label": "EYE BATTERY", "from": 100, "to": 3, "warn": "LOW BATTERY"}
+           animated hook: a POV caption types in, a big cartoon eye blinks while an "eye battery" drains from 100% to a
+           few per cent (green -> amber -> red), the eye gets sleepier, then a red warning pill pulses. 2-2.5 s.
+           It shows the myth as a joke: follow it with a mythfact scene that busts it."""
+        c, bgcol = self._plain_bg(i, lt); self.top_logo(c, bgcol)
+        a0, a1 = float(sc.get('from', 100)), float(sc.get('to', 3))
+        t0, t1 = .15, max(.9, dur * .72)
+        u = ease_inout(prog(lt, t0, t1 - t0)); pct = lerp(a0, a1, u); lvl = pct / 100
+        col = GREEN if lvl > .5 else (AMBER if lvl > .2 else RED2)
+        # eye: pops in, blinks more and more sleepily as the battery drops
+        pe = ease_back(prog(lt, -.1, .3))
+        droop = .55 * u
+        blink = 1.0
+        for tb in (.35, .9, 1.45):
+            if tb < dur: blink = min(blink, 1 - math.sin(math.pi * prog(lt, tb, .2)))
+        open_ = max(.05, min(1 - droop, blink))
+        shake = (math.sin(lt * 70) * 10 * prog(lt, t1, .1) * (1 - prog(lt, t1 + .35, .2))) if lt > t1 else 0
+        place(c, self._big_eye(700, open_, math.sin(lt * 3.0) * .35), W / 2 + shake, 1000, scale=pe)
+        # label + battery
+        pl = self.enter(lt, -.1, .25)
+        lab = self.txt(('batl', i), lambda: text_block(sc.get('label', 'EYE BATTERY'), 50, self._txtcol(bgcol), 900, 'Bold', max_lines=1))
+        place(c, lab, W / 2, 1300, alpha=pl)
+        bat = self._battery(lvl, col, f"{int(round(pct))}%")
+        place(c, bat, W / 2 + shake, 1470 + 30 * (1 - pl), alpha=pl)
+        # warning pill
+        if sc.get('warn') and lt > t1:
+            pw = ease_back(prog(lt, t1, .25)); pulse = 1 + .05 * math.sin((lt - t1) * 14)
+            pill = self.txt(('batw', i), lambda: self._warn_pill(sc['warn']))
+            place(c, pill, W / 2, 1690, scale=pw * pulse)
+        # POV caption (types in word by word, like the pov scene)
+        txt = sc.get('text', '')
+        if txt:
+            n = len(txt.split()); k = min(n, 1 + int(lt / max(.1, min(.2, (dur * .5) / n))))
+            cap = self.caption_block(txt, k); c.alpha_composite(cap, (int(W / 2 - cap.width / 2), 400))
+        return c
+
+    def _warn_pill(self, txt):
+        f = font('dm', 54, 'Bold'); m = text_mask(txt, f)
+        im = round_rect((m.width + 90, 104), 52, RED2); im.alpha_composite(fill(m, (255, 255, 255)), ((im.width - m.width) // 2, (im.height - m.height) // 2))
+        return im
+
     def edu_audio(self, tr, sfx, tone):
         for i, (a, e, sc) in enumerate(self.scenes):
             t = sc['type']; dur = e - a
+            if t == 'battery':
+                t1 = max(.9, dur * .72); tr.add(sfx.whoosh(.2, .2), a)
+                for j in range(6): tr.add(sfx.blip(1400 - 150 * j, .14), a + .15 + (t1 - .15) * j / 6)
+                tr.add(sfx.blip(440, .22, .12), a + t1); tr.add(sfx.blip(330, .22, .16), a + t1 + .14)
             if t == 'mythfact':
                 th = a + min(1.2, dur * .38); tr.add(sfx.whoosh(.2, .25), a)
                 tr.add(sfx.impact(.8, .3), th); tr.add(sfx.bell(tone(1 if 'MYTH' in sc.get('verdict', 'MYTH').upper() else 4), .16, .8), th + .05)

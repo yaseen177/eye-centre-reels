@@ -1,0 +1,66 @@
+{
+ "style": "clinic",
+ "music": {
+  "preset": "lofi",
+  "seed": 152
+ },
+ "voice": {
+  "name": "bm_george",
+  "speed": 1.0
+ },
+ "scenes": [
+  {
+   "type": "battery",
+   "text": "POV: you think your eyes have a battery",
+   "label": "EYE BATTERY",
+   "from": 100,
+   "to": 3,
+   "warn": "LOW BATTERY",
+   "dur": 2.4,
+   "say": "Can eyes run out of battery?",
+   "say_at": 0.05
+  },
+  {
+   "type": "mythfact",
+   "label": "MYTH OR FACT?",
+   "claim": "Use your eyes too much and they'll wear out",
+   "verdict": "MYTH",
+   "fact": "The health of your eyes has nothing to do with how many hours you use them.",
+   "source": "College of Optometrists",
+   "dur": 5.0,
+   "say": "Myth, says the College of Optometrists. Hours of use have nothing to do with eye health."
+  },
+  {
+   "type": "steps",
+   "title": "LONG SCREEN DAY? TRY 20-20-20",
+   "steps": [
+    {
+     "big": "20",
+     "text": "Every 20 minutes..."
+    },
+    {
+     "big": "20",
+     "text": "look at something about 20 feet away..."
+    },
+    {
+     "big": "20",
+     "text": "for about 20 seconds"
+    }
+   ],
+   "source": "College of Optometrists",
+   "dur": 3.6,
+   "say": "Screen day? The College recommends twenty twenty twenty."
+  },
+  {
+   "type": "end",
+   "headline": "NO CHARGER NEEDED",
+   "sub": "Book an eye test in Leicester",
+   "cta": "book.theeyecentre.com",
+   "small": [
+    "General advice. Ask your optometrist about your own eyes."
+   ],
+   "dur": 3.0,
+   "say": "Book at book dot the eye centre dot com."
+  }
+ ]
+}
