@@ -4421,5 +4421,58 @@
    "video_id": "1495280716100184",
    "post_id": "1330737563467275_122126260209533740"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "lunchtime (~12:47 UK)",
+  "kind": "education",
+  "topic": "wear-out",
+  "file": "videos/2027-01-02-edu-wear-out.mp4",
+  "spec": "studio/specs/2027-01-02-edu-wear-out.json",
+  "style": "clinic",
+  "format": "education (animated battery hook + mythfact + steps)",
+  "opener": "battery",
+  "scenes": [
+   "battery",
+   "mythfact",
+   "steps",
+   "end"
+  ],
+  "hook": "battery (opener, new animated scene, POV-style): 'POV: you think your eyes have a battery' over a cartoon eye getting sleepy as 'EYE BATTERY' drains 100% -> 3%, 'LOW BATTERY' pill; mythfact 'Use your eyes too much and they'll wear out' -> MYTH ('The health of your eyes has nothing to do with how many hours you use them.'); steps 'LONG SCREEN DAY? TRY 20-20-20' (Every 20 minutes... / look at something about 20 feet away... / for about 20 seconds); end 'NO CHARGER NEEDED'",
+  "source": "College of Optometrists",
+  "products": [],
+  "offer": null,
+  "shop_photos": [],
+  "music": {
+   "preset": "lofi",
+   "seed": 152,
+   "key": 8
+  },
+  "voice": {
+   "name": "bm_george",
+   "lines": [
+    "Can eyes run out of battery?",
+    "Myth, says the College of Optometrists. Hours of use have nothing to do with eye health.",
+    "Screen day? The College recommends twenty twenty twenty.",
+    "Book at book dot the eye centre dot com."
+   ]
+  },
+  "caption_hashtags": [
+   "#eyehealth",
+   "#optometrist",
+   "#eyetest",
+   "#leicester",
+   "#opticians"
+  ],
+  "instagram": {
+   "status": "published",
+   "media_id": "18043451027896242"
+  },
+  "facebook": {
+   "status": "published",
+   "video_id": "1541250748116093",
+   "post_id": "1330737563467275_122126435853533740"
+  },
+  "notes": "All ready topics used within 21 days; reused the oldest, wear-out (2026-12-16: chat + mythfact + quiz), with a new format and new wording; 20-20-20 fact from the 'screens' topic. Pages deploy for e06df49 confirmed via Actions API; Meta fetched the video first time."
  }
 ]
